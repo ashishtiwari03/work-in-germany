@@ -1,23 +1,23 @@
 {
-  "total_jobs": 42404,
-  "visa_friendly": 1593,
-  "english_friendly": 794,
-  "companies_tracked": 14064,
+  "total_jobs": 42624,
+  "visa_friendly": 1587,
+  "english_friendly": 804,
+  "companies_tracked": 14082,
   "categories": {
-    "Software Engineering": 4386,
-    "Other": 10214,
-    "Werkstudent & Internship": 7394,
-    "Product & Management": 1804,
-    "Business & Finance": 5484,
-    "Marketing & Sales": 4402,
-    "Research & Science": 539,
-    "Data Science & ML": 1812,
-    "Data Engineering": 778,
-    "Infrastructure & SRE": 2059,
-    "Design & UX": 676,
-    "Trainee & Ausbildung": 2622,
+    "Software Engineering": 4411,
+    "Data Science & ML": 1819,
+    "Infrastructure & SRE": 2062,
+    "Product & Management": 1816,
+    "Other": 10258,
+    "Business & Finance": 5500,
+    "Werkstudent & Internship": 7427,
+    "Marketing & Sales": 4434,
+    "Research & Science": 545,
+    "Data Engineering": 780,
+    "Design & UX": 686,
+    "Trainee & Ausbildung": 2655,
     "HR & Recruiting": 193,
-    "Hardware Engineering": 41
+    "Hardware Engineering": 38
   },
-  "last_updated": "2026-12-10 11:59 UTC"
+  "last_updated": "2026-12-11 05:04 UTC"
 }
