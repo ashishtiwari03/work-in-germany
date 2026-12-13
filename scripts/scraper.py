@@ -426,19 +426,13 @@ def job_row(j: dict) -> str:
 def generate_readme(jobs: list[dict], stats: dict, config: dict):
     """Generate the full README.md from scratch."""
     cats_order = [
+        "Software Tester",
         "Software Engineering",
         "Data Science & ML",
         "Data Engineering",
-        "Infrastructure & SRE",
-        "Product & Management",
-        "Design & UX",
-        "Business & Finance",
-        "Marketing & Sales",
-        "HR & Recruiting",
         "Research & Science",
-        "Werkstudent & Internship",
+        "Werkstudent & AI & ML",
         "Trainee & Ausbildung",
-        "Hardware Engineering",
         "Other",
     ]
 
