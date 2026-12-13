@@ -427,12 +427,10 @@ def generate_readme(jobs: list[dict], stats: dict, config: dict):
     """Generate the full README.md from scratch."""
     cats_order = [
         "Software Tester",
+        "Werkstudent & AI & ML",
         "Software Engineering",
         "Data Science & ML",
         "Data Engineering",
-        "Research & Science",
-        "Werkstudent & AI & ML",
-        "Trainee & Ausbildung",
         "Other",
     ]
 
@@ -1023,6 +1021,11 @@ def main():
     existing = load_existing()
     max_age = config.get("settings", {}).get("max_age_days", 60)
     merged = merge(existing, all_jobs, max_age)
+
+    # Re-classify ALL jobs (old + new) with the latest keywords from config.yml
+    for j in merged:
+        j["category"] = classify_category(j.get("title", ""), config)
+    log.info("Re-classified all jobs with current category keywords")
 
     stats = compute_stats(merged)
     log.info(f"Final: {stats['total_jobs']} jobs | {stats['companies_tracked']} companies | {stats['visa_friendly']} visa-friendly | {stats['english_friendly']} english-ok")
