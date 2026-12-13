@@ -1,12 +1,12 @@
 # 🇩🇪 Work in Germany — Automated Job Board
 
-![Jobs](https://img.shields.io/badge/jobs-41437-blue)
-![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1560-green)
-![English OK](https://img.shields.io/badge/english%20OK-775-orange)
-![Companies](https://img.shields.io/badge/companies-13792-purple)
+![Jobs](https://img.shields.io/badge/jobs-41220-blue)
+![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1558-green)
+![English OK](https://img.shields.io/badge/english%20OK-773-orange)
+![Companies](https://img.shields.io/badge/companies-13755-purple)
 ![Updated](https://img.shields.io/badge/updated-every%206%20hours-success)
 
-> **Fully automated** list of tech jobs in Germany, scraped from **13792 company career pages** and updated every 6 hours.
+> **Fully automated** list of tech jobs in Germany, scraped from **13755 company career pages** and updated every 6 hours.
 
 > 🔄 Unlike manual lists, this repo uses **100+ company APIs** (Greenhouse, Lever) and updates automatically via GitHub Actions.
 > Every listing is tagged with language requirements and visa sponsorship status.
@@ -19,19 +19,19 @@
 
 🛠️ [Software Tester](#-software-tester) (0)
 
-💻 [Software Engineering](#-software-engineering) (4275)
+💻 [Software Engineering](#-software-engineering) (4242)
 
-🤖 [Data Science & ML](#-data-science--ml) (1762)
+🤖 [Data Science & ML](#-data-science--ml) (1752)
 
-📊 [Data Engineering](#-data-engineering) (749)
+📊 [Data Engineering](#-data-engineering) (743)
 
-💼 [Research & Science](#-research--science) (504)
+💼 [Research & Science](#-research--science) (500)
 
 💼 [Werkstudent & AI & ML](#-werkstudent--ai--ml) (0)
 
-💼 [Trainee & Ausbildung](#-trainee--ausbildung) (2462)
+💼 [Trainee & Ausbildung](#-trainee--ausbildung) (2451)
 
-💼 [Other](#-other) (10233)
+💼 [Other](#-other) (10221)
 
 ---
 
@@ -71,7 +71,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 4275 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 4242 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -88,6 +88,7 @@
 | MUVOpt | Software Engineer – Mission Planning & Cooperative Autonomy (m/f/d) | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=4b10919185b08cfa) |
 | CHEFS CULINAR | Software Engineer - Angular/.net (m/w/d) | Weeze, North Rhine-Westphalia | Today | [Apply](https://www.linkedin.com/jobs/view/4500905526) |
 | Mittelstand-Recruiter | Softwareentwickler (m/w/d) für KI & Automatisierung | Essen, North Rhine-Westphalia | Today | [Apply](https://www.linkedin.com/jobs/view/4501774754) |
+| KB Marketing GmbH | Softwareentwickler (m/w/d) für KI & Automatisierung - in Essen | Gladbeck, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=56f3a674222a9d98) |
 | Rakuten Global | Software Engineer III | Frankfurt, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=068c56d42a46e7fd) |
 | Rakuten Global | Software Engineer III | Frankfurt, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=75dff2bc4b29907a) |
 | Baader Bank AG | DevOps Engineer Platform Engineering & Operations (m/w/d) | Unterschleißheim, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4477682328) |
@@ -124,13 +125,12 @@
 | Lampenwelt GmbH | Lead Platform Engineer DevOps (f/m/d) | Berlin, BE | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=f379b7fdfcd3b51b) |
 | KINEXON Industries | Senior DevOps / Platform Engineer (m/f/d) - AWS & Kubernetes | Munich, BY | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=4b30cfaf17355e5d) |
 | KINEXON | Senior DevOps / Platform Engineer (m/f/d) - AWS & Kubernetes | Munich, Bavaria | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4501392177) |
-| opta data factoring GmbH | Senior Frontend Developer (w/m/x) | Essen, NW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=2ecc5f7b7deec30f) |
 
 ## 🤖 Data Science & ML
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 1762 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 1752 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -189,7 +189,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 749 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 743 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -248,7 +248,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 504 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 500 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -315,7 +315,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 2462 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 2451 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -374,7 +374,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 10233 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 10221 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -394,6 +394,16 @@
 | mamgo | Talente 🔗 Jobs | Datenbankentwickler PL/SQL (m/w/d) | Senftenberg, Brandenburg | Today | [Apply](https://www.linkedin.com/jobs/view/4501732889) |
 | Mittelstand-Recruiter | Wirtschaftsinformatiker (m/w/d) - Consulting | Essen, North Rhine-Westphalia | Today | [Apply](https://www.linkedin.com/jobs/view/4501765984) |
 | Vantive | R&D Ingenieur – Produktentwicklung Membrantechnik (m/w/d) | Hechingen, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4499918147) |
+| Busch Vacuum Solutions | Inhouse Consultant SAP S/4 HANA Service, FSM (m/w/d) | Aßlar, Hesse | Today | [Apply](https://www.linkedin.com/jobs/view/4500912482) |
+| Busch Vacuum Solutions | Inhouse Consultant SAP S/4 FI (m/w/d) | Aßlar, Hesse | Today | [Apply](https://www.linkedin.com/jobs/view/4500902947) |
+| Riverty | QA Engineer (SDET) - Risk Decision Workflow (m/f/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4501793124) |
+| Gut Wulksfelde GmbH | Praktikant Landwirtschaft (m/w/d) | Tangstedt, SH | Today | [Apply](https://de.indeed.com/viewjob?jk=c45650a772fa5bed) |
+| haseln | GTM Intern (m/w/d), vor Ort in Berlin | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=06ca05b834785954) |
+| acemate.ai | Founder's Associate / Business Development Intern | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4499594756) |
+| Analog Devices | Analog Design Engineering Intern | Greater Munich Metropolitan... | Today | [Apply](https://www.linkedin.com/jobs/view/4474843256) |
+| Horn & Bauer GmbH & Co. KG | Ausbildung zum Kunststofftechnologen* | Schwalmstadt, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=7a9446d70e0900cc) |
+| Horn & Bauer GmbH & Co. KG | Ausbildung zur Fachkraft* für Lagerlogistik | Schwalmstadt, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=b311b2ef813adf12) |
+| Horn & Bauer GmbH & Co. KG | Ausbildung zum Kaufmann* für Büromanagement | Schwalmstadt, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=ffd67216d4d762d3) |
 | Mercury Engineering | Construction Manager | Frankfurt, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=073f32de0bf6d2ac) |
 | PUMA | Senior Manager Marketing Teamsport Licensed | Herzogenaurach, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=fcf36ecb7c19bcde) |
 | Deutsches Forschungszentrum für ... | IT-Administrator:in / First und Second Level Support (m/w/d/x) | Lübeck, Schleswig-Holstein | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4500530873) |
@@ -418,17 +428,7 @@
 | Life Science Nord Management GmbH | Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) in der Professur für ... | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=c9db1f433f838e5f) |
 | TUDAG TU Dresden Aktiengesellschaft | Mitarbeiter:in (m/w/d) für Mediendidaktik und digitale Lerninhalte | Dresden, Saxony | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4500520917) |
 | Saegeling Informationstechnik | Ausbildung zum Fachinformatiker-Anwendungsentwicklung (m/w/d) | Kamenz, Saxony | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501725397) |
-| 🚀 N26 | Senior Lifecycle Specialist (Trust, Compliance & Service) | Berlin | 2 days ago | [Apply](https://n26.com/en-eu/careers/positions/8034981?gh_jid=8034981) |
-| 🚀 Celonis | Associate Applied (AI) Value Engineer (DACH) - Orbit Program | Munich | 2 days ago | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8199112003?gh_jid=8199112003) |
-| 🌍 Wolt | Retail Sales Manager | Stuttgart | 2 days ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8434461) |
-| 🏭 Trivago | QA Engineer - Marketing Solutions | Düsseldorf | 2 days ago | [Apply](https://careers.trivago.com/apply/8968550002.?gh_jid=8968550002) |
-| 💡 Raisin | Working Student KYC Operations (f/m/d) | Berlin, Berlin, Germany; Ha... | 2 days ago | [Apply](https://job-boards.eu.greenhouse.io/raisin/jobs/5075013101) |
-| 🌍 Datadog | Director, Enterprise Sales (Germany) | Germany, Remote | 2 days ago | [Apply](https://careers.datadoghq.com/detail/8405546/?gh_jid=8405546) |
-| 🌍 Datadog | Senior Partner Manager - Alliances (DACH) | Germany, Remote | 2 days ago | [Apply](https://careers.datadoghq.com/detail/8472801/?gh_jid=8472801) |
-| 🌍 Stripe | Enterprise Services Manager | Berlin, Munich | 2 days ago | [Apply](https://stripe.com/jobs/search?gh_jid=8441873) |
-| 🌍 Databricks | Delivery Solutions Architect | Berlin, Germany; Munich | 2 days ago | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8980913002) |
-| 🌍 HelloFresh | Lead, Influencer Marketing Factor US (all genders) | Berlin, Berlin | 2 days ago | [Apply](https://careers.hellofresh.com/global/en/job/8432750?gh_jid=8432750) |
 
 ---
 
-*Last updated: 2026-12-13 21:11 UTC • Total: 41437 jobs across 13792 companies*
+*Last updated: 2026-12-13 21:20 UTC • Total: 41220 jobs across 13755 companies*
