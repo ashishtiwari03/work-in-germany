@@ -83,6 +83,26 @@ location_normalize:
 # Job category classification (by title keywords)
 # --------------------------------------------------------------------------
 categories:
+  Software Tester:
+    icon: "🛠️"
+    keywords:
+      - Software Quality Assurance
+      - Software tester
+      - Software Test web
+      - software tester application
+      - softwaretester Android App
+      - softwaretester tester Mobile App
+      - Automation Software Tester
+      - qa tester
+      - Test automation
+      - testautomatisierung
+      - softwaretest
+      - Mobile QA
+      - Mobile Test
+      - Web QA
+      - AI Test
+      - AI Automation Tester
+      - Automation engineer
   Software Engineering:
     icon: "💻"
     keywords:
@@ -124,10 +144,6 @@ categories:
       - ruby developer
       - kotlin developer
       - swift developer
-      - QA engineer
-      - test engineer
-      - testingenieur
-      - automation engineer
   Data Science & ML:
     icon: "🤖"
     keywords:
@@ -160,162 +176,17 @@ categories:
       - database administrator
       - dba
       - data architect
-  Infrastructure & SRE:
-    icon: "🏗️"
-    keywords:
-      - devops
-      - sre
-      - site reliability
-      - infrastructure engineer
-      - cloud engineer
-      - cloud architect
-      - platform engineer
-      - systems administrator
-      - systemadministrator
-      - network engineer
-      - netzwerkingenieur
-      - security engineer
-      - it security
-      - devsecops
-      - kubernetes
-      - linux administrator
-  Product & Management:
-    icon: "📋"
-    keywords:
-      - product manager
-      - produktmanager
-      - project manager
-      - projektmanager
-      - program manager
-      - scrum master
-      - agile coach
-      - product owner
-      - technical program
-      - it manager
-      - teamleiter it
-      - delivery manager
-  Design & UX:
-    icon: "🎨"
-    keywords:
-      - designer
-      - ux designer
-      - ui designer
-      - product designer
-      - user researcher
-      - visual designer
-      - design system
-      - interaction designer
-      - grafik designer
-      - webdesigner
-  Business & Finance:
-    icon: "💼"
-    keywords:
-      - business analyst
-      - unternehmensberater
-      - consultant
-      - berater
-      - finance
-      - finanz
-      - accounting
-      - buchhalter
-      - controller
-      - controlling
-      - wirtschaftsprüfer
-      - steuerberater
-      - investment
-      - risk analyst
-      - compliance
-  Marketing & Sales:
-    icon: "📢"
-    keywords:
-      - marketing manager
-      - online marketing
-      - digital marketing
-      - content manager
-      - seo
-      - sem
-      - social media
-      - sales manager
-      - vertrieb
-      - account manager
-      - business development
-      - customer success
-      - key account
-      - growth manager
-  HR & Recruiting:
-    icon: "👥"
-    keywords:
-      - hr manager
-      - personalreferent
-      - recruiter
-      - talent acquisition
-      - people operations
-      - people partner
-      - personalberater
-      - human resources
-  Research & Science:
-    icon: "🔬"
-    keywords:
-      - research engineer
-      - forschungsingenieur
-      - wissenschaftlicher mitarbeiter
-      - research scientist
-      - postdoc
-      - phd
-      - doktorand
-      - r&d engineer
-      - laboringenieur
-      - wissenschaftliche hilfskraft
   Werkstudent & Internship:
     icon: "🎓"
     keywords:
       - werkstudent
-      - working student
-      - praktikum
-      - praktikant
-      - intern
-      - internship
+      - working student AI 
       - studentische hilfskraft
       - studentenjob
-      - pflichtpraktikum
-      - praxissemester
       - abschlussarbeit
       - thesis
       - bachelor thesis
       - master thesis
-      - diplomarbeit
-  Trainee & Ausbildung:
-    icon: "🎒"
-    keywords:
-      - trainee
-      - ausbildung
-      - azubi
-      - auszubildende
-      - duales studium
-      - dual student
-      - berufsausbildung
-      - graduate program
-      - rotational program
-      - management trainee
-      - junior program
-      - berufseinstieg
-      - berufseinsteiger
-      - volontariat
-  Hardware Engineering:
-    icon: "🔧"
-    keywords:
-      - hardware engineer
-      - electrical engineer
-      - elektroingenieur
-      - mechanical engineer
-      - maschinenbauingenieur
-      - firmware
-      - pcb
-      - asic
-      - rf engineer
-      - signal integrity
-      - mechatroniker
-      - automatisierungstechniker
   Other:
     icon: "💼"
     keywords: []
@@ -874,27 +745,19 @@ lever:
 arbeitsagentur:
   searches:
     # === SOFTWARE & TECH (English + German titles) ===
+    - { was: "Software Tester", wo: "", size: 100, days: 14 }
+    - { was: "Software Quality Assurance", wo: "", size: 100, days: 14 }
+    - { was: " Automation Software Tester", wo: "", size: 100, days: 14 }
     - { was: "Software Engineer", wo: "", size: 100, days: 14 }
     - { was: "Softwareentwickler", wo: "", size: 100, days: 14 }
     - { was: "Webentwickler", wo: "", size: 100, days: 14 }
-    - { was: "Frontend Developer", wo: "", size: 100, days: 14 }
-    - { was: "Backend Developer", wo: "", size: 100, days: 14 }
     - { was: "Fullstack Developer", wo: "", size: 100, days: 14 }
     - { was: "DevOps Engineer", wo: "", size: 100, days: 14 }
-    - { was: "Cloud Engineer", wo: "", size: 100, days: 14 }
-    - { was: "Java Entwickler", wo: "", size: 100, days: 14 }
-    - { was: "Python Developer", wo: "", size: 100, days: 14 }
-    - { was: "Systemadministrator", wo: "", size: 100, days: 14 }
-    - { was: "IT Security", wo: "", size: 100, days: 14 }
-    - { was: "SAP Berater", wo: "", size: 100, days: 14 }
-    - { was: "SAP Developer", wo: "", size: 100, days: 14 }
-    - { was: "IT Consultant", wo: "", size: 100, days: 14 }
     - { was: "Informatiker", wo: "", size: 100, days: 14 }
     - { was: "QA Engineer", wo: "", size: 100, days: 14 }
     - { was: "Test Engineer", wo: "", size: 100, days: 14 }
     - { was: "Mobile Developer", wo: "", size: 100, days: 14 }
-    - { was: "Embedded Software", wo: "", size: 100, days: 14 }
-
+    
     # === DATA & AI ===
     - { was: "Data Scientist", wo: "", size: 100, days: 14 }
     - { was: "Data Engineer", wo: "", size: 100, days: 14 }
@@ -902,97 +765,29 @@ arbeitsagentur:
     - { was: "Datenanalyst", wo: "", size: 100, days: 14 }
     - { was: "Machine Learning Engineer", wo: "", size: 100, days: 14 }
     - { was: "Business Intelligence", wo: "", size: 100, days: 14 }
-
-    # === PRODUCT, DESIGN, MANAGEMENT ===
-    - { was: "Product Manager", wo: "", size: 100, days: 14 }
-    - { was: "Produktmanager", wo: "", size: 100, days: 14 }
-    - { was: "Projektmanager IT", wo: "", size: 100, days: 14 }
-    - { was: "Scrum Master", wo: "", size: 100, days: 14 }
-    - { was: "UX Designer", wo: "", size: 100, days: 14 }
-    - { was: "UI Designer", wo: "", size: 100, days: 14 }
-    - { was: "Product Designer", wo: "", size: 100, days: 14 }
-
-    # === BUSINESS, FINANCE, CONSULTING ===
-    - { was: "Business Analyst", wo: "", size: 100, days: 14 }
-    - { was: "Unternehmensberater", wo: "", size: 100, days: 14 }
-    - { was: "Controller", wo: "", size: 100, days: 14 }
-    - { was: "Finance Manager", wo: "", size: 100, days: 14 }
-    - { was: "Buchhalter", wo: "", size: 100, days: 14 }
-    - { was: "Wirtschaftsprüfer", wo: "", size: 100, days: 14 }
-
-    # === MARKETING & SALES ===
-    - { was: "Online Marketing Manager", wo: "", size: 100, days: 14 }
-    - { was: "Digital Marketing", wo: "", size: 100, days: 14 }
-    - { was: "Content Manager", wo: "", size: 100, days: 14 }
-    - { was: "Sales Manager", wo: "", size: 100, days: 14 }
-    - { was: "Vertrieb", wo: "", size: 100, days: 14 }
-    - { was: "Account Manager", wo: "", size: 100, days: 14 }
-    - { was: "Customer Success", wo: "", size: 100, days: 14 }
-
-    # === HR ===
-    - { was: "Personalreferent", wo: "", size: 100, days: 14 }
-    - { was: "Recruiter", wo: "", size: 100, days: 14 }
-    - { was: "HR Manager", wo: "", size: 100, days: 14 }
-
-    # === RESEARCH & SCIENCE ===
-    - { was: "Wissenschaftlicher Mitarbeiter Informatik", wo: "", size: 100, days: 14 }
-    - { was: "Research Engineer", wo: "", size: 100, days: 14 }
-    - { was: "Doktorand Informatik", wo: "", size: 50, days: 14 }
-    - { was: "Postdoc Computer Science", wo: "", size: 50, days: 14 }
-
+    
     # === WERKSTUDENT (Working Student) — ALL FIELDS ===
     - { was: "Werkstudent Software", wo: "", size: 100, days: 14 }
     - { was: "Werkstudent IT", wo: "", size: 100, days: 14 }
     - { was: "Werkstudent Data", wo: "", size: 100, days: 14 }
-    - { was: "Werkstudent Marketing", wo: "", size: 100, days: 14 }
-    - { was: "Werkstudent Finance", wo: "", size: 100, days: 14 }
-    - { was: "Werkstudent HR", wo: "", size: 100, days: 14 }
     - { was: "Werkstudent", wo: "", size: 100, days: 14 }
+    - { was: "Werkstudent AI", wo: "", size: 100, days: 14 }
+    - { was: "Werkstudent Machine Learning", wo: "", size: 100, days: 14 }
+    - { was: "Werkstudent Automotive", wo: "", size: 100, days: 14 }
     - { was: "Working Student", wo: "", size: 100, days: 14 }
     - { was: "Studentische Hilfskraft", wo: "", size: 100, days: 14 }
-
-    # === PRAKTIKUM (Internship) — ALL FIELDS ===
-    - { was: "Praktikum Software", wo: "", size: 100, days: 14 }
-    - { was: "Praktikum IT", wo: "", size: 100, days: 14 }
-    - { was: "Praktikum Data Science", wo: "", size: 100, days: 14 }
-    - { was: "Praktikum Marketing", wo: "", size: 100, days: 14 }
-    - { was: "Praktikum BWL", wo: "", size: 100, days: 14 }
-    - { was: "Praktikum", wo: "", size: 100, days: 14 }
-    - { was: "Pflichtpraktikum", wo: "", size: 100, days: 14 }
-
-    # === AUSBILDUNG (Apprenticeship) ===
-    - { was: "Ausbildung Fachinformatiker", wo: "", size: 100, days: 14 }
-    - { was: "Ausbildung Anwendungsentwicklung", wo: "", size: 100, days: 14 }
-    - { was: "Ausbildung Systemintegration", wo: "", size: 100, days: 14 }
-    - { was: "Ausbildung IT", wo: "", size: 100, days: 14 }
-    - { was: "Ausbildung Kaufmann", wo: "", size: 100, days: 14 }
-    - { was: "Ausbildung Mediengestalter", wo: "", size: 100, days: 14 }
-    - { was: "Ausbildung Elektroniker", wo: "", size: 100, days: 14 }
-    - { was: "Ausbildung Mechatroniker", wo: "", size: 100, days: 14 }
-
-    # === DUALES STUDIUM ===
-    - { was: "Duales Studium Informatik", wo: "", size: 100, days: 14 }
-    - { was: "Duales Studium Wirtschaftsinformatik", wo: "", size: 100, days: 14 }
-    - { was: "Duales Studium BWL", wo: "", size: 100, days: 14 }
-    - { was: "Duales Studium", wo: "", size: 100, days: 14 }
-
-    # === TRAINEE PROGRAMS ===
-    - { was: "Trainee IT", wo: "", size: 100, days: 14 }
-    - { was: "Trainee Programm", wo: "", size: 100, days: 14 }
-    - { was: "Graduate Program", wo: "", size: 100, days: 14 }
-    - { was: "Management Trainee", wo: "", size: 100, days: 14 }
-    - { was: "Berufseinstieg IT", wo: "", size: 100, days: 14 }
 
     # === JUNIOR / ENTRY LEVEL ===
     - { was: "Junior Software", wo: "", size: 100, days: 14 }
     - { was: "Junior Developer", wo: "", size: 100, days: 14 }
-    - { was: "Junior Data", wo: "", size: 100, days: 14 }
-    - { was: "Junior Consultant", wo: "", size: 100, days: 14 }
-    - { was: "Berufseinsteiger IT", wo: "", size: 100, days: 14 }
-    - { was: "Entry Level Engineer", wo: "", size: 100, days: 14 }
+    - { was: "Junior Automotive Engineer", wo: "", size: 100, days: 14 }
+    - { was: "Junior AI chat boat Engineer", wo: "", size: 100, days: 14 }
+    - { was: "Berufseinsteiger ML", wo: "", size: 100, days: 14 }
+    - { was: "Entry Level Engineer AI", wo: "", size: 100, days: 14 }
 
     # === ENGINEERING (non-software) ===
-    - { was: "Elektroingenieur", wo: "", size: 100, days: 14 }
+    - { was: "Fahrzeug ingenieur", wo: "", size: 100, days: 14 }
+    - { was: "Machine Learning ingenieur", wo: "", size: 100, days: 14 }
     - { was: "Maschinenbauingenieur", wo: "", size: 100, days: 14 }
     - { was: "Mechatroniker", wo: "", size: 100, days: 14 }
     - { was: "Automatisierungstechniker", wo: "", size: 100, days: 14 }
