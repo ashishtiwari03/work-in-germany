@@ -19,17 +19,13 @@
 
 🛠️ [Software Tester](#-software-tester) (0)
 
+💼 [Werkstudent & AI & ML](#-werkstudent--ai--ml) (0)
+
 💻 [Software Engineering](#-software-engineering) (4242)
 
 🤖 [Data Science & ML](#-data-science--ml) (1752)
 
 📊 [Data Engineering](#-data-engineering) (743)
-
-💼 [Research & Science](#-research--science) (500)
-
-💼 [Werkstudent & AI & ML](#-werkstudent--ai--ml) (0)
-
-💼 [Trainee & Ausbildung](#-trainee--ausbildung) (2451)
 
 💼 [Other](#-other) (10221)
 
