@@ -83,6 +83,41 @@ location_normalize:
 # Job category classification (by title keywords)
 # --------------------------------------------------------------------------
 categories:
+categories:
+  Werkstudent & AI & ML:
+    icon: "🎓"
+    # Job title must contain one of these student words...
+    must_also_contain:
+      - werkstudent
+      - working student
+      - studentische hilfskraft
+      - studentische aushilfe
+      - student assistant
+    # ...AND one of these AI words (whole words only)
+    keywords:
+      - ki
+      - ai
+      - künstliche intelligenz
+      - artificial intelligence
+      - agentic
+      - ai agent
+      - llm
+      - genai
+      - generative ai
+      - machine learning
+      - maschinelles lernen
+      - deep learning
+      - ml
+      - mlops
+      - computer vision
+      - bildverarbeitung
+      - yolo
+      - nlp
+      - data science
+      - neural
+      - neuronale
+      - rag
+      - prompt
   Software Tester:
     icon: "🛠️"
     keywords:
@@ -177,17 +212,6 @@ categories:
       - database administrator
       - dba
       - data architect
-  Werkstudent & AI & ML:
-    icon: "🎓"
-    keywords:
-      - werkstudent
-      - working student AI 
-      - studentische hilfskraft
-      - studentenjob
-      - abschlussarbeit
-      - thesis
-      - bachelor thesis
-      - master thesis
   Other:
     icon: "💼"
     keywords: []
@@ -745,19 +769,27 @@ lever:
 # ==========================================================================
 arbeitsagentur:
   searches:
+    # === WERKSTUDENT (Working Student) — ALL FIELDS ===
+    - { was: "Werkstudent KI", wo: "", size: 100, days: 14 }
+    - { was: "Werkstudent Künstliche Intelligenz", wo: "", size: 100, days: 14 }
+    - { was: "Werkstudent Data", wo: "", size: 100, days: 14 }
+    - { was: "Werkstudent", wo: "", size: 100, days: 14 }
+    - { was: "Werkstudent AI", wo: "", size: 100, days: 14 }
+    - { was: "Werkstudent Machine Learning", wo: "", size: 100, days: 14 }
+    - { was: "Werkstudent Automotive", wo: "", size: 100, days: 14 }
+    - { was: "Working Student", wo: "", size: 100, days: 14 }
+    - { was: "Studentische Hilfskraft", wo: "", size: 100, days: 14 }
+    
     # === SOFTWARE & TECH (English + German titles) ===
     - { was: "Software Tester", wo: "", size: 100, days: 14 }
     - { was: "Software Quality Assurance", wo: "", size: 100, days: 14 }
     - { was: "Automation Software Tester", wo: "", size: 100, days: 14 }
     - { was: "Software Engineer", wo: "", size: 100, days: 14 }
     - { was: "Softwareentwickler", wo: "", size: 100, days: 14 }
-    - { was: "Webentwickler", wo: "", size: 100, days: 14 }
-    - { was: "Fullstack Developer", wo: "", size: 100, days: 14 }
-    - { was: "DevOps Engineer", wo: "", size: 100, days: 14 }
     - { was: "Informatiker", wo: "", size: 100, days: 14 }
     - { was: "QA Engineer", wo: "", size: 100, days: 14 }
     - { was: "Test Engineer", wo: "", size: 100, days: 14 }
-    - { was: "Mobile Developer", wo: "", size: 100, days: 14 }
+    - { was: "Mobile & Andriod & APP Tester", wo: "", size: 100, days: 14 }
     
     # === DATA & AI ===
     - { was: "Data Scientist", wo: "", size: 100, days: 14 }
@@ -766,17 +798,6 @@ arbeitsagentur:
     - { was: "Datenanalyst", wo: "", size: 100, days: 14 }
     - { was: "Machine Learning Engineer", wo: "", size: 100, days: 14 }
     - { was: "Business Intelligence", wo: "", size: 100, days: 14 }
-    
-    # === WERKSTUDENT (Working Student) — ALL FIELDS ===
-    - { was: "Werkstudent Software", wo: "", size: 100, days: 14 }
-    - { was: "Werkstudent IT", wo: "", size: 100, days: 14 }
-    - { was: "Werkstudent Data", wo: "", size: 100, days: 14 }
-    - { was: "Werkstudent", wo: "", size: 100, days: 14 }
-    - { was: "Werkstudent AI", wo: "", size: 100, days: 14 }
-    - { was: "Werkstudent Machine Learning", wo: "", size: 100, days: 14 }
-    - { was: "Werkstudent Automotive", wo: "", size: 100, days: 14 }
-    - { was: "Working Student", wo: "", size: 100, days: 14 }
-    - { was: "Studentische Hilfskraft", wo: "", size: 100, days: 14 }
 
     # === JUNIOR / ENTRY LEVEL ===
     - { was: "Junior Software", wo: "", size: 100, days: 14 }
@@ -1004,7 +1025,7 @@ jobspy:
     - { term: "QA engineer", location: "Germany", sites: [linkedin, indeed], results_wanted: 30 }
 
     # === STUDENTS & ENTRY LEVEL ===
-    - { term: "Werkstudent & AI & ML", location: "Germany", sites: [linkedin, indeed], results_wanted: 80 }
+    - { term: "Werkstudent KI", location: "Germany", sites: [linkedin, indeed], results_wanted: 80 }
     - { term: "working student", location: "Germany", sites: [linkedin, indeed], results_wanted: 60 }
     - { term: "junior developer", location: "Germany", sites: [linkedin, indeed], results_wanted: 60 }
     - { term: "Berufseinsteiger", location: "Germany", sites: [linkedin, indeed], results_wanted: 50 }
