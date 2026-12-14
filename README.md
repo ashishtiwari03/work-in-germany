@@ -1,12 +1,12 @@
 # 🇩🇪 Work in Germany — Automated Job Board
 
-![Jobs](https://img.shields.io/badge/jobs-40898-blue)
+![Jobs](https://img.shields.io/badge/jobs-40978-blue)
 ![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1560-green)
 ![English OK](https://img.shields.io/badge/english%20OK-768-orange)
-![Companies](https://img.shields.io/badge/companies-13677-purple)
+![Companies](https://img.shields.io/badge/companies-13692-purple)
 ![Updated](https://img.shields.io/badge/updated-every%206%20hours-success)
 
-> **Fully automated** list of tech jobs in Germany, scraped from **13677 company career pages** and updated every 6 hours.
+> **Fully automated** list of tech jobs in Germany, scraped from **13692 company career pages** and updated every 6 hours.
 
 > 🔄 Unlike manual lists, this repo uses **100+ company APIs** (Greenhouse, Lever) and updates automatically via GitHub Actions.
 > Every listing is tagged with language requirements and visa sponsorship status.
@@ -19,15 +19,15 @@
 
 🛠️ [Software Tester](#-software-tester) (218)
 
-🎓 [Werkstudent & AI & ML](#-werkstudent--ai--ml) (277)
+🎓 [Werkstudent & AI & ML](#-werkstudent--ai--ml) (282)
 
-💻 [Software Engineering](#-software-engineering) (3834)
+💻 [Software Engineering](#-software-engineering) (3854)
 
-🤖 [Data Science & ML](#-data-science--ml) (1737)
+🤖 [Data Science & ML](#-data-science--ml) (1743)
 
-📊 [Data Engineering](#-data-engineering) (735)
+📊 [Data Engineering](#-data-engineering) (745)
 
-💼 [Other](#-other) (34097)
+💼 [Other](#-other) (34136)
 
 ---
 
@@ -118,7 +118,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 277 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 282 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -126,6 +126,8 @@
 | Deutsche Bahn | Werkstudent:in Objekterkennung mit Machine Learning / KI | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=54a273f1c5dc8086) |
 | Falkenwald GmbH | Werkstudent Brand Manager (m/w/d) – Grafikdesign & KI | Duisburg, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=5cb1e5caf54d8958) |
 | HOSOKAWA ALPINE Aktiengesellschaft | Werkstudent (m/w/d) im Bereich KI | Augsburg, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=adf02de79168724e) |
+| MARKANT Gruppe | Werkstudent Personalentwicklung & KI-gestützte HR-Prozesse (m/w/d) | Offenburg, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=d7a5bc8f91211752) |
+| Allianz | Working student - AI & Resilience Analytics (m/f/d) | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=af0935d3f0f2e851) |
 | Infineon Technologies | Working Student - AI Program Management (f/m/div) | Munich, BY | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=9f12b683a1b75839) |
 | adesso SE | Werkstudent/-in AI Productivity & Microsoft Copilot (all genders) | Cologne, North Rhine-Westph... | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4457110256) |
 | adesso SE | Werkstudent/-in AI Productivity & Microsoft Copilot (all genders) | Düsseldorf, North Rhine-Wes... | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4457107300) |
@@ -158,6 +160,7 @@
 | JAAI | JUST ADD AI GmbH | Werkstudent:in bei der JUST ADD AI (all genders) | Bremen, Bremen | 5 days ago | [Apply](https://www.linkedin.com/jobs/view/4497949360) |
 | statworx | Werkstudent:in AI Support & Operations | Frankfurt, Hesse | 5 days ago | [Apply](https://www.linkedin.com/jobs/view/4497964225) |
 | statworx | Werkstudent:in AI Support & Operations | Frankfurt, Hesse | 5 days ago | [Apply](https://www.linkedin.com/jobs/view/4500299678) |
+| LUMAS Art Editions GmbH | Werkstudent IT Support (m/w/d) mit Fokus KI & Automation | Berlin, BE | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=5275698960d139a5) |
 | Resmed | Working Student (m/f/d) – Talent Development, AI & Learning Experie... | Munich, BY | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=2663e5ebbbc39ce5) |
 | Infineon Technologies | Working Student – AI in Strategy (f/m/div) | Munich, BY | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=86af77e5ac4dbcd8) |
 | GrantLift | Werkstudent (m/w/d) AI & Workflow Automation | Home Office | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=01134ca0dece3ebe) |
@@ -169,15 +172,12 @@
 | Deutsche Bahn | Werkstudent:in für Microsoft Power Platform und KI-gestützte Entwic... | Leipzig, SN | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=d6dbf34dc82c3824) |
 | swipecor GmbH | Mediendesigner / Content Creator (m/w/d) – Werkstudent | KI & Socia... | Geisenhausen, BY | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=7d362740d3fb5954) |
 | Verdatherm | KI-Werkstudent | Greater Munich Metropolitan... | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4499890609) |
-| thyssenkrupp | Intern / Working Student Data Engineer – Microsoft Fabric & AI (all... | Dortmund, NW | 2026-12-07 | [Apply](https://de.indeed.com/viewjob?jk=91198a471441d7e8) |
-| PLATH Group | Werkstudent (m/w/d) KI & Automatisierung | Germany | 2026-12-07 | [Apply](https://de.indeed.com/viewjob?jk=51c012839afd7256) |
-| Stifterverband für die Deutsche ... | Studentische Hilfskraft (m/w/d) KI-Campus | Berlin, BE | 2026-12-07 | [Apply](https://de.indeed.com/viewjob?jk=16b60c5b7645c89d) |
 
 ## 💻 Software Engineering
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 3834 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 3854 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -215,6 +215,13 @@
 | Advanced Systems Engineering | Wissenschaftliche*r Mitarbeiter*in (w/m/d) Systems Engineering für ... | Paderborn, North Rhine-West... | Today | [Apply](https://www.linkedin.com/jobs/view/4501976614) |
 | Max-planck-gesellschaft | Research Software Engineer for GPU & Accelerated Computing (f/m/d) | Jena, Thuringia | Today | [Apply](https://www.linkedin.com/jobs/view/4501205923) |
 | Universität Rostock | Research Assistant (m/f/d) - Software Engineering | Rostock, MV | Today | [Apply](https://de.indeed.com/viewjob?jk=affbaaebdea32ff9) |
+| EnopAI GmbH & Co. KG | Senior Backend Engineer (all genders) | Munich, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4500301069) |
+| adesso SE | Software Engineer Golang (all genders) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/3871225288) |
+| CompuSafe Data Systems AG | Senior Softwareentwickler:in | Meckenheim, North Rhine-Wes... | Today | [Apply](https://www.linkedin.com/jobs/view/4500315729) |
+| Stadt Nürnberg | Softwareentwickler/in (m/w/d) | Nuremberg, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4501951645) |
+| Zweitag | (Senior) Frontend / Fullstack Entwickler:in (w/m/d) | Münster, North Rhine-Westph... | Today | [Apply](https://www.linkedin.com/jobs/view/4499982986) |
+| GHT GmbH & Co. KG | Softwareentwickler/in (m/w/d) | Dortmund, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=28e97c870482d951) |
+| CHECK24 | (Junior) Softwareentwickler (m/w/d) CTO Taskforce Team | Munich, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4422699126) |
 | Bonnier Media Deutschland GmbH | Senior Cloud Platform Engineer (m/w/d) - Azure & Infrastructure as ... | Munich, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501754246) |
 | KB Marketing GmbH | Softwareentwickler (m/w/d) für KI & Automatisierung - in Essen | Mülheim an der Ruhr, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=699d0ef6490ff3c7) |
 | Ignite Travel | German-Speaking Full-Stack Developer– Healthcare / MedTech | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=53f85fcc3dd303fa) |
@@ -224,19 +231,12 @@
 | KB Marketing GmbH | Softwareentwickler (m/w/d) für KI & Automatisierung - in Essen | Oberhausen, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=86ab6f8fb7aaa63c) |
 | Secair | Full Stack Engineer (m/w/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=ece842519141bc49) |
 | BV Bestseller Verlag GmbH | Junior Full Stack Developer (m/w/d) | Bochum, North Rhine-Westphalia | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4499591998) |
-| MUVOpt | Software Engineer – Mission Planning & Cooperative Autonomy (m/f/d) | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=4b10919185b08cfa) |
-| CHEFS CULINAR | Software Engineer - Angular/.net (m/w/d) | Weeze, North Rhine-Westphalia | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4500905526) |
-| Mittelstand-Recruiter | Softwareentwickler (m/w/d) für KI & Automatisierung | Essen, North Rhine-Westphalia | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501774754) |
-| KB Marketing GmbH | Softwareentwickler (m/w/d) für KI & Automatisierung - in Essen | Gladbeck, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=56f3a674222a9d98) |
-| Rakuten Global | Software Engineer III | Frankfurt, HE | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=068c56d42a46e7fd) |
-| Rakuten Global | Software Engineer III | Frankfurt, HE | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=75dff2bc4b29907a) |
-| Baader Bank AG | DevOps Engineer Platform Engineering & Operations (m/w/d) | Unterschleißheim, Bavaria | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4477682328) |
 
 ## 🤖 Data Science & ML
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 1737 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 1743 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -261,6 +261,12 @@
 | Bertrandt | Data Scientist (m/w/d) | Machine Learning & AI | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=a7198cf7071e09cb) |
 | [at] Group | Senior Data Scientist - Pharma & Life Sciences (m/w/d) | Frankfurt, Hesse | Today | [Apply](https://www.linkedin.com/jobs/view/4499987412) |
 | European Tech Recruit | Senior Machine Learning Research Engineer | Berlin Metropolitan Area | Today | [Apply](https://www.linkedin.com/jobs/view/4501987063) |
+| Bertrandt Group | Data Scientist (m/w/d) | Machine Learning & AI | Munich, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4501242700) |
+| Schwarz Corporate Solutions | Senior Data Scientist (m/w/d) | Neckarsulm, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4501980407) |
+| NEC OncoImmunity AS | Senior Data Scientist | Heidelberg, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4501973563) |
+| Tintschl Unternehmensgruppe | Data Scientist (m/w/d) Engineering | Greater Munich Metropolitan... | Today | [Apply](https://www.linkedin.com/jobs/view/4501990482) |
+| SMA Solar | Data Scientist (m/w/d) | Kassel, Hesse | Today | [Apply](https://www.linkedin.com/jobs/view/4500300975) |
+| 23DATA | Junior Data & AI Engineer m/w/d - remote - deutschlandweit | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4499947948) |
 | CLERA | Founding AI Engineer | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=447ee1cded1c0fc0) |
 | REWE GROUP | (Senior) Data Scientist Analytics (m/w/d) | Cologne, North Rhine-Westph... | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4450242231) |
 | Ignite Travel | German Speaking Senior AI Engineer | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=3e287f102fa737ea) |
@@ -284,18 +290,12 @@
 | Finanz Informatik GmbH & Co. KG | Data Scientist Karten & Payment (m/w/d) | Frankfurt, HE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=2884abedcc260685) |
 | Unternehmensgruppe Theo Müller | AI Engineer / AI Scientist (m/w/d) | Freising, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=d3573da0c1a5896e) |
 | Gesellschaft für musikalische Au... | Werkstudent - Data Analyst (m/w/d) | Munich, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=c4fa87d87e838817) |
-| REWE GROUP | (Senior) Data Analyst E-Commerce & Digital Analytics (m/w/d) | Cologne, NW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=23b4585593eb7201) |
-| Unternehmensgruppe Theo Müller | Senior AI Engineer / AI Scientist (m/w/d) | Freising, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=1a7dd7eb3e4a85fe) |
-| Jobgether | Middle AI/ML Engineer | Germany | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4499777968) |
-| NavVis | Lead Machine Learning Engineer - Geometric Spatial AI (F/M/D) | Munich, Bavaria | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4444990451) |
-| Code Compass 🧭 | AI ML Engineer | Hamburg | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4499168663) |
-| STARK | Machine Learning Engineer – Agentic Command & Control (All genders) | Munich, Bavaria | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4500177525) |
 
 ## 📊 Data Engineering
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 735 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 745 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -303,6 +303,11 @@
 | AXA Germany | Data Engineer RAG (m/w/d) | Cologne, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=b8b4a5007391694b) |
 | Power-Korn GmbH | Senior Data Engineer Microsoft Fabric (m/w/d) | Siegburg, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=c383f9ccfe328c60) |
 | Ostbayerische Technische Hochsch... | IT und Data Engineer (m/w/d) | Amberg, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=549e354885672499) |
+| Knauf Deutschland | Senior Data Engineer – Data Products & Analytics Enablement (m/f/d) | Munich, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4501260700) |
+| Zentrum für Digitale Innovatione... | Senior Data Engineer – Data Products & Analytics Enablement (m/f/d) | Munich, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4501241158) |
+| Visser & Van Baars | Senior Data Engineer Microsoft Fabric und Databricks (m/w/d) | Cologne, North Rhine-Westph... | Today | [Apply](https://www.linkedin.com/jobs/view/4500973644) |
+| MaibornWolff GmbH | Senior Data Engineer (m/w/d) | Augsburg, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4501232524) |
+| Employer Brand Anchor | Senior Data Engineer (m/w/d) | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501794084) |
 | Bissantz & Company GmbH | (Junior) KI Data Engineer (m/w/d) | Nuremberg, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=f3863e9220710745) |
 | Manos Holding AG | Data Engineer (m/w/d) | Frankfurt, HE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=676ff39628e4d9df) |
 | SNIPE Germany GmbH | Freiberuflicher Senior Data Engineer (m/w/d), Cloud-Datenplattform | Bremen, HB | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=4f83e1db9e6fc8c7) |
@@ -312,6 +317,8 @@
 | deltaplan consulting partner | Data Engineer Predictive Quality (w/m/d) | Konstanz, BW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=73d94a322f08c984) |
 | BLP | Finance Systems & Data Engineer | Munich, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=bb255bf6d8a68aaf) |
 | BMW Group | Werkstudent Data Analytics & Data Engineering (w/m/x) | Munich, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=572dff8da245a31c) |
+| adjoe | Senior Data Engineer (f/m/d) | Hamburg | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4499143907) |
+| KRALLMANN AG | Senior Data Engineer - Azure Cloud (m/w/d) | Berlin, Berlin | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4499508161) |
 | Booz Allen Hamilton | Data Engineer | Stuttgart, BW | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=c65f3137c979b6be) |
 | Booz Allen Hamilton | Data Engineer | Stuttgart, BW | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=d807b34a5f5f4989) |
 | Advantest | Senior Data Engineer (m/f/d) | Böblingen, BW | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=1cee67fef7925ef5) |
@@ -333,6 +340,8 @@
 | YER Deutschland | Principal (Senior) Data Engineer (SAP, Databricks & AI) (m/f/d) @Sc... | Greater Munich Metropolitan... | 5 days ago | [Apply](https://www.linkedin.com/jobs/view/4497984187) |
 | Haeger Consulting GmbH | Trainee Data Engineering* | Bonn, North Rhine-Westphalia | 5 days ago | [Apply](https://www.linkedin.com/jobs/view/4497939367) |
 | talentsconnect AG | Senior Data Engineer (m/w/d) | Cologne, North Rhine-Westph... | 5 days ago | [Apply](https://www.linkedin.com/jobs/view/4497956381) |
+| ATOSS Software SE | Data Engineer (m/f/d) dbt & Snowflake | Munich, Bavaria | 5 days ago | [Apply](https://www.linkedin.com/jobs/view/4499376527) |
+| Jobgether | Data Engineer | Germany | 5 days ago | [Apply](https://www.linkedin.com/jobs/view/4499083320) |
 | Deutsche Kreditbank AG | Data Engineer - Retail Banking (m/w/d) | Berlin, BE | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=66f21ef9536a18d8) |
 | Leibniz-Institut für Gewässeröko... | Postdoctoral Researcher in enhanced modeling of coupled ecosystem f... | Berlin, BE | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=e4e6fbe6b6c52ba3) |
 | A11 | Staff Data Engineer (m/f/d) | Berlin, BE | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=73dc7c9037438ac7) |
@@ -340,21 +349,12 @@
 | A11 | Lead Data Engineer (m/f/d) | Berlin, BE | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=dd2723d12d22bc03) |
 | areto. | Data Engineer – Databricks (m/w/d) | Berlin, Berlin | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4497430454) |
 | A11 | Principal Data Engineer (m/f/d) | Berlin, Berlin | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4500015640) |
-| A11 | Lead Data Engineer (m/f/d) | Berlin, Berlin | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4500027096) |
-| areto. | Senior Data Engineer – Microsoft Azure, Fabric & Databricks (m/w/d) | Cologne, North Rhine-Westph... | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4497418836) |
-| Helios Kliniken | Data Engineer / Senior Data Engineer (m/w/d) | Berlin, Berlin | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4499002908) |
-| Amazon | Data Engineer I, EU AMXL BIT | Munich, Bavaria | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4500045248) |
-| Visser & Van Baars | Senior Data Engineer Microsoft Fabric und Databricks (m/w/d) | Cologne, North Rhine-Westph... | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4499010429) |
-| A11 | Staff Data Engineer (m/f/d) | Berlin, Berlin | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4500016702) |
-| Campana & Schott Business Servic... | Technology Consultant (w/m/d) Data Engineering & BI | Frankfurt, HE | 2026-12-07 | [Apply](https://de.indeed.com/viewjob?jk=a1cc625bec8fd3d9) |
-| PwC Deutschland | Data Engineer (w/m/d) | Stuttgart, Baden-Württemberg | 2026-12-07 | [Apply](https://www.linkedin.com/jobs/view/4498476270) |
-| Sogeti | (Senior) Cloud Data Engineer (w/m/d) | Greater Munich Metropolitan... | 2026-12-07 | [Apply](https://www.linkedin.com/jobs/view/4371091477) |
 
 ## 💼 Other
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 34097 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 34136 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -411,4 +411,4 @@
 
 ---
 
-*Last updated: 2026-12-14 19:21 UTC • Total: 40898 jobs across 13677 companies*
+*Last updated: 2026-12-14 19:30 UTC • Total: 40978 jobs across 13692 companies*
