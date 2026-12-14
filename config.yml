@@ -87,6 +87,7 @@ categories:
     icon: "🛠️"
     keywords:
       - Software Quality Assurance
+      - Softwaretester
       - Software tester
       - Software Test web
       - software tester application
@@ -747,7 +748,7 @@ arbeitsagentur:
     # === SOFTWARE & TECH (English + German titles) ===
     - { was: "Software Tester", wo: "", size: 100, days: 14 }
     - { was: "Software Quality Assurance", wo: "", size: 100, days: 14 }
-    - { was: " Automation Software Tester", wo: "", size: 100, days: 14 }
+    - { was: "Automation Software Tester", wo: "", size: 100, days: 14 }
     - { was: "Software Engineer", wo: "", size: 100, days: 14 }
     - { was: "Softwareentwickler", wo: "", size: 100, days: 14 }
     - { was: "Webentwickler", wo: "", size: 100, days: 14 }
@@ -991,6 +992,7 @@ workday:
 jobspy:
   searches:
     # === TECH ===
+    - { term: "software tester", location: "Germany", sites: [linkedin, indeed, glassdoor], results_wanted: 80 }
     - { term: "software engineer", location: "Germany", sites: [linkedin, indeed, glassdoor], results_wanted: 80 }
     - { term: "data scientist", location: "Germany", sites: [linkedin, indeed, glassdoor], results_wanted: 60 }
     - { term: "machine learning engineer", location: "Germany", sites: [linkedin, indeed, glassdoor], results_wanted: 50 }
@@ -999,38 +1001,13 @@ jobspy:
     - { term: "backend developer", location: "Germany", sites: [linkedin, indeed], results_wanted: 50 }
     - { term: "data engineer", location: "Germany", sites: [linkedin, indeed], results_wanted: 50 }
     - { term: "cloud engineer", location: "Germany", sites: [linkedin, indeed], results_wanted: 40 }
-    - { term: "IT security engineer", location: "Germany", sites: [linkedin, indeed], results_wanted: 40 }
-    - { term: "SAP consultant Germany", location: "Germany", sites: [linkedin, indeed], results_wanted: 40 }
     - { term: "QA engineer", location: "Germany", sites: [linkedin, indeed], results_wanted: 30 }
 
-    # === PRODUCT, DESIGN, MANAGEMENT ===
-    - { term: "product manager tech", location: "Germany", sites: [linkedin, indeed], results_wanted: 50 }
-    - { term: "UX designer", location: "Germany", sites: [linkedin, indeed], results_wanted: 40 }
-    - { term: "scrum master", location: "Germany", sites: [linkedin, indeed], results_wanted: 30 }
-    - { term: "project manager IT", location: "Germany", sites: [linkedin, indeed], results_wanted: 40 }
-
-    # === BUSINESS & FINANCE ===
-    - { term: "business analyst", location: "Germany", sites: [linkedin, indeed], results_wanted: 50 }
-    - { term: "management consultant", location: "Germany", sites: [linkedin, indeed], results_wanted: 40 }
-    - { term: "finance manager", location: "Germany", sites: [linkedin, indeed], results_wanted: 40 }
-    - { term: "controller", location: "Germany", sites: [linkedin, indeed], results_wanted: 40 }
-
-    # === MARKETING & SALES ===
-    - { term: "marketing manager", location: "Germany", sites: [linkedin, indeed], results_wanted: 50 }
-    - { term: "sales manager", location: "Germany", sites: [linkedin, indeed], results_wanted: 40 }
-    - { term: "customer success manager", location: "Germany", sites: [linkedin, indeed], results_wanted: 30 }
-
     # === STUDENTS & ENTRY LEVEL ===
-    - { term: "Werkstudent", location: "Germany", sites: [linkedin, indeed], results_wanted: 80 }
+    - { term: "Werkstudent & AI & ML", location: "Germany", sites: [linkedin, indeed], results_wanted: 80 }
     - { term: "working student", location: "Germany", sites: [linkedin, indeed], results_wanted: 60 }
-    - { term: "Praktikum", location: "Germany", sites: [linkedin, indeed], results_wanted: 80 }
-    - { term: "internship", location: "Germany", sites: [linkedin, indeed], results_wanted: 60 }
-    - { term: "Ausbildung Fachinformatiker", location: "Germany", sites: [linkedin, indeed], results_wanted: 50 }
-    - { term: "Duales Studium IT", location: "Germany", sites: [linkedin, indeed], results_wanted: 40 }
-    - { term: "trainee program", location: "Germany", sites: [linkedin, indeed], results_wanted: 50 }
     - { term: "junior developer", location: "Germany", sites: [linkedin, indeed], results_wanted: 60 }
     - { term: "Berufseinsteiger", location: "Germany", sites: [linkedin, indeed], results_wanted: 50 }
-    - { term: "graduate program Germany", location: "Germany", sites: [linkedin, indeed], results_wanted: 40 }
 
     # === RESEARCH ===
     - { term: "wissenschaftlicher Mitarbeiter Informatik", location: "Germany", sites: [linkedin, indeed], results_wanted: 40 }
