@@ -1,12 +1,12 @@
 # 🇩🇪 Work in Germany — Automated Job Board
 
-![Jobs](https://img.shields.io/badge/jobs-40809-blue)
+![Jobs](https://img.shields.io/badge/jobs-40898-blue)
 ![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1560-green)
-![English OK](https://img.shields.io/badge/english%20OK-767-orange)
-![Companies](https://img.shields.io/badge/companies-13661-purple)
+![English OK](https://img.shields.io/badge/english%20OK-768-orange)
+![Companies](https://img.shields.io/badge/companies-13677-purple)
 ![Updated](https://img.shields.io/badge/updated-every%206%20hours-success)
 
-> **Fully automated** list of tech jobs in Germany, scraped from **13661 company career pages** and updated every 6 hours.
+> **Fully automated** list of tech jobs in Germany, scraped from **13677 company career pages** and updated every 6 hours.
 
 > 🔄 Unlike manual lists, this repo uses **100+ company APIs** (Greenhouse, Lever) and updates automatically via GitHub Actions.
 > Every listing is tagged with language requirements and visa sponsorship status.
@@ -17,17 +17,17 @@
 
 ## 📂 Browse Jobs by Category
 
-🛠️ [Software Tester](#-software-tester) (221)
+🛠️ [Software Tester](#-software-tester) (218)
 
-🎓 [Werkstudent & AI & ML](#-werkstudent--ai--ml) (3795)
+🎓 [Werkstudent & AI & ML](#-werkstudent--ai--ml) (277)
 
-💻 [Software Engineering](#-software-engineering) (3835)
+💻 [Software Engineering](#-software-engineering) (3834)
 
-🤖 [Data Science & ML](#-data-science--ml) (1752)
+🤖 [Data Science & ML](#-data-science--ml) (1737)
 
-📊 [Data Engineering](#-data-engineering) (742)
+📊 [Data Engineering](#-data-engineering) (735)
 
-💼 [Other](#-other) (30464)
+💼 [Other](#-other) (34097)
 
 ---
 
@@ -59,7 +59,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 221 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 218 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -118,66 +118,66 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 3795 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 277 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
-| Rocket Search | Werkstudent Office Management / Recruiting Assistant (m/w/d) | Essen, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=cb4b5468944b07df) |
-| getmomo | Werkstudent Operations Analyst (m/w/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=f975432032c6702f) |
-| shyftplan | Werkstudent im Sales Development (m/w/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4499982275) |
-| Jobster | Werkstudent:in Energiewirtschaft (m/w/d) - Studentjob.de | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4500998341) |
-| shyftplan | Werkstudent im Vertrieb (m/w/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4499977649) |
-| Jobster | Werkstudent Group Controlling / HQ Controlling (m/w/d) - Jobbird.com | Stuttgart, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4501227462) |
-| REWE | Werkstudent Operations Solutions REWE E-Food (m/w/d) | Cologne, North Rhine-Westph... | Today | [Apply](https://www.linkedin.com/jobs/view/4502209868) |
-| GEMEINSCHAFTSPRAXIS SONNE | EmpfangsmitarbeiterIn/WerkstudentIn (m/w/d) Arztpraxis | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=5b056ec99aca8018) |
-| Privatbüro Berlin | Werkstudent (m/w/d) Bauherrenassistenz – Villensanierung | Berlin-Kreuzberg, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=e61597b76985b614) |
-| Custodos | Werkstudent Vertrieb (m/w/d), vor Ort in Berlin | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=07e81d0aea303662) |
-| KB Marketing GmbH | Werkstudent (m/w/d) Büroassistenz & Buchhaltung | Essen, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=6087cdcccfadc389) |
-| Jobster | Werkstudent Group Controlling / HQ Controlling (m/w/d) - Jobbird.com | Stuttgart, Baden-Württemberg | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4500593902) |
-| Takeda Pharmaceuticals | Werkstudent Marketing & Vertrieb (w/m/d) | Berlin, BE | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=ed6cdbc1a6405d3b) |
-| Enpal | Werkstudent:in Booking Manager:in (w/m/d) | Berlin, Berlin | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4475950136) |
-| 🚀 Celonis | Working Student - Master's Thesis in Process Intelligence  | Aachen | 3 days ago | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8068519003?gh_jid=8068519003) |
-| ZDF | Werkstudent*in Berlin (AID) | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=0f911cb024f2dde4) |
-| Rese Moden | Werkstudent (m/w/d) Content Creation & Social Media Damenmode | Neuss, NW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=2c5fd4f52c6c9fd4) |
-| Alexianer | Studentische Hilfskraft mwd | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=73b9eb434efa02f1) |
-| enomyc GmbH | Werkstudent Marketing (w/m/d) | Hamburg, HH | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=c063c59ed95b0d5b) |
-| Lipptaste GmbH | Servicekraft/Barista Werkstudent Haferkater Hamburg Dammtor/Hbf | Hamburg, HH | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=a51ad623f1972fae) |
-| BIM Berliner Immobilienmanagemen... | Werkstudent:in (m/w/d) | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=0e62323fcfd204d8) |
-| Mercedes-Benz Tech Innovation | Werkstudent Office & Location Management (m/w/d/x) | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=2e69267c91682dcd) |
-| Sana | Werkstudent (m/w/d) Medizincontrolling – MD-Management und Auswertu... | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=7f57d40f059f4719) |
-| Vivira Health Lab | Werkstudent*in People & Culture (m/w/d) | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=6131bab15d414e83) |
-| Montblanc | Werkstudent Communications & Events (m/w/d) | Hamburg, HH | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=f65bcb441d8a39c6) |
-| Jörg Eickeler Beratung - Organis... | Werkstudent:in Bürokraft / Projektassistenz (m/w/d) | Düsseldorf, NW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=283241b1c58842e8) |
-| Hapag-Lloyd AG | Werkstudent (m/w/d) Customer Service Documentation | Hamburg, HH | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=764c4cb207dda6e6) |
-| BD24 Berlin Direkt Versicherung AG | Werkstudent im Marketing und Vertrieb (m/w/d) | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=a46ba74fa884d6e5) |
-| Vivira Health Lab | Werkstudent*in People & Culture | Berlin, Berlin | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4499169962) |
-| ZDF | Werkstudent*in (Personalrat in Berlin) | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=f17d449c3bef42b0) |
-| TAG Immobilien AG | Werkstudent im Gerichtlichen Mietinkasso m/w/d | Berlin | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4499146610) |
-| Infineon Technologies | Master Thesis - Real Time Signal Processing for Embedded Systems (f... | Munich, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=54658bb0ecbbef8e) |
-| L'Oréal | Werkstudent (m/w/d) - IT Digital Retail & Beauty Tech ab April 2027 | Düsseldorf, NW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=d90632c178d22e90) |
-| BIM Berliner Immobilienmanagemen... | Werkstudent:in (m/w/d) | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=896972f5762f03f8) |
-| Adler Vertriebs GmbH & Co. Werbe... | Werkstudenten Product Management | Saarbrücken, SL | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=6a6be45bd310ce98) |
-| L'Oréal | Werkstudent (m/w/d) im Purchasing ab April 2027 | Düsseldorf, NW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=23a1594b6692ba2a) |
-| Valeo | Werkstudent (m/w/d) im Bereich R&D | Friedrichsdorf, HE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=8509f8ddd8294c7c) |
-| Dassault Systèmes | Werkstudent (m/w/d) - Digital Software Training SIMULIA | Karlsruhe, BW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=b47d245bfa218d23) |
-| OEC GmbH & Co. KG | Werkstudent Finance & Accounting (m/w/d) - Administration | Frankfurt, HE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=c529bcc0f296ea89) |
-| medatixx | Werkstudent (m/w/d) im Neukundenvertrieb | Bamberg, Bavaria | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4499136844) |
+| STARTFABRIK GmbH | Werkstudent:in KI & Prozesse | Siegburg, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=5e6f4489f4cf67f6) |
+| Deutsche Bahn | Werkstudent:in Objekterkennung mit Machine Learning / KI | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=54a273f1c5dc8086) |
+| Falkenwald GmbH | Werkstudent Brand Manager (m/w/d) – Grafikdesign & KI | Duisburg, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=5cb1e5caf54d8958) |
+| HOSOKAWA ALPINE Aktiengesellschaft | Werkstudent (m/w/d) im Bereich KI | Augsburg, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=adf02de79168724e) |
+| Infineon Technologies | Working Student - AI Program Management (f/m/div) | Munich, BY | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=9f12b683a1b75839) |
+| adesso SE | Werkstudent/-in AI Productivity & Microsoft Copilot (all genders) | Cologne, North Rhine-Westph... | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4457110256) |
+| adesso SE | Werkstudent/-in AI Productivity & Microsoft Copilot (all genders) | Düsseldorf, North Rhine-Wes... | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4457107300) |
 | Studydrive | Werkstudent*in Data & AI in Commercial Effectiveness | Berlin, Berlin | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4499788547) |
-| Oatsome GmbH | Werkstudent (m/w/d) Einkauf & Supply Chain | Frankfurt, HE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=b1cbed8bcc3fe869) |
-| ALDI SÜD | Studentenjob Verkauf (m/w/d) | Schweinfurt, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=5d59fe409be6aed6) |
-| FION Energy GmbH | Werkstudent Business Operations (Cleantech) | Berlin, BE | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=b974a6b7160b6db4) |
-| Fugro | Werkstudent Recruiting (m/w/d) | Berlin, BE | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=f5b45ee897e1f511) |
-| shyftplan | Werkstudent im Sales Development (m/w/d) | Berlin, Berlin | 4 days ago | [Apply](https://www.linkedin.com/jobs/view/4500685474) |
-| shyftplan | Werkstudent im Vertrieb (m/w/d) | Berlin, Berlin | 4 days ago | [Apply](https://www.linkedin.com/jobs/view/4500684483) |
-| HW Gründerkapital | Werkstudent Outbound Sales - Partnerakquise Handwerk (m/w/d) | Munich, Bavaria | 4 days ago | [Apply](https://www.linkedin.com/jobs/view/4498332769) |
-| HOFMANN KLAFSKY & FERTIG PARTNER... | Mitarbeiter Sekretariat als Minijob / Werkstudent (m/w/d) in Steuer... | Frankfurt, HE | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=edbddf336e9f1516) |
-| Landhotel Neunburg | Werkstudent:in oder Minijob (m/w/d) Marketing & Tourismus | Home Office | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=be1448cf1b0c64c2) |
+| BMW Group | Werkstudent Digitalisierung und KI im Customer Support Logistik (w/... | Munich, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=20105f3238fa6644) |
+| LEHMANN HUEBER Immobilien | Werkstudent KI & Automation (m/w/d) | Munich, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=e4a3aaec041ce5b0) |
+| io-consultants | Werkstudent KI & Copilot-Anwendungen in der Fabrikplanung (w/m/d) | Heidelberg, BW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=bbb6f11a7bc1258e) |
+| DOCMAiTE | Werkstudent:in Software Engineering (m/w/d) - Python / KI / Web-Ser... | Oldenburg, NI | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=1c417a94034ef6d1) |
+| BMW Group | Werkstudent Fahrzeugtypzulassung und KI-gestützte Prozessoptimierun... | Munich, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=04c2376e1f63c5f7) |
+| Software- und Systemtechnik | Werkstudent Softwareentwicklung & Machine Learning (all genders) | Dortmund, NW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=c0098465db922b3d) |
+| PUMA | Working Student Data Analytics & AI Projects & Communication | Herzogenaurach, BY | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=fd4f7cee53503e84) |
+| Clariant | Working Student - Data Science / Chemical Engineering (m/f/d) | Munich, BY | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=3aaca95934310a83) |
+| IMMOWAY | Werkstudent (m/w/d) KI-gestützte Prozessautomatisierung (Claude Code) | Munich, BY | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=50aa7b9ac0123e42) |
+| Zurich Insurance | Werkstudent Künstliche Intelligenz im Kundenservice (m/w/d) | Cologne, NW | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=1b969d57467659e0) |
+| Böllhoff Gruppe | Werkstudent AI Engineering (m/w/d) | Bielefeld, NW | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=cce4d1cd3862409c) |
+| DEUTZ | Werkstudent (m/w/d) AI Enablement | Cologne, NW | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=54fe01df59930f89) |
+| STRABAG | Werkstudent:in (m/w/d) Digital Construction – BIM & KI-Innovation | Frankfurt, HE | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=8fe27a31bc573c06) |
+| Böllhoff Gruppe | Werkstudent AI Community & Events (m/w/d) | Bielefeld, NW | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=3b6d0974108de615) |
+| Siemens Healthineers | Werkstudent*in (w/m/d) AI & Automation | Erlangen, BY | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=ba679a5749d607af) |
+| io-consultants | Werkstudent KI-Strategie & Digitale Transformation (w/m/d) | Heidelberg, BW | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=b019bbf5046dbcef) |
+| Zurich Insurance | Werkstudent Künstliche Intelligenz im Kundenservice (m/w/d) | Cologne, North Rhine-Westph... | 4 days ago | [Apply](https://www.linkedin.com/jobs/view/4499711573) |
+| IMMOWAY | Werkstudent (m/w/d) KI-gestützte Prozessautomatisierung (Claude Code) | Munich, Bavaria | 4 days ago | [Apply](https://www.linkedin.com/jobs/view/4498755214) |
+| Verisana GmbH | Werkstudent Social Media & AI Content Creation (m/w/d) – 100 % Remote | Home Office | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=f96739f1920b4097) |
+| GORNATION GmbH | Werkstudent (m/w/d) Software & KI | Münster, NW | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=c511dea9c1cea1d0) |
+| STATWORX | Werkstudent:in AI Support & Operations | Frankfurt, HE | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=f40f2e140b00d5b5) |
+| SAM Stahlturm- & Apparatebau Mag... | Werkstudent (m/w/d) KI-Strategie | Magdeburg, ST | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=e40b5ef2c54c64df) |
+| JUST ADD AI GmbH | Werkstudent:in bei der JUST ADD AI (all genders) | Bremen, HB | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=919366af6a2f2947) |
+| Merz Pharma GmbH & Co. KGa | Werkstudent / Praktikant Digital Innovation & AI (gn) | Frankfurt, HE | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=53ab47f330491740) |
+| Omterra | Werkstudent (w/m/d) Künstliche Intelligenz (KI) / Large Language Mo... | Munich, BY | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=ac7239bd865e64f0) |
+| JAAI | JUST ADD AI GmbH | Werkstudent:in bei der JUST ADD AI (all genders) | Bremen, Bremen | 5 days ago | [Apply](https://www.linkedin.com/jobs/view/4497949360) |
+| statworx | Werkstudent:in AI Support & Operations | Frankfurt, Hesse | 5 days ago | [Apply](https://www.linkedin.com/jobs/view/4497964225) |
+| statworx | Werkstudent:in AI Support & Operations | Frankfurt, Hesse | 5 days ago | [Apply](https://www.linkedin.com/jobs/view/4500299678) |
+| Resmed | Working Student (m/f/d) – Talent Development, AI & Learning Experie... | Munich, BY | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=2663e5ebbbc39ce5) |
+| Infineon Technologies | Working Student – AI in Strategy (f/m/div) | Munich, BY | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=86af77e5ac4dbcd8) |
+| GrantLift | Werkstudent (m/w/d) AI & Workflow Automation | Home Office | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=01134ca0dece3ebe) |
+| ENERCON | Werkstudent AI & Data Engineering (m/w/d) | Aurich, NI | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=cea4b79eaf1f5fe4) |
+| anest Gruppe | Werkstudent (m/w/d) Digitalisierung & KI | Munich, BY | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=9f2fd2bca596ae12) |
+| TÜV Rheinland Group | Werkstudent*in AI Development & Operations (w/m/d) | Cologne, NW | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=895030266c090f72) |
+| Omterra | Werkstudent (w/m/d) SAP S/4HANA Transformation – Data, AI & Automation | Hamburg, HH | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=0cc66a4fefc52fa9) |
+| swipecor GmbH | Online Marketing Manager / KI & Social Media Manager (m/w/d) – Werk... | Geisenhausen, BY | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=59122de67ffd3a96) |
+| Deutsche Bahn | Werkstudent:in für Microsoft Power Platform und KI-gestützte Entwic... | Leipzig, SN | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=d6dbf34dc82c3824) |
+| swipecor GmbH | Mediendesigner / Content Creator (m/w/d) – Werkstudent | KI & Socia... | Geisenhausen, BY | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=7d362740d3fb5954) |
+| Verdatherm | KI-Werkstudent | Greater Munich Metropolitan... | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4499890609) |
+| thyssenkrupp | Intern / Working Student Data Engineer – Microsoft Fabric & AI (all... | Dortmund, NW | 2026-12-07 | [Apply](https://de.indeed.com/viewjob?jk=91198a471441d7e8) |
+| PLATH Group | Werkstudent (m/w/d) KI & Automatisierung | Germany | 2026-12-07 | [Apply](https://de.indeed.com/viewjob?jk=51c012839afd7256) |
+| Stifterverband für die Deutsche ... | Studentische Hilfskraft (m/w/d) KI-Campus | Berlin, BE | 2026-12-07 | [Apply](https://de.indeed.com/viewjob?jk=16b60c5b7645c89d) |
 
 ## 💻 Software Engineering
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 3835 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 3834 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -236,7 +236,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 1752 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 1737 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -258,6 +258,9 @@
 | Detlev Louis Motorrad-Vertriebsg... | Senior Analytics Engineer / BI Specialist Qlik (m/w/d) Hamburg | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=3a6543a52a709d79) |
 | Universität Rostock | Research Assistant (m/f/d) - Machine Learning for Spatiotemporal Pr... | Rostock, MV | Today | [Apply](https://de.indeed.com/viewjob?jk=d78f45435e4d75f6) |
 | Universität Rostock | Research Assistant (m/f/d) - Machine Learning | Rostock, MV | Today | [Apply](https://de.indeed.com/viewjob?jk=d6acb8930872f3cc) |
+| Bertrandt | Data Scientist (m/w/d) | Machine Learning & AI | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=a7198cf7071e09cb) |
+| [at] Group | Senior Data Scientist - Pharma & Life Sciences (m/w/d) | Frankfurt, Hesse | Today | [Apply](https://www.linkedin.com/jobs/view/4499987412) |
+| European Tech Recruit | Senior Machine Learning Research Engineer | Berlin Metropolitan Area | Today | [Apply](https://www.linkedin.com/jobs/view/4501987063) |
 | CLERA | Founding AI Engineer | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=447ee1cded1c0fc0) |
 | REWE GROUP | (Senior) Data Scientist Analytics (m/w/d) | Cologne, North Rhine-Westph... | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4450242231) |
 | Ignite Travel | German Speaking Senior AI Engineer | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=3e287f102fa737ea) |
@@ -287,15 +290,12 @@
 | NavVis | Lead Machine Learning Engineer - Geometric Spatial AI (F/M/D) | Munich, Bavaria | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4444990451) |
 | Code Compass 🧭 | AI ML Engineer | Hamburg | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4499168663) |
 | STARK | Machine Learning Engineer – Agentic Command & Control (All genders) | Munich, Bavaria | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4500177525) |
-| Covestro | Applied AI Engineer – Data & Analytics Platform (m/f/d) – with sala... | Leverkusen, NW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=e446a00839bc7621) |
-| Checkmate Commerce GmbH | AI Engineer (m/w/d) | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=daa826dd8c379e10) |
-| SNIPE Germany GmbH | Freiberuflicher Consultant Business Intelligence & Analytics (m/w/d) | Bremen, HB | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=a95b475f38a715ec) |
 
 ## 📊 Data Engineering
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 742 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 735 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -311,6 +311,7 @@
 | Daiichi Sankyo Europe GmbH | Data Engineer (m/f/d) | Munich, Bavaria | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4500190054) |
 | deltaplan consulting partner | Data Engineer Predictive Quality (w/m/d) | Konstanz, BW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=73d94a322f08c984) |
 | BLP | Finance Systems & Data Engineer | Munich, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=bb255bf6d8a68aaf) |
+| BMW Group | Werkstudent Data Analytics & Data Engineering (w/m/x) | Munich, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=572dff8da245a31c) |
 | Booz Allen Hamilton | Data Engineer | Stuttgart, BW | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=c65f3137c979b6be) |
 | Booz Allen Hamilton | Data Engineer | Stuttgart, BW | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=d807b34a5f5f4989) |
 | Advantest | Senior Data Engineer (m/f/d) | Böblingen, BW | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=1cee67fef7925ef5) |
@@ -344,7 +345,6 @@
 | Helios Kliniken | Data Engineer / Senior Data Engineer (m/w/d) | Berlin, Berlin | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4499002908) |
 | Amazon | Data Engineer I, EU AMXL BIT | Munich, Bavaria | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4500045248) |
 | Visser & Van Baars | Senior Data Engineer Microsoft Fabric und Databricks (m/w/d) | Cologne, North Rhine-Westph... | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4499010429) |
-| ENERCON | Werkstudent AI & Data Engineering (m/w/d) | Aurich, NI | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=cea4b79eaf1f5fe4) |
 | A11 | Staff Data Engineer (m/f/d) | Berlin, Berlin | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4500016702) |
 | Campana & Schott Business Servic... | Technology Consultant (w/m/d) Data Engineering & BI | Frankfurt, HE | 2026-12-07 | [Apply](https://de.indeed.com/viewjob?jk=a1cc625bec8fd3d9) |
 | PwC Deutschland | Data Engineer (w/m/d) | Stuttgart, Baden-Württemberg | 2026-12-07 | [Apply](https://www.linkedin.com/jobs/view/4498476270) |
@@ -354,7 +354,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 30464 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 34097 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -386,6 +386,7 @@
 | Universitätsmedizin Göttingen UMG | PhD Positions in Chromatin Biology, Biochemistry and Genomics (f/m/d) | Göttingen, NI | Today | [Apply](https://de.indeed.com/viewjob?jk=63bac9cab091b97a) |
 | Omterra | Finance Data Enablement Engineer (f/m/d) | Erlangen, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=eeb5548ef38e92ca) |
 | Miralot | Working Student Content & Community | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=442a508aeab12877) |
+| Rocket Search | Werkstudent Office Management / Recruiting Assistant (m/w/d) | Essen, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=cb4b5468944b07df) |
 | ingage media | Eventhelfer / Auf- und Abbauhelfer (m/w/d) – Stuttgart | Stuttgart, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=6c5b1c2f7e272945) |
 | Siemens Healthineers | Foundation AI Scientist (f/m/d) | Erlangen, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4499936543) |
 | 🌍 Wolt | Retail Sales Manager | Stuttgart | Today | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8434461) |
@@ -407,8 +408,7 @@
 | 🌍 Elastic | Consulting Architect (Public sector) | Germany | Today | [Apply](https://jobs.elastic.co/jobs?gh_jid=8377579&gh_jid=8377579) |
 | 🚀 Celonis | Senior AI Transformation & Innovation Consultant | Munich | Today | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8203723003?gh_jid=8203723003) |
 | 🚀 Celonis | Senior Applied AI Solution Engineer | Munich | Today | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8204700003?gh_jid=8204700003) |
-| 🚀 Celonis | Senior Applied Value Engineer | Munich | Today | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8204698003?gh_jid=8204698003) |
 
 ---
 
-*Last updated: 2026-12-14 19:13 UTC • Total: 40809 jobs across 13661 companies*
+*Last updated: 2026-12-14 19:21 UTC • Total: 40898 jobs across 13677 companies*
