@@ -104,15 +104,28 @@ def normalize_location(location: str, config: dict) -> str:
 # ---------------------------------------------------------------------------
 # Category classification
 # ---------------------------------------------------------------------------
+def _has_word(text: str, words: list) -> bool:
+    """True if any word/phrase appears as a whole word (so 'ki' won't match 'kinder')."""
+    for w in words:
+        pattern = r"(?<![a-z0-9äöüß])" + re.escape(w.lower()) + r"(?![a-z0-9äöüß])"
+        if re.search(pattern, text):
+            return True
+    return False
+
 def classify_category(title: str, config: dict) -> str:
     """Classify job title into a category."""
     t = title.lower()
     for cat_name, cat_cfg in config["categories"].items():
+        required = cat_cfg.get("must_also_contain")
+        if required:
+            # Category needs BOTH: a word from 'must_also_contain' AND a keyword
+            if _has_word(t, required) and _has_word(t, cat_cfg.get("keywords", [])):
+                return cat_name
+            continue
         for kw in cat_cfg.get("keywords", []):
             if kw.lower() in t:
                 return cat_name
     return "Other"
-
 
 # ---------------------------------------------------------------------------
 # Language & visa detection from description
