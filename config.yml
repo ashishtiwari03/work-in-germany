@@ -177,7 +177,7 @@ categories:
       - database administrator
       - dba
       - data architect
-  Werkstudent & Internship:
+  Werkstudent & AI & ML:
     icon: "🎓"
     keywords:
       - werkstudent
@@ -992,7 +992,7 @@ workday:
 jobspy:
   searches:
     # === TECH ===
-    - { term: "software tester", location: "Germany", sites: [linkedin, indeed, glassdoor], results_wanted: 80 }
+    - { term: "software Tester", location: "Germany", sites: [linkedin, indeed, glassdoor], results_wanted: 80 }
     - { term: "software engineer", location: "Germany", sites: [linkedin, indeed, glassdoor], results_wanted: 80 }
     - { term: "data scientist", location: "Germany", sites: [linkedin, indeed, glassdoor], results_wanted: 60 }
     - { term: "machine learning engineer", location: "Germany", sites: [linkedin, indeed, glassdoor], results_wanted: 50 }
