@@ -1040,6 +1040,11 @@ def main():
         j["category"] = classify_category(j.get("title", ""), config)
     log.info("Re-classified all jobs with current category keywords")
 
+    # Re-classify ALL jobs (old + new) with the latest keywords from config.yml
+    for j in merged:
+        j["category"] = classify_category(j.get("title", ""), config)
+    log.info("Re-classified all jobs with current category keywords")
+    
     stats = compute_stats(merged)
     log.info(f"Final: {stats['total_jobs']} jobs | {stats['companies_tracked']} companies | {stats['visa_friendly']} visa-friendly | {stats['english_friendly']} english-ok")
 
