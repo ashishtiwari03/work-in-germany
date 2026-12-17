@@ -1,12 +1,12 @@
 # 🇩🇪 Work in Germany — Automated Job Board
 
-![Jobs](https://img.shields.io/badge/jobs-40591-blue)
-![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1658-green)
-![English OK](https://img.shields.io/badge/english%20OK-774-orange)
-![Companies](https://img.shields.io/badge/companies-13543-purple)
+![Jobs](https://img.shields.io/badge/jobs-40839-blue)
+![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1682-green)
+![English OK](https://img.shields.io/badge/english%20OK-785-orange)
+![Companies](https://img.shields.io/badge/companies-13580-purple)
 ![Updated](https://img.shields.io/badge/updated-every%206%20hours-success)
 
-> **Fully automated** list of tech jobs in Germany, scraped from **13543 company career pages** and updated every 6 hours.
+> **Fully automated** list of tech jobs in Germany, scraped from **13580 company career pages** and updated every 6 hours.
 
 > 🔄 Unlike manual lists, this repo uses **100+ company APIs** (Greenhouse, Lever) and updates automatically via GitHub Actions.
 > Every listing is tagged with language requirements and visa sponsorship status.
@@ -17,33 +17,33 @@
 
 ## 📂 Browse Jobs by Category
 
-💻 [Software Engineering](#-software-engineering) (4242)
+💻 [Software Engineering](#-software-engineering) (4266)
 
-🤖 [Data Science & ML](#-data-science--ml) (1749)
+🤖 [Data Science & ML](#-data-science--ml) (1754)
 
-📊 [Data Engineering](#-data-engineering) (741)
+📊 [Data Engineering](#-data-engineering) (743)
 
-🏗️ [Infrastructure & SRE](#-infrastructure--sre) (2015)
+🏗️ [Infrastructure & SRE](#-infrastructure--sre) (2031)
 
-📋 [Product & Management](#-product--management) (1721)
+📋 [Product & Management](#-product--management) (1722)
 
-🎨 [Design & UX](#-design--ux) (645)
+🎨 [Design & UX](#-design--ux) (663)
 
-💼 [Business & Finance](#-business--finance) (5149)
+💼 [Business & Finance](#-business--finance) (5176)
 
-📢 [Marketing & Sales](#-marketing--sales) (4201)
+📢 [Marketing & Sales](#-marketing--sales) (4214)
 
-👥 [HR & Recruiting](#-hr--recruiting) (183)
+👥 [HR & Recruiting](#-hr--recruiting) (184)
 
-🔬 [Research & Science](#-research--science) (523)
+🔬 [Research & Science](#-research--science) (527)
 
-🎓 [Werkstudent & Internship](#-werkstudent--internship) (6983)
+🎓 [Werkstudent & Internship](#-werkstudent--internship) (7021)
 
-🎒 [Trainee & Ausbildung](#-trainee--ausbildung) (2599)
+🎒 [Trainee & Ausbildung](#-trainee--ausbildung) (2636)
 
 🔧 [Hardware Engineering](#-hardware-engineering) (35)
 
-💼 [Other](#-other) (9805)
+💼 [Other](#-other) (9867)
 
 ---
 
@@ -75,7 +75,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 4242 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 4266 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -96,6 +96,23 @@
 | EWE AG | Python Entwickler (w/d/m) | Oldenburg, NI | Today | [Apply](https://de.indeed.com/viewjob?jk=9ea43702757e927d) |
 | Landesamt für Digitalisierung, B... | Java Entwickler (w/m/d) | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=40979c6282c17359) |
 | Z3 Industries GmbH | Founding Software Engineer -Data Science and Agentic Workflows | Stuttgart, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=6000cbe9fe9e7fc0) |
+| 🌍 HelloFresh | Senior Backend Engineer - Marketing Automation (all genders) | Berlin, Berlin | Today | [Apply](https://careers.hellofresh.com/global/en/job/8280899?gh_jid=8280899) |
+| KNIME | Senior Software Engineer (m/f/d) in Berlin or Konstanz | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=a7ca36b6ba9e49db) |
+| AeroVect | Test Engineer — Simulation & V&V | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=1f711d6d7bc1a6d8) |
+| KOMBO | Backend Engineer (Platform) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=6ad84ebe4a6c791a) |
+| CARIAD | AI Platform Engineer (f/m/d) | Ingolstadt, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=c938b32dabd099aa) |
+| Expleo Group | Senior Full Stack Developer (all genders) | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=ce365bcf65d80755) |
+| Francotyp-Postalia Holding | Softwareentwickler mit Schwerpunkt Systemintegration (m/w/d) FP IT ... | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=27f83c662db63dce) |
+| Nebius | Senior Backend Engineer | Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4437671367) |
+| KNIME | Senior Software Engineer (m/f/d) in Berlin or Konstanz | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4503475196) |
+| Amazon.com | Systems Engineer, Managed Operations | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=e4a6c57aa71e6253) |
+| Brainlab | SAP Platform Engineer (m/w/d) – BTP, BDC, Cloud & AI | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=c2691605686cff9a) |
+| Schwarz Corporate Solutions | Senior Linux Systems Engineer - Immutable OS / Talos Linux (f/m/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=17af72a96c538c6e) |
+| Schwarz Digits | Senior Linux Systems Engineer - Immutable OS / Talos Linux (f/m/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=1e0ff4b42dd7d47a) |
+| Octave Intelligence | Senior Software Test Engineer | Garching bei Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=472a500be3773e67) |
+| Octave | Senior Software Test Engineer | Garching, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4502432704) |
+| Txt Group | Senior Software Engineer C++ - Senior | BY | Today | [Apply](https://de.indeed.com/viewjob?jk=09ce0756404c9c47) |
+| Alpine Eagle | (Junior) Radar Software Engineer for Drone Systems (m/w/d) | Munich, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4503714150) |
 | Mozilla Corporation | Senior Software Engineer, DOM LWS | Home Office | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=2c1eccda59407198) |
 | CLERA | Platform Engineer | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=087fb60026634287) |
 | Mozilla Corporation | Senior Software Engineer, DOM LWS | Home Office | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=4cc60ccb26d277bd) |
@@ -112,29 +129,12 @@
 | Bosch | Senior Full-Stack Software Engineer (m/f/div.) | Ludwigsburg, BW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=87f55a3f94f4256e) |
 | Qdrant | Senior Software Engineer, Search Engine Core | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503068526) |
 | Allegion | Senior Software Engineer – C#/.NET & Native C++ (m/f/d) | Unterföhring, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503080338) |
-| Haeger Consulting GmbH | Senior Software Entwickler Java Fullstack* | Bonn, North Rhine-Westphalia | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501153080) |
-| simplesurance | Software Engineer - Identity & Access Management (all genders) | Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503218905) |
-| RIWA GmbH | Software Engineer Java & AI (m/w/d) | Memmingen, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=76916c12312d56b2) |
-| Haeger Consulting | Senior Frontend Developer* | Bonn, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=608981f6890ccd8d) |
-| Voqel.AI GmbH | Full-Stack Developer (m/w/d) – Voice AI Startup | Aachen, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=00808d97c980ebab) |
-| Haeger Consulting GmbH | Senior Frontend Developer* | Bonn, North Rhine-Westphalia | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501155021) |
-| E.ON Grid Solutions | (Senior) Frontend Developer React & IoT (m/w/d) | Hamburg, Hamburg | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501160702) |
-| HiredBuddy | Web Developer | Germany | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501870620) |
-| Freshflow | Backend Engineer (m/f/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=c1886953f59ec624) |
-| Materna | Backend Developer Java / Kubernetes öffentliche Sicherheit (m/w/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=1627e281b7e45344) |
-| ABOUT YOU SE & Co. KG | Junior Backend Engineer - Marketing Core Technology (all genders) | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=8c60495f9883dc1a) |
-| Bertrandt | Java Backend Developer (w/m/d) | Frankfurt, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=663b95320feca2a3) |
-| ABOUT YOU SE & Co. KG | Junior Backend Engineer - Marketing Core Technology (all genders) | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=d79f7299ea150587) |
-| nPro Energy GmbH | Softwareentwickler:in Energietechnik (Vollzeit; Düsseldorf und/oder... | Düsseldorf, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=e2fde1e35691e886) |
-| Freshflow | Senior Fullstack Engineer (m/f/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=3bda097e0e9676ad) |
-| dxm GmbH & Co. KG | Webentwickler (m/w/d) | PHP / Backend | Vibe Coding | Düsseldorf, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=fdda79e671f19ab5) |
-| HDI AG | Senior Softwareentwickler:in Java / Versicherungsbestandssysteme & ... | Hanover, NI | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=7c1411d51cc942f9) |
 
 ## 🤖 Data Science & ML
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 1749 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 1754 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -148,6 +148,10 @@
 | Gerolsteiner Brunnen | (Junior) IT Data & Analytics Engineer (m/w/d) | Gerolstein, Rhineland-Palat... | Today | [Apply](https://www.linkedin.com/jobs/view/4503460115) |
 | European Tech Recruit | Senior Machine Learning Research Developer | Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4503451687) |
 | Boston Consulting Group | (Senior) Forward Deployed AI Engineer - AI Safety, Germany & Austri... | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=be85c11cd40c7125) |
+| Presales Unleashed GmbH | AI Engineer (m/w/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=8e4bc91b21735fba) |
+| Otto GmbH & Co. KGaA | Praktikum Business Intelligence | Advanced Analytics (w/m/d) | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=755842baaaea6457) |
+| Superhuman | Data Scientist | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4502005606) |
+| Schemat Consulting & Personalber... | Business Intelligence Analyst (m/w/d) | Gießen, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=95bb23dd34cc9ec0) |
 | 💡 CLARK | Data Scientist (m/f/d) - Fixed-term Cover (12 Months) | Berlin | 1 day ago | [Apply](https://clark.jobs.personio.de/job/2938318) |
 | ENERTRAG SE | AI Engineer / LLMOps Engineer (m/w/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=3c739a6e5129e9a0) |
 | CLARK Holding SE | Data Scientist (m/f/d) - Fixed-term Cover (12 Months) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=3bd2e051b05b79d9) |
@@ -184,19 +188,17 @@
 | Sunday Natural | (Junior) Research Scientist - food supplements (all genders) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=8bb3b93ff2899e08) |
 | Artefact | Junior Applied AI Engineer (m/w/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=a93c81297a6c11fa) |
 | Artefact | Senior Applied AI Engineer (m/w/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=1aab2a7df9e2a0b6) |
-| GEROLSTEINER BRUNNEN GMBH & CO. KG | Data Analyst Technik & Logistik (m/w/d) | Gerolstein, RP | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=a83e4d2491d385ba) |
-| HydroMapper GmbH | Data Scientist / AI Engineer (w/m/d) | Hamburg, HH | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=522a4ccc848af198) |
-| iOmx Therapeutics AG | Principal Scientist – Computational Biology & Machine Learning (gn) | Planegg, BY | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=a2b13a58e5bf84ac) |
-| IOMX | Principal Scientist – Computational Biology & Machine Learning (gn) | Martinsried, BY | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=046c56362489c9b8) |
 
 ## 📊 Data Engineering
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 741 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 743 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
+| All Your BI | Data Engineering Manager | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=a1d1f2a8f45422c9) |
+| Schmitt Engineering | Senior Data Engineer (m/w/d) | Frankfurt, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=4aa30d1309ebfd67) |
 | Arsipa | (Senior) Data Engineer (w/m/d) - deutschlandweit remote oder hybrid... | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501109047) |
 | ENERCON | Senior Data Engineer (m/w/d) | Aurich, NI | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=ad5a84e05d04b031) |
 | Peter Döhle Schiffahrts-KG | Data Engineer (m/w/d) - Azure Cloud & MS Fabric | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=50652270ba04e498) |
@@ -208,6 +210,7 @@
 | ENERCON | Senior Data Engineer (m/w/d) | Magdeburg, Saxony-Anhalt | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503222891) |
 | Haeger Consulting | Trainee Data Engineering* | Bonn, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=079c18315b6eab3e) |
 | Wernsing Feinkost GmbH | Data Engineer (m/w/d) | Essen, Lower Saxony | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4502192679) |
+| Haeger Consulting GmbH | Trainee Data Engineering* | Bonn, North Rhine-Westphalia | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501148282) |
 | Schwarz Corporate Solutions | Data Engineer - Payment Data (m/w/d) | Neckarsulm, BW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=fec97c83d967be66) |
 | Cognite - AI for Industry | Data Engineer | Frankfurt, HE | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=8396ab5dc18acd94) |
 | Dirk Rossmann GmbH | Data Engineer (m/w/d) | Burgwedel, NI | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=2a9982c68fb205fd) |
@@ -223,6 +226,7 @@
 | Ordix AG | Data Engineer - Data Warehouse & Lakehouse (w/m/d) | Paderborn, NW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=05aff0c6e4d09679) |
 | Ordix AG | Linux Infrastructure & Big Data Engineer (w/m/d) | Cologne, NW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=f5239dfe1c976c8d) |
 | Windhoff Group | Senior Data Engineer (m/w/d) – Schwerpunkt Databricks | Gescher, NW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=976f1e019a8ed5bf) |
+| ORDIX AG | Data Engineer - Data Warehouse & Lakehouse (w/m/d) | Paderborn, North Rhine-West... | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4502743048) |
 | AXA Germany | Data Engineer RAG (m/w/d) | Cologne, NW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=b8b4a5007391694b) |
 | Power-Korn GmbH | Senior Data Engineer Microsoft Fabric (m/w/d) | Siegburg, NW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=c383f9ccfe328c60) |
 | Ostbayerische Technische Hochsch... | IT und Data Engineer (m/w/d) | Amberg, BY | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=549e354885672499) |
@@ -243,16 +247,12 @@
 | Montanhydraulik GmbH | Data Engineer (m/w/d) - Daten & BI | Holzwickede, NW | 2026-12-10 | [Apply](https://de.indeed.com/viewjob?jk=49c821cf783d13d4) |
 | LVM Versicherung | Data Engineer (m/w/d) | Münster, North Rhine-Westph... | 2026-12-10 | [Apply](https://www.linkedin.com/jobs/view/4500823070) |
 | SDX AG | Senior Data Engineer / Senior Data Analytics Developer (m/w/d) | Frankfurt, HE | 2026-12-10 | [Apply](https://de.indeed.com/viewjob?jk=804d38899f448038) |
-| Boehringer Ingelheim | Senior Data Engineer - Clinical Data Products | Ingelheim am Rhein, Rhinela... | 2026-12-10 | [Apply](https://www.linkedin.com/jobs/view/4500811485) |
-| SDX AG | Senior Data Engineer / Senior Data Analytics Developer (m/w/d) | Frankfurt, Hesse | 2026-12-10 | [Apply](https://www.linkedin.com/jobs/view/4498715744) |
-| talentsconnect AG | Senior Data Engineer (m/f/d) | Cologne, NW | 2026-12-09 | [Apply](https://de.indeed.com/viewjob?jk=0c904b1eb5afd6e3) |
-| 🏭 Trivago | Data Engineer | Düsseldorf | 2026-12-09 | [Apply](https://careers.trivago.com/apply/8899757002.?gh_jid=8899757002) |
 
 ## 🏗️ Infrastructure & SRE
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 2015 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 2031 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -263,6 +263,24 @@
 | Hays | DevOps Engineer | Hamburg | Today | [Apply](https://www.linkedin.com/jobs/view/4503473062) |
 | TELAIR | Cyber Security Engineer | Miesbach, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4502370363) |
 | ASB Altenpflegeheim GmbH Brieske | IT-Systemadministrator & Technischer Systembetreuer (m/w/d) – Schwe... | Senftenberg, BB | Today | [Apply](https://de.indeed.com/viewjob?jk=92f628178779b16c) |
+| Public Cloud Group | AWS Cloud Engineer (w/m/d) | Home Office | Today | [Apply](https://de.indeed.com/viewjob?jk=0e067e1b43922c00) |
+| Pentadoc Gruppe | DevOps Engineer (m/f/d) – Cloud & Kubernetes | Würzburg, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=b54b6848b684031c) |
+| ALTEN | Simulation DevOps Engineer (all gender) | Manching, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=e0720c30a5b2a586) |
+| Alpine Eagle GmbH | (Junior) DevOps Engineer – Software Infrastructure (m/w/d) | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=ad165abb7d534588) |
+| REPLY | JUNIOR DEVOPS ENGINEER (M/W/D) | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=dba2e45dfe5e375c) |
+| CPU Consulting & Software GmbH | DevOps Engineer – GitLab (w/m/d) | Karlsruhe, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=045d97c167e4b3ae) |
+| IT Baden-Württemberg (BITBW) | (Senior) Cloud / DevOps Engineer (w/m/d), 16234-51 | Stuttgart Feuerbach, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=e42efbe04696ddb1) |
+| Alpine Eagle | (Junior) DevOps Engineer – Software Infrastructure (m/w/d) | Karlsruhe, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=886e2735cd85295c) |
+| Schwarz Digits | Platform / DevOps Engineer - Technical File Exchange (m/w/d) | Bad Friedrichshall, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=48e78cd0d8ccc68f) |
+| SINC GmbH | Senior DevOps Engineer (m/w/d) | Wiesbaden, Hesse | Today | [Apply](https://www.linkedin.com/jobs/view/4449101413) |
+| IT Baden-Württemberg (BITBW) | (Senior) Cloud / DevOps Engineer (w/m/d), 16234-51 | Stuttgart, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=ee9aecc8eab174ce) |
+| oraïse GmbH | Freelancer Cloud Engineer / Azure & Terraform (m/w/d) | Frankfurt, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=5000228ff1df7ec9) |
+| SCHUNK SE & Co. KG | Cyber Security Engineer – Offensive Security & Incident Response (m... | Lauffen am Neckar, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=66958b57b2a4c5de) |
+| ESE Engineering und Software-Ent... | (Junior) Cybersecurity Engineer Operational Technology (m/w/d) | Braunschweig, NI | Today | [Apply](https://de.indeed.com/viewjob?jk=9ec931095a843afd) |
+| Bundesdruckerei-Gruppe | Senior Network Engineer (m/w/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=15d65d20397352c3) |
+| CarByte | (Senior) Cyber Security Engineer (m/w/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4503707579) |
+| ESE Engineering und Software-Ent... | (Junior) Cybersecurity Engineer Operational Technology (m/w/d) | Frankfurt, Hesse | Today | [Apply](https://www.linkedin.com/jobs/view/4502459018) |
+| University of Duisburg-Essen | IT-Systemadministrator*in für Forschungsdaten- und Speicherinfrastr... | Duisburg, North Rhine-Westp... | Today | [Apply](https://www.linkedin.com/jobs/view/4503461909) |
 | TIMOCOM | DevOps Engineer (m/w/d) | Erkrath, North Rhine-Westph... | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501884580) |
 | Enpal | Senior Security Engineer (f/x/d) | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503052372) |
 | 🔥 Continental | Rechtsreferendar - Datenschutzrecht (m/w/d) - REF101483A | Hanover | 1 day ago | [Apply](https://api.smartrecruiters.com/v1/companies/Continental/postings/744000167430939) |
@@ -288,30 +306,12 @@
 | Moss | Senior Security Engineer, Detection & Response (f/m/d) | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503233290) |
 | Nexus AG | DevOps Engineer (m/w/d) | Frechen, North Rhine-Westph... | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503208678) |
 | MicroAGI | Cloud Infrastructure Engineer | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=15c218178ecabf2a) |
-| oraïse | (Senior) Cloud Engineer (Azure) (m/w/d) | Frankfurt, Hesse | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4502139800) |
-| Flix | Senior Cloud Infrastructure Engineer (m/f/d) | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503058698) |
-| Devoteam | AWS Partner | AWS Cloud Engineer (m/w/d) - Fokus Migration | Munich, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4478120379) |
-| Exxeta | DevOps Cloud Engineer - Native & Go (all genders) | Leipzig, Saxony | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501150114) |
-| Exxeta | DevOps Cloud Engineer - Native & Go (all genders) | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501142326) |
-| Haystack | DevOps Engineer | Greater Dusseldorf Area | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501897717) |
-| PAYBACK | Senior Cyber Security Engineer (m/f/d) | Munich, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503081384) |
-| Randstad Deutschland | IT-Security Engineer (m/w/d) | Hamburg, Hamburg | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4502158219) |
-| WERTGARANTIE Group | DevOps Engineer (m/w/d) | Hanover, NI | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=b1aafe18e66d6f60) |
-| EWE AG | Senior Cloud Engineer OpenStack | Bremen, HB | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=37ff2f71a6bad97c) |
-| SWR | Senior Cloud Engineer Google (w/m/d) für die ARD Cloud Platform in ... | Baden, NI | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=98a700d5cf15fd27) |
-| OneQrew | (Senior) Network & Perimeter Security Engineer (m/w/d) | Home Office | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=51350927bcfcc98f) |
-| 🌍 Databricks | Staff Security Engineer, Incident Response | Belgium; Croatia; Finland; ... | 2 days ago | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8612868002) |
-| 🌍 Stripe | Staff Security Engineer, Abuse Control | Berlin | 2 days ago | [Apply](https://stripe.com/jobs/search?gh_jid=8356916) |
-| Iris-GmbH Infrared & Intelligent... | DevOps Engineer (m/w/d) | Berlin, BE | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=c1244d47e3a864af) |
-| Liongate AG | Junior DevOps Engineer – Linux, Kubernetes & Cloud | Munich, BY | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=69d4772baea42b2d) |
-| Windhoff Group | DevOps Engineer (m/w/d) | Gescher, NW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=23566c00b20abb36) |
-| Liongate AG | Senior DevOps Engineer – Linux, Kubernetes & Cloud | Munich, BY | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=a1d10565aadb9b40) |
 
 ## 📋 Product & Management
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 1721 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 1722 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -346,6 +346,7 @@
 | Artefact | (Junior) AI Product Manager (m/w/d) | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=c2a78dda41bf7e9a) |
 | Artefact | (Junior) AI Product Manager (m/w/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=d5f423c2317d74bc) |
 | RIB Software | Agile Product Owner (m/f) Analytics Plattform | Scrum, AI & Data | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4451399520) |
+| Interroll | Learning Project Manager (m/w/d) | Hückelhoven, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=d4035fe40b69b6f6) |
 | 🌍 JetBrains | Technical Program Manager - Business Systems | Berlin, Germany; Limassol, ... | 2 days ago | [Apply](https://job-boards.eu.greenhouse.io/jetbrains/jobs/5043066101) |
 | LeverX | Architect Product Owner (with German) | Germany | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=16bbb992369a7a18) |
 | mamgo | Talente 🔗 Jobs | Scrum Master / Agile Coach (m/w/d) | Essen, North Rhine-Westphalia | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4502269605) |
@@ -364,23 +365,37 @@
 | PropertyExpert | Delivery Manager / Implementation Manager für IT-Projektsteuerung v... | Monheim am Rhein, NW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=ae66ed2955d427c9) |
 | Schwarz Corporate Solutions | (Senior) Product Manager - AI Platform (m/w/d) | Heilbronn, Baden-Württemberg | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4501977525) |
 | Emma – The Sleep Company | Senior Data Product Manager | Frankfurt, Hesse | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4501839053) |
-| Wemolo | Product Manager (all genders) - IoT Platform | Munich, Bavaria | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4500700751) |
 
 ## 🎨 Design & UX
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 645 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 663 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
 | DXC Technology | Experience Designer/Consultant (m/f/d) | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=27dc6b645bbfc885) |
+| W&S Digitalagentur GmbH | UX/UI Designer m/w/x | Esslingen, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=0c98178c0cbf7819) |
+| Zaubar | UI/UX & Communication Designer (AI-Native, Design & Code) (m/f/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=99fd93dd578a8c1f) |
+| CKM Group | Product Designer (UX/UI) (m/w/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4502016131) |
+| TeleClinic | UI / UX Designer (m/w/d) | Germany | Today | [Apply](https://www.linkedin.com/jobs/view/4425246948) |
+| DXC Technology | Experience Designer/Consultant (m/f/d) | Munich, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4502449672) |
+| Siemens Healthineers | Senior Staff UX Designer for User-Centered Design Excellence (w/m/d) | Forchheim, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4501651270) |
+| Teoresi Group | Product Designer (m/w/d) – Digitale B2B-Cloud-Services | Greater Munich Metropolitan... | Today | [Apply](https://www.linkedin.com/jobs/view/4502003190) |
+| Walter Tools | UX & Digital Experience Designer (m/f/d) - fixed-term for 2 years | Tübingen, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4501174085) |
+| Computer Futures | Business Designer (m/w/d) | Hamburg, Hamburg | Today | [Apply](https://www.linkedin.com/jobs/view/4503477121) |
 | 💡 Raisin | Senior Product Designer (m/f/d) | Berlin, Berlin | 1 day ago | [Apply](https://job-boards.eu.greenhouse.io/raisin/jobs/5035931101) |
 | ALMEDIA | Founding Product Designer | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=fc432ef353ef238d) |
 | NDI - Neue Deutsche Infrastruktu... | Senior Product Designer (f/m/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=2625b8be67c90286) |
 | Springer Nature | Senior UX Designer | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=f8e5d68cbd339273) |
 | Staffbase | Staff Product Designer - Employee AI | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=d7bed876e1d7653d) |
 | workingbees | Grafikdesigner (m/w/d) mit Schwerpunkt Webdesign in Teilzeit | Fürth, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=14f59417c5cac023) |
+| STREIT Software | UI / UX Designer (m/w/d) | Haslach, Baden-Württemberg | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503213316) |
+| Yatta | UI/UX Designer (m/f/d) | Frankfurt, Hesse | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503207561) |
+| veSync (EU) | Designer, EU (UI/UX) | Düsseldorf, North Rhine-Wes... | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4502166468) |
+| Siemens Healthineers | Senior UI Designer for medical software products (f/m/d) | Forchheim, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501110695) |
+| Staffbase | Staff Product Designer - Employee AI | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503236151) |
+| Almedia | Founding Product Designer | Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503077900) |
 | DIAL GmbH | UI/UX Designer (m/w/d) | Lüdenscheid, NW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=6f976b742da26db2) |
 | HAVAS HRZN | Digital Designer:in (m/w/d) | Mannheim, BW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=dd8501c8e23dc3d8) |
 | DXC Technology | UX/UI Designer (m/w/d) | Erfurt, TH | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=21b8074f52ce3edd) |
@@ -392,6 +407,8 @@
 | DXC Technology | UX/UI Designer (m/w/d) | Leipzig, SN | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=5ced88a207021a45) |
 | HAVAS Holding Deutschland | Digital Designer:in (m/w/d) | Mannheim, BW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=e65786abc7472cb9) |
 | Titanom Group | UX / UI Designer (all genders) | Munich, BY | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=822065dfa373d676) |
+| Titanom Solutions | UX / UI Designer (all genders) | Munich, Bavaria | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4502717936) |
+| Banyan Software | Forward Deployed Product Designer | Germany | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4501851556) |
 | Gross Consulting | Senior UI/UX Designer (m/w/d) | Stuttgart, BW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=ca0e282e2c4a4bf9) |
 | bridgefield GmbH | UIX Product Designer - Softwareentwicklung (m/w/d) | Magdeburg, ST | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=a2225788fffcc427) |
 | Edenspiekermann | Senior UX/UI Designer – Digital Products (f/m/d) | Berlin, Berlin | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4501285494) |
@@ -399,41 +416,24 @@
 | CHEFS CULINAR | UX/UI Designer für Websites und digitale Services (m/w/d) | Weeze, North Rhine-Westphalia | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4501959280) |
 | Zenjob | Senior Product Designer (f/m/d) | Berlin | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4499973846) |
 | My.Games | UX/UI Designer | Home Office | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=ff65876fc23f43c7) |
+| Bruce B. corporate communication... | Senior UI/UX Designer (m/w/d) | Stuttgart, Baden-Württemberg | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4501943239) |
+| CHEFS CULINAR | Interaktionsdesigner (m/w/d) | Weeze, North Rhine-Westphalia | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4501967108) |
 | Sectionheroes | UX/UI Designer (m/w/d) – E-Commerce & CRO | Berlin, BE | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=3f07520dc9dff3b0) |
 | Bildung für Morgen Education | Webdesigner Webflow - UI, UX & performante Websites (m/w/d) | Bamberg, BY | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=b1a1cd1b31d44491) |
 | Bildung für Morgen Education | UX/UI & Brand Designer (m/w/d) - Figma, Branding & Prototyping | Dessau-Roßlau, ST | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=8227d3f7b97fcbc1) |
 | Bolt | Staff Product Designer, Incentives | Berlin, Berlin | 5 days ago | [Apply](https://www.linkedin.com/jobs/view/4476209269) |
 | Bildung für Morgen Education | UX/UI & Brand Designer (m/w/d) - Figma, Branding & Prototyping | Rosenheim, BY | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=63adb823acc4c64f) |
 | Bildung für Morgen Education | Webdesigner Webflow - UI, UX & performante Websites (m/w/d) | Offenbach, HE | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=63af4bba82f49eec) |
-| Bildung für Morgen Education | UX/UI & Brand Designer (m/w/d) - Figma, Branding & Prototyping | Cologne, NW | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=ea3bd593f5686a5b) |
-| Sandvik | UX & Digital Experience Designer (m/f/d) - fixed-term for 2 years | Tübingen, BW | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=8e13639df0655699) |
-| Agilent Technologies | UX/UI Designer – Connected Workflows m/f/d | Waldbronn, BW | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=3286fa48dc146af9) |
-| Agilent Technologies | UX/UI Designer – Connected Workflows  m/f/d | Waldbronn, Baden-Württemberg | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4501541412) |
-| Taikonauten | Senior UX / Digital Product Designer (Mensch) | Berlin, Berlin | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4499170314) |
-| Taikonauten | Senior UX / Digital Product Designer (Mensch), Schwerpunkt FinTech | Berlin, Berlin | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4499164657) |
-| Pammys | Senior UX/UI Designer – E-Commerce (m/f/d) | Hamburg | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4501377513) |
-| Sandvik | UX & Digital Experience Designer (m/f/d) - fixed-term for 2 years | Tübingen, Baden-Württemberg | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4499147566) |
-| CFM_media GmbH | UI/UX Designer (m/w/d) | Seligenstadt, HE | 2026-12-10 | [Apply](https://de.indeed.com/viewjob?jk=19bdeb4e20163b7a) |
-| Cordes Consulting | Junior Webdesigner - Vollzeit (m/w/d) | Hamburg, HH | 2026-12-10 | [Apply](https://de.indeed.com/viewjob?jk=e8eb48c837bd0795) |
-| 42watt | Product Designer / UX/UI Designer (gn) | Munich, BY | 2026-12-10 | [Apply](https://de.indeed.com/viewjob?jk=90c4072a7e67a9b4) |
-| Cordes Consulting | Webdesigner - Vollzeit (m/w/d) | Hamburg, HH | 2026-12-10 | [Apply](https://de.indeed.com/viewjob?jk=caf92422c9c41519) |
-| Cordes Consulting | Senior Webdesigner - Vollzeit (m/w/d) | Hamburg, HH | 2026-12-10 | [Apply](https://de.indeed.com/viewjob?jk=7c86b37d88671288) |
-| 42watt | Product Designer / UX/UI Designer (gn) | Munich, Bavaria | 2026-12-10 | [Apply](https://www.linkedin.com/jobs/view/4499685710) |
-| pechschwarz® | UX  Designer  (m/w/d) | Wuppertal, North Rhine-West... | 2026-12-10 | [Apply](https://www.linkedin.com/jobs/view/4498380637) |
-| Jobgether | Senior UX Designer | Germany | 2026-12-10 | [Apply](https://www.linkedin.com/jobs/view/4499642490) |
-| Holzprofi24 | Product Designer (w/m/d) eCommerce | Offenbach, Hesse | 2026-12-10 | [Apply](https://www.linkedin.com/jobs/view/4498727479) |
-| Zwiesel Kristallglas AG | Azubi (m/w/d) als Technischer Produktdesigner | Zwiesel, BY | 2026-12-10 | [Apply](https://de.indeed.com/viewjob?jk=803dc7970c3b7238) |
-| SUPPES GmbH | Web Designer & Developer (m/w/d) | Wiesbaden, HE | 2026-12-09 | [Apply](https://de.indeed.com/viewjob?jk=e61262a40ffe0910) |
 
 ## 💼 Business & Finance
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 5149 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 5176 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
-| 🌍 HelloFresh | Flow Controller (m/f/d/x) | Barleben, Saxony-Anhalt, Ge... | Today | [Apply](https://careers.hellofresh.com/global/en/job/8428748?gh_jid=8428748) |
+| 🌍 HelloFresh | Flow Controller (m/f/d/x) | Magdeburg, Saxony-Anhalt | Today | [Apply](https://careers.hellofresh.com/global/en/job/8428748?gh_jid=8428748) |
 | ATOSS Software SE | IT Consultant mit Schwerpunkt Interfaces m/w/d | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=4613386fca39fa51) |
 | SECURIX AG Schweiz | Senior Technical Consultant Omada/IGA (m/f/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=fd7d8b30e8b1fb93) |
 | Simple First Consulting GmbH | KI- & Digitalisierungsberater (m/w/d) | Home Office | Today | [Apply](https://de.indeed.com/viewjob?jk=53b8c59f76f3ebdf) |
@@ -444,6 +444,34 @@
 | q.beyond AG | Senior Controller (m/w/d) | Cologne, North Rhine-Westph... | Today | [Apply](https://www.linkedin.com/jobs/view/4502363435) |
 | DR. HEIMEIER EXECUTIVE SEARCH GmbH | Senior Controller:in | Blaubeuren, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4502344951) |
 | HCM e.K | Kundenberater (m/w/d) – auch Berufseinsteiger | Lübeck, SH | Today | [Apply](https://de.indeed.com/viewjob?jk=e638a4a9e0f6f319) |
+| cloudsquid | Finance Engineer | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=228e2c334953a0d4) |
+| Infosys | Principal Consultant - SAP S4 HANA, ISU (m/d/w), Germany | Frankfurt, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=60df07d3f809be3f) |
+| Infosys | Lead Consultant - SAP Test Management (m/w/d), Germany | Frankfurt, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=9b308b73d7e2268a) |
+| Infosys | Lead Consultant - Test management SAP S4 HANA (m/w/d), Germany | Frankfurt, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=3f62b50a8817cd08) |
+| Heraeus | Senior MES Consultant (m/f/d) | Hanau, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=ed37fdc1fff803e4) |
+| BearingPoint | Consultant Agile Transformation (m/w/d) | Frankfurt, Hesse | Today | [Apply](https://www.linkedin.com/jobs/view/4476106646) |
+| Octopus Energy | Strategic Finance Analyst (m/w/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=75a7d1db910bdf98) |
+| EDEKABANK AG | Business Analyst Payment (m/w/d) | Hamburg, Hamburg | Today | [Apply](https://www.linkedin.com/jobs/view/4501693392) |
+| crossnative | Business Analyst (m/w/d) – IT-Consulting | Hamburg | Today | [Apply](https://www.linkedin.com/jobs/view/4503487911) |
+| REMONDIS IT | IT Demand & Business Analyst (m/w/d) | Lünen, North Rhine-Westphalia | Today | [Apply](https://www.linkedin.com/jobs/view/4502009072) |
+| DekaBank | Business Analyst (m/w/d) Depotplattform Retail | Frankfurt, Hesse | Today | [Apply](https://www.linkedin.com/jobs/view/4503725796) |
+| tech11 GmbH | Senior IT Business Analyst Insurance (m/w/d) | Würzburg, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4502002090) |
+| Wallet Forum SLS GmbH | Junior Consultant (m/w/d) – Product Discovery & Innovation | Home Office | Today | [Apply](https://de.indeed.com/viewjob?jk=b90c6986f3849425) |
+| REPLY | CONSULTANT (M/W/D) CONSUMER ENGAGEMENT & DATA DRIVEN MARKETING | Gütersloh, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=beb2351b9cee8a27) |
+| Fresenius Group IT | Consultant IT Governance (m/f/d) | Bad Homburg vor der Höhe, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=6cd29353ebdfc88d) |
+| HDI AG | Business Consultant Governance & Transformation | Hanover, NI | Today | [Apply](https://de.indeed.com/viewjob?jk=2f73dc24faf54bd1) |
+| Cantourage GmbH | Finance-Manager (m/w/d) Finanzbuchhaltung | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=54e9c08a37d46eae) |
+| SHEKO | Finance Manager (m/w/d) 100% - Business Partnering - FP&A - Finance... | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=fa926b498d7b8168) |
+| Dorsch Global | H.35-2026_12: Senior Project Controller (m/f/d) - Business and Proj... | TH | Today | [Apply](https://de.indeed.com/viewjob?jk=047b1efa39e19661) |
+| WAREMA Renkhoff SE | Finance Manager (m/w/d) | Kirchheim bei Munich, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4501697207) |
+| AWO Bremerhaven | (Junior-) Controller (w/m/d) | Bremerhaven, HB | Today | [Apply](https://de.indeed.com/viewjob?jk=3c5c3c3616729bc0) |
+| q.beyond AG | Senior Controller (m/w/d) | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=e4bca118111dac2d) |
+| Mondelēz International | Plant Controller (m/f/d) | Donauwörth, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=dcd25a91e322f47d) |
+| EDEKA | IT - Controller (m/w/d) | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=17fbc8db02b279c9) |
+| IAMT Prüfsysteme | Controller (m/w/d) | Weischlitz, SN | Today | [Apply](https://de.indeed.com/viewjob?jk=a420e63ccf419591) |
+| Quartz Healthcare Germany GmbH | Controller (m/w/d) | Düsseldorf, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=0747452caffd34b2) |
+| BMS Gruppe | Controller (m/w/d) | Düsseldorf, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=853223e6f44bdfa9) |
+| EY | Berufseinstieg FinancePLUS: Dein Traineeprogramm in der Assurance (... | Stuttgart, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4477965743) |
 | Ekkiden | SAP Business Analyst Supply Chain (m/w/d) | Cologne, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=e0a4fb873bbe5d36) |
 | Ekkiden | SAP Business Analyst Finance - SAP S/4HANA Public Cloud (m/w/d) | Cologne, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=b641abdc180bd088) |
 | b-edgile GmbH | (Senior) Consultant Agile Transformation (m/w/x) | BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=0ba8a71998e8878e) |
@@ -455,40 +483,12 @@
 | AIG Europe S.A. (Germany branch) | IT Business Analyst (w/m/d) | Frankfurt, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=5f4dee17710c2bfa) |
 | Christian Blind Mission | Business Analyst – Finance Systems & Digitalisation | Bensheim, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=a43e49e9d2031c38) |
 | ChurchDesk | CRM Consultant – Member Communication for Churches | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=86627fcf9f0b624d) |
-| P3 Group GmbH | Principle Consultant Operations Excellence (m/f/d) | Aachen, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=e32c82d43e2b02e9) |
-| T-Mobile | Senior Client Consultant / Account Manager for Healthcare & Hospita... | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=2c6ffbc04e038bd0) |
-| Uplifts GmbH: Shopify-/ CRO-Agentur | E-Commerce Consultant (m/w/d) Remote oder vor Ort in Düsseldorf | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=f19b85f31592c154) |
-| P3 Group GmbH | Consultant (m/f/d) – Supplier Management & Operations | Aachen, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=b066eea360101991) |
-| P3 Group GmbH | Consultant (m/w/d) – Financial Services | Aachen, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=5b8d2e2c40a6d529) |
-| EY-Parthenon | EY-Parthenon (Senior) Consultant - Healthcare - Strategy and Transa... | Hamburg, Hamburg | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4320289030) |
-| Von Helden und Gestalten GmbH | Finance Manager (m/w/d) | Stuttgart, BW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=ade93eadabff57a2) |
-| EINHUNDERT Energie GmbH | Finance Operations & Controlling Manager – Abrechnungsautomatisieru... | Cologne, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=f8fc2c7125ebae9a) |
-| Racelogic Limited | Finance and Office Manager | Wetzlar, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=968b68005e4c2862) |
-| BASF | Controlling & Data Manager (m/f/d) | Mannheim, BW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=4e5b86e76f2c001c) |
-| EINHUNDERT Energie GmbH | Senior Manager Energy Billing & Controlling (m/w/d) | Cologne, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=3e418ba5038b715d) |
-| netgo (Germany) | Manager Group Accounting (m/w/d) | Borken, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=0166ae448a8254ad) |
-| Midea Europe GmbH | Finance Manager - Accounting (m/f/d) | Eschborn, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=26747a9cac696da7) |
-| DIS AG | Finance Manager (m/w/d) | Frankfurt, Hesse | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501181850) |
-| Deutsches Rotes Kreuz e.V. Gener... | Referent/in Controlling Suchdienst (m/w/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=b45a76c2620403b2) |
-| Berliner Wasserbetriebe | Projektcontroller:in (w/m/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=6c286392e134f0be) |
-| Omterra | Business Controller (f/m/d) | Duisburg, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=43232efda5959b11) |
-| Süwag Energie AG | Controller Schwerpunkt Bewertung und Beteiligungscontrolling (m|w|d) | Frankfurt, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=4125a2b465284121) |
-| Stadtwerke Jena Gruppe | Investitionscontroller (m/w/d) Bau und Immobilien | Jena, TH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=caa599a1911468d6) |
-| Arthrex | Controller:in Financial Planning & Reporting (m/w/d) | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=2ba23d5fef55a399) |
-| Stadler Rail Group | Projektcontroller:in, befristet, Teilzeit ab 80% möglich | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=49b05a861ffc4a86) |
-| BG Kliniken - Klinikverbund der ... | Stellvertretende Leitung (m/w/d) Kaufmännisches Controlling | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=d5a69d52fab0abe1) |
-| Landesregierung Brandenburg | Controller/-in (m/w/d) für den Fachbereich | Potsdam, BB | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=31ce55d1666190e2) |
-| Thorlabs Inc | Business Controller (m/w/x) | Bergkirchen, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=17339f9dfabf577e) |
-| Syneos Health | Finance Site Activation Manager / Budget and Contract manager - Ger... | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=8c9d35cd20052547) |
-| Nordex Group | Werkstudent Controlling (m/w/d) - Working Capital Management | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=937958f0bffc767f) |
-| Privatal | Financial Controller | Coburg, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503062333) |
-| ELA Container | Controller (m/f/x) | Haren, Lower Saxony | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4502122443) |
 
 ## 📢 Marketing & Sales
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 4201 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 4214 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -501,6 +501,22 @@
 | SalesViewer® | Customer Success Manager (B2B SaaS) | Bochum, North Rhine-Westphalia | Today | [Apply](https://www.linkedin.com/jobs/view/4501666058) |
 | KplusA Communications GmbH | Praktikant/in Social Media & Online Marketing (m/w/d) | Düsseldorf, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=6e2278fe68058e38) |
 | GASOLINA | BRAND / SOCIAL MEDIA INTERN (full-/part-time; consumer brand pre-la... | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4501649618) |
+| Glückstoff GmbH | E-Commerce & Performance Marketing Manager (m/w/d): D2C Lead, Remote | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=a980da4d7b48699e) |
+| FitX | Marketing Manager Local Marketing (w/m/x) | Essen, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=9ba3d17de610f8d3) |
+| ENTRO Service GmbH | Marketing Manager (m/w/d) Gruppe | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=eec9c9a7853fdaad) |
+| Lernwerk | Creative Marketing Manager (m/w/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=749ee0de36c101ea) |
+| Twentyfour Industries | Marketing Manager | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=9e0764a32b805066) |
+| imago stock & people | (Senior) B2B Marketing Manager (f/m/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=3c5954a97009571d) |
+| Ingersoll-Rand | Area Sales Manager Milton Roy (m/w/d) | Oberhausen, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=50b2fecd9b06dbfc) |
+| Gusti Leder | Area Sales Manager (m/w/d) | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=b4b1e15fe953fee1) |
+| ENGIE | Sales Manager Heavy-Duty Charging (m/w/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=b5fdb54b53339af4) |
+| Peec AI | Sales Manager - Enterprise | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4503729573) |
+| Colt Technology Services | Sales Manager | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4502447419) |
+| Colt Technology Services | Sales Manager | Munich, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4502430865) |
+| Otto GmbH & Co. KGaA | Werkstudent Online Marketing | E-Mail Marketing | LASCANA (w/m/d) | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=49c5717db58b75d8) |
+| Otto GmbH & Co. KGaA | Praktikum Business Development USA | Internationales Print Marketin... | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=1a8fe56bd9fc8d40) |
+| Tchibo GmbH | Praktikum Online Marketing Management & E-Commerce (m/w/d) | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=f48fd9ea927077bc) |
+| Gethr | Pflichtpraktikum Social Media & Content Creation – Ästhetische Medi... | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=d612738180b48f83) |
 | Data Nation | Customer Success Manager (m/w/d) für Gymcubator | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=334cdce0cb3efdfa) |
 | 🌍 Wolt | Retail Sales Manager | Stuttgart | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8434461) |
 | 🌍 Wolt | Sales Manager, DashOS (m/w/d) | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8416870) |
@@ -526,35 +542,19 @@
 | Revalize | Event Marketing Manager EMEA | Home Office | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=14c8b0f506e37841) |
 | Schmitt Engineering | Marketing Manager (m/w/d) | Erlangen, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=b3788e17c003e906) |
 | Auto-Freydank | Marketing Manager Schwerpunkt Gestaltung (m/w/d) | Leipzig, SN | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=31838b7f0e6bc3fc) |
-| Velaris | Marketing Manager | Greater Dusseldorf Area | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503078286) |
-| Das Stue | Marketing Manager (m/w/d) | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501148586) |
-| ZWILLING Beauty Group GmbH | Marketing Manager Petcare (m/w/d) | Düsseldorf, North Rhine-Wes... | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503233946) |
-| NieRuf GmbH | Marketing Manager
-(m/w/d) | Besigheim, Baden-Württemberg | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503265219) |
-| Vention | Field Marketing Manager, EMEA (m/f/d) | Munich, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4502309185) |
-| EGGER D-A-CH | Marketing Manager (w/m/d) | Brilon, North Rhine-Westphalia | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501897961) |
-| NORSAN GmbH | Marketing Manager Polen (m/w/d) am Standort Berlin | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501100337) |
-| Hekatron | Marketing Manager Marke & Projekte (m/w/d) | Sulzburg, Baden-Württemberg | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4502113670) |
-| Nolarco Wohnbau GmbH | Sales Manager (m/w/d) – Immobilien als Kapitalanlage | Quereinsteig... | Nuremberg, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=21d5b0422b25fd71) |
-| Good Hood GmbH/ nebenan.de | Sales Manager:in Advertising (w/m/d) | Berlin-Kreuzberg, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=6e762651d1de5e12) |
-| Deutsche Börse | Praktikum - Business Development / Client Relations and Sales (w/m/d) | Frankfurt, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=27901b2b73440554) |
-| SalesUp Navigator GmbH | Werkstudent (m/w/d) Social Media & Mediendesign | Essen, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=73ebc862d3bacd7c) |
-| Zwilling J.A. Henckels | Marketing Manager Petcare (m/w/d) | Düsseldorf, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=9b01da117a0a0039) |
-| hairfree GmbH | (Senior) Sales Manager (m/w/d) | Salzburg | Salzburg, RP | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=0adea9ea71d8626a) |
-| Technogym | Sales Account Manager Medical | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=b9f9e07d8aeb831c) |
-| Snipes | Direct Sales Manager (all genders) | Cologne, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=4e846ada07750692) |
 
 ## 👥 HR & Recruiting
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 183 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 184 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
 | vCluster Labs | Sr. Talent Acquisition Partner (Customer Engineering) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=d7d61a8ca9c83c90) |
 | Kraken | People Operations Specialist | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=2659d4e4deeb5df5) |
 | Sonova | Werkstudent Human Resources (m/w/d) | Erfurt, TH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=9458ef6d30f11f4d) |
+| Durr Systems, LLC | Praktikum Human Resources (w/m/d) | Calw, BW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=ea6907eb50df08ec) |
 | PropertyExpert | Recruiter für Active Sourcing mit starkem KI-Bewerbertool in Teilze... | Monheim am Rhein, NW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=7de7c07922f5b0f4) |
 | Eli Lilly | HR Manager - Compensation & Benefits (m/w/d) | Bad Homburg vor der Höhe, HE | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=9a4418b3520e0e9b) |
 | Lufthansa Group Digital Hangar GmbH | Working Student Talent Acquisition (50%) | Frankfurt, HE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=c9701104e36b7d7b) |
@@ -601,13 +601,12 @@
 | Rügamer & Steiner Consulting GmbH | Senior Recruiter – Active Sourcing & Recruiting-Marketing (m/w/d) | Düsseldorf, NW | 2026-11-20 | [Apply](https://de.indeed.com/viewjob?jk=2c943298d143f637) |
 | ING Deutschland | Werkstudent Talent & Learning – Human Resources (w/m/d) | Frankfurt, HE | 2026-11-20 | [Apply](https://de.indeed.com/viewjob?jk=51ae13a9b7e12858) |
 | AlphaSights | Werkstudent*in Talent Acquisition (m/w/d) Schwerpunkt Campus Recrui... | Hamburg, HH | 2026-11-19 | [Apply](https://de.indeed.com/viewjob?jk=d4acb3cb8cbc5861) |
-| AbbVie | Werkstudent (all genders) Human Resources – Recruiting | Ludwigshafen am Rhein, RP | 2026-11-19 | [Apply](https://de.indeed.com/viewjob?jk=bacba1e1c364acd2) |
 
 ## 🔬 Research & Science
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 523 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 527 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -617,6 +616,11 @@
 | Bose Corporation | Research Engineer — Agentic Audio ML Workflows | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4503465856) |
 | BMW Group | PhD Acoustic Virtual Reality and Audio Signal Processing with ML an... | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=cc36f4d02c36c81f) |
 | Forschungszentrum Jülich | Postdoc - Reactive Multiphysics and AI-Enhanced Exascale CFD | Jülich, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=9f9db094158177ee) |
+| Charité - Universitätsmedizin Be... | Wissenschaftliche Mitarbeiterin / Wissenschaftlicher Mitarbeiter (d... | Berlin-Mitte, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=1a84e14720b9b352) |
+| Iventim Solutions GmbH | Senior Research Engineer – Generative AI & Computational Imaging | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=af71f6084c3d849c) |
+| Forschungszentrum Jülich | PhD Position – Fabrication of Oxide-Based Li and Na solid-state bat... | Jülich, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=64ab2080aaf18c05) |
+| Technische Universität Dresden | Research Associate / PostDoc (m/f/x) | Dresden, SN | Today | [Apply](https://de.indeed.com/viewjob?jk=1b96d760a50d7a3b) |
+| Forschungszentrum Jülich | Postdoctoral Researcher – Crowd Dynamics | Jülich, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=dc9853d9832e8b3b) |
 | Robert Koch-Institut | Wissenschaftliche Mitarbeiterin / Wissenschaftlicher Mitarbeiter Mo... | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=c0873474749bdebf) |
 | Hochschule Karlsruhe | Wissenschaftlicher Mitarbeiter (m/w/d) zu "Zukunftsfähige Lieferket... | Karlsruhe, BW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=f5424ba52278e886) |
 | Ottobock | Research Engineer (d/f/m) | Duderstadt, NI | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=0ebe88dc857b6afc) |
@@ -656,17 +660,12 @@
 | Bundeswehr University Munich | Wissenschaftliche Mitarbeiterin bzw. Wissenschaftlicher Mitarbeiter... | Neubiberg, Bavaria | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4500357207) |
 | Helmut-Schmidt-Universität/Unive... | Wissenschaftliche Mitarbeiterin / Wissenschaftlicher Mitarbeiter (m... | Hamburg, Hamburg | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4500354268) |
 | Wirtschaftsakademie Schleswig-Ho... | Wissenschaftlicher Mitarbeiter (m/w/d) im Fachbereich Informatik | Kiel, SH | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=ea2a4b16cbc10c64) |
-| CrossTalent | Research Engineer | Germany | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4501996404) |
-| Hochschule Trier | Wissenschaftliche*r Mitarbeiter*in (Doktorand*in) im Forschungsproj... | Trier, RP | 5 days ago | [Apply](https://de.indeed.com/viewjob?jk=d2241267d091c645) |
-| Nerdio | Senior Director, R&D Engineering | Germany | 5 days ago | [Apply](https://www.linkedin.com/jobs/view/4501704736) |
-| Universitätsmedizin Rostock | Wissenschaftlicher Mitarbeiter (w/m/d) / DigitalHealthCampus | Rostock, MV | 6 days ago | [Apply](https://de.indeed.com/viewjob?jk=d3ed837203cb4d66) |
-| KYOCERA Fineceramics Europe GmbH | Forschungsingenieur (m/w/d) – Werkstoff- und Prozessentwicklung | Selb, Bavaria | 6 days ago | [Apply](https://www.linkedin.com/jobs/view/4501358022) |
 
 ## 🎓 Werkstudent & Internship
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 6983 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 7021 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -689,43 +688,43 @@
 | Bayer | Internship / Werkstudent | Monheim, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=c8493b89a35f47e5) |
 | Arsenal Filminstitut | (Pflicht-)Praktikum im Archivteam beim Arsenal / regular three-mont... | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4501668750) |
 | Emerson | Internship: RF Measurements and Simulations for SDR | Dresden, Saxony | Today | [Apply](https://www.linkedin.com/jobs/view/4503487297) |
-| Schmarrsinn | Werkstudent Kaiserschmarrn Café bei Schmarrrnsinn | Frankfurt, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=d4428ea0335c6f04) |
-| 🌍 Wolt | Intern Merchant Account Management ENT | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8405424) |
-| 🌍 Wolt | People Associate - Working Student | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8395841) |
-| 💡 Raisin | Intern Bank Intelligence (m/f/d) | Berlin, Berlin | 1 day ago | [Apply](https://job-boards.eu.greenhouse.io/raisin/jobs/5054820101) |
-| 💡 Raisin | Intern Communications & PR (m/f/d) | Berlin, Berlin | 1 day ago | [Apply](https://job-boards.eu.greenhouse.io/raisin/jobs/5044829101) |
-| 🔥 Continental | Mandatory Internship – People and Culture Development / Learning Te... | Hanover | 1 day ago | [Apply](https://api.smartrecruiters.com/v1/companies/Continental/postings/744000167394105) |
-| Daimler Truck | Abschlussarbeit ePowertrain Integration (Powertrain Concept & Data ... | Stuttgart, BW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=7a362ec9404bd06d) |
-| Schwarz Corporate Solutions | Praktikum Data Science - AI Forecasting (m/w/d) | Bad Friedrichshall, BW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=33fd8ed982781fcf) |
-| Chiesi Farmaceutici S.p.A. | Working Student (all genders) Business Analytics | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=c26d3e3905fcf853) |
-| Körber-Stiftung | Studentische Aushilfe / Werkstudent (w/m/d) | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=d93e969014d1da96) |
-| EOS GmbH | Werkstudent Produktion (m/w/d) | Düsseldorf, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=bd22d5c5fbc1fcfd) |
-| New soul | Werkstudent Recruiting (m/w/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=3f25b414b08e7fd3) |
-| Airbus | Werkstudent (d/m/w) im Bereich Manufacturing Engineering and Supply... | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=45bb668aeea6d8fe) |
-| VALOR Asset Management | Werkstudent Wohnungsvermietung (m/w/d) | Frankfurt, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=9c88aee2eb8e6ef5) |
-| Deutsche Bahn | Werkstudent:in HR Management | Frankfurt, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=d97b6a707ba8b84a) |
-| ZDF | Werkstudent*in (Tagesmagazine Berlin) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=38994098cb43f714) |
-| Teekanne GmbH & Co. KG | Werkstudent:in (m/w/d) Qualitätsmanagement in der Aufbereitung | Düsseldorf, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=7673c2789c351560) |
-| EnBW Energie Baden-Württemberg | Werkstudent Vertragsmanagement Erneuerbare Energien dezentral (w/m/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=bc5d2b34cc7103b8) |
-| EOS of North America Inc. | Werkstudent Produktion (m/w/d) | Düsseldorf, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=29262bf8b6824e65) |
-| Peek & Cloppenburg* B.V. & Co. K... | Werkstudent Shop Management (m/w/d) | Düsseldorf, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=17de37d4f681ec5f) |
-| VERO MODA | Werkstudent (m/w/d) | Koblenz - Löhrcenter | Koblenz, RP | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=dab7fc8e853a7bad) |
-| TÜV Rheinland Group | Werkstudent*in Kundenmanagement und Administration (w/m/d) | Cologne, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=0c82988cef90a415) |
-| BG Kliniken - Klinikverbund der ... | Werkstudent (m/w/d) Zentrale Notaufnahme | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=3ac2aaf6c006b122) |
-| Universität Münster | Studentische Hilfskraft | Münster, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=5d9bdad2d24c6f19) |
-| ONIVERSE | Werkstudentin im Verkauf (m/w/d) | CALZEDONIA Hannover | Hanover, NI | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=e94eee4a4665751b) |
-| HW Gründerkapital | Werkstudent Outbound Sales - Partnerakquise Handwerk (m/w/d) | Munich, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4502191273) |
-| Flaconi GmbH | Working Student HR Analytics (all genders) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=b69696cfd26c7788) |
-| Kühne Logistics University gGmbH | Working Student – Program Management and Registrar's Office | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=b1f5f6aa77791bcf) |
-| GoodBytz | Working Student | Produktion & Inbetriebnahme (all genders) | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=653466d5a060e9a5) |
-| DELA. Deutsche E-Learning Akademie | Werkstudent (m/w/d) Sales & Bildungsberatung – 100 % Remote | Home Office | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=0d6e3fc3608d607c) |
-| Allianz | Working Student - Assistant to Chief Markets Officer (m/f/d) | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=fa2f9b720ba1699e) |
+| Amazon Web Services | Software Dev Engineer Intern | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=984d969ebdb973ce) |
+| Otto GmbH & Co. KGaA | Praktikum User Experience Design B2B (w/m/d) | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=43d6959cd6b16a6d) |
+| MTU AERO ENGINES | Werkstudent IT-Projektmanagement und -koordination (all genders) 1 New | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=99cf66d863a01fb6) |
+| United Nations Development Progr... | People Development Analyst, Leadership Development Support - [Open ... | Bonn, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=3def40ff2af33f15) |
+| MAHLE | International Trainee (m/f/d) - Financial Analyst (Global Career St... | Stuttgart, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=781b795f71c5a442) |
+| KPMG | Werkstudent Organisations- und Prozessberatung (w/m/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=0549a8ae46eb81e2) |
+| Otto GmbH & Co. KGaA | Werkstudent Strategy Development & Insights (w/m/d) | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=3891f67be02e3197) |
+| Otto GmbH & Co. KGaA | Werkstudent IT-Procurement | Software & Hardware (w/m/d) | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=47628194cb7d1535) |
+| ALDI SÜD | Studentenjob Verkauf (m/w/d) | Püttlingen, SL | Today | [Apply](https://de.indeed.com/viewjob?jk=ee898e08f3863679) |
+| Jobster | Werkstudent:in Energiewirtschaft (m/w/d) - Studentjob.de | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4502424118) |
+| Heimstaden Bostad | Werkstudent (w/m/d) Asset- und Facility Management | Hamburg, Hamburg | Today | [Apply](https://www.linkedin.com/jobs/view/4502411507) |
+| Dassbach Küchen Werksverkauf | Werkstudent im Projektmanagement (m/w/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4501671753) |
+| upvin Steuerberatungsgesellschaf... | Werkstudent:in Marketing (m/w/d) | Bremen, Bremen | Today | [Apply](https://www.linkedin.com/jobs/view/4501659682) |
+| MYNE | Werkstudent Immobilienverwaltung (m/w/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4503215714) |
+| HERO Software | WerkstudentIn Projektassistenz & Event Operation (w/m/d) - HEROCON ... | Hanover, Lower Saxony | Today | [Apply](https://www.linkedin.com/jobs/view/4502703048) |
+| Heimstaden Bostad | Werkstudent IT (w/m/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4502404644) |
+| Freshflow | Working Student — Sales & Outreach (m/f/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=7fb1c468a7b8a7ca) |
+| Ruhrpharm AG | Werkstudent (m/w/d) | Bielefeld, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=445f1932e59a0f4b) |
+| Columbus McKinnon | Working Student (m/w/d) | Kissing, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=79aad20a6a822d9d) |
+| ArianeGroup | Working Student (m/w/d) in the field of Procurement | Bremen, HB | Today | [Apply](https://de.indeed.com/viewjob?jk=ba2cc4b4f51a952c) |
+| T-Mobile | Working student project management & team support (m/f/d/x) | Darmstadt, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=35fff8e418669790) |
+| Arsenal Filminstitut e.V. | (Pflicht-)Praktikum im Archivteam beim Arsenal / regular three-mont... | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=6665dc7cc5401c18) |
+| Otto GmbH & Co. KGaA | Praktikum Innovation | Venture Clienting (w/m/d) | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=bfc1a6143a97696e) |
+| OHB | Praktikant:in (m/w/d): Product Development Applications | Bremen, HB | Today | [Apply](https://de.indeed.com/viewjob?jk=67618dc46023d58d) |
+| EDEKA | Pflichtpraktikum Public Affairs (m/w/d) | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=aaedb3e9b6cff550) |
+| TeamBank AG Nürnberg | Praktikant (d/m/w) Strategie | Nuremberg, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=c941872b91a9faa1) |
+| Otto GmbH & Co. KGaA | Praktikum Risk Management | Team Marketplace Governance bei OTTO Ma... | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=0bf4a69ae3ee13ff) |
+| UBS | School Internship Governance / Company Secretary | Frankfurt, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=5448536d6c92ef1f) |
+| EDEKA | Pflichtpraktikum Redaktion EDEKA handelsrundschau (m/w/d) | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=9b55da19bbd107db) |
+| DRÄXLMAIER Group | Praktikant / Werkstudent Employee Services (m/w/d) - SoSe 2027 | Vilsbiburg, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=6be3bb1c6e9875f5) |
+| Tesla | Water and Utilities Engineering Internship (m/w/d) - Gigafactory Be... | Grünheide (Mark), BB | Today | [Apply](https://de.indeed.com/viewjob?jk=a130aa68b65133ac) |
 
 ## 🎒 Trainee & Ausbildung
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 2599 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 2636 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -826,7 +825,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 9805 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 9867 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -861,26 +860,26 @@
 | Alloheim Gruppe | Pflegefachkraft (m/w/d) im Springerpool, 4.900 € Gehalt + Dienstwag... | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=f5722127567ff390) |
 | Alloheim Gruppe | Praxisanleitung (m/w/d) mit bis zu 4.200 € Grundgehalt und bis zu 3... | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=907a800dac977483) |
 | Bosch | Graduate Specialist Program (GSP) im Bereich dimensionelle Messtech... | Stuttgart, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4502365756) |
-| Thermo Fisher Scientific | Senior Scientist (m/f/d) Research & Development Analytical Instruments | Bremen, HB | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=3be886c43f6447d9) |
-| blackned GmbH | ILS Data Management Engineer (m/w/d) | Home Office | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=8fcbd24873f1ba56) |
-| Ekkiden | SAP Developer - S/4HANA Public Cloud (m/w/d) | Cologne, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=1e9b1f82c8310999) |
-| Mercury Engineering | Quality Manager | Frankfurt, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=e2d7618f7ed75fc9) |
-| Berliner Sparkasse | Relationship-Manager (m/w/d) - Private Banking | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=a4525f47aeeedce2) |
-| DK Recycling und Roheisen GmbH | Leiter IT (m/w/d) | Duisburg, North Rhine-Westp... | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501108066) |
-| Pfefferwerk Stadtkultur gGmbH | Sozialpädagog*in/Sozialarbeiter*in im Jugendbereich Olof-Palme-Zentrum | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=ec500bea14961b7e) |
-| Universität zu Lübeck | Wissenschaftliche*r Mitarbeiter*in im Projekt „MiniProf“ (m/w/d) | Lübeck, SH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=0f09c10edddbd868) |
-| 🚀 Celonis | Senior Value Engineer - Police / Bundeswehr | Munich | 1 day ago | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8218399003?gh_jid=8218399003) |
-| 🌍 Wolt | Engineering Manager, Growth Pod (New Verticals Retail) | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8484980) |
-| 🚀 N26 | Senior Fraud Risk Management Analyst | Berlin | 1 day ago | [Apply](https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811) |
-| 🌍 GitLab | Senior Renewals Manager - France | Remote Ireland; Remote, Fra... | 1 day ago | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8985127002) |
-| 🌍 GitLab | Senior Renewals Manager - Germany  | Remote Ireland; Remote, Fra... | 1 day ago | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8985119002) |
-| 🌍 Wolt | Strategy & Operations Associate Manager, Integrity - Rider Fraud | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8437638) |
-| 💡 Raisin | (Junior) Customer Service Complaints Agent - German Speaking (m/f/d) | Hamburg | 1 day ago | [Apply](https://job-boards.eu.greenhouse.io/raisin/jobs/5014592101) |
-| 🌍 Wolt | Strategy & Operations Manager, EMEA Merchant | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8475921) |
-| 🌍 Wolt | Grocery Associate | Munich | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/6822282) |
-| 🌍 Wolt | Support Associate / Kundenservice (m/w/d) in Teilzeit (Englisch C1 ... | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/6694018) |
-| 🌍 Wolt | Support Associate / Kundenservice (m/w/d) in Vollzeit (Englisch C1 ... | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/6693683) |
+| 🌍 Datadog | Director, Channels - Global Systems Integrators (EMEA) | Amsterdam, The Netherlands;... | Today | [Apply](https://careers.datadoghq.com/detail/8441585/?gh_jid=8441585) |
+| 🌍 Datadog | Strategic Account Executive (DACH) | Austria, Remote ; Germany, ... | Today | [Apply](https://careers.datadoghq.com/detail/5511968/?gh_jid=5511968) |
+| 🌍 Datadog | Enterprise Sales Engineer - Germany | Germany, Remote | Today | [Apply](https://careers.datadoghq.com/detail/8414434/?gh_jid=8414434) |
+| 🌍 Datadog | Director, Enterprise Sales (Germany) | Germany, Remote | Today | [Apply](https://careers.datadoghq.com/detail/8405546/?gh_jid=8405546) |
+| 🌍 Datadog | Senior Partner Manager - Alliances (DACH) | Germany, Remote | Today | [Apply](https://careers.datadoghq.com/detail/8472801/?gh_jid=8472801) |
+| 🌍 Samsara | Enterprise Core Sales Engineer - DACH | Remote - Germany | Today | [Apply](https://www.samsara.com/company/careers/roles/8417297?gh_jid=8417297) |
+| 🌍 Datadog | Senior Sales Engineer - Majors (Germany) | Germany, Remote | Today | [Apply](https://careers.datadoghq.com/detail/8487835/?gh_jid=8487835) |
+| 🌍 Stripe | Enterprise Services Manager | Berlin, Munich | Today | [Apply](https://stripe.com/jobs/search?gh_jid=8441873) |
+| 🌍 Samsara | Inbound Account Development Representative - DACH | Remote - Germany | Today | [Apply](https://www.samsara.com/company/careers/roles/8392893?gh_jid=8392893) |
+| 🌍 Samsara | Senior Sales Engineer, DACH | Remote - Germany | Today | [Apply](https://www.samsara.com/company/careers/roles/8359152?gh_jid=8359152) |
+| 🌍 Samsara | Outbound Account Development Representative - DACH | Remote - Germany | Today | [Apply](https://www.samsara.com/company/careers/roles/8392903?gh_jid=8392903) |
+| 🌍 Elastic | Enterprise Account Executive | Germany | Today | [Apply](https://jobs.elastic.co/jobs?gh_jid=8176627&gh_jid=8176627) |
+| 🌍 Datadog | Senior Partner Manager - Channels (Central EMEA) | Amsterdam, The Netherlands;... | Today | [Apply](https://careers.datadoghq.com/detail/8437261/?gh_jid=8437261) |
+| 🌍 Samsara | Account Executive, Mid-Market - DACH | Remote - Germany | Today | [Apply](https://www.samsara.com/company/careers/roles/8395384?gh_jid=8395384) |
+| 🌍 HelloFresh | Lifecycle Manager, Reactivations (all genders) | Berlin, Berlin | Today | [Apply](https://careers.hellofresh.com/global/en/job/8300466?gh_jid=8300466) |
+| 🌍 Grafana Labs | Senior Observability Architect | Germany | Remote | Germany (Remote) | Today | [Apply](https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004) |
+| 🌍 Databricks | Sr. Manager, Field Engineering - CustomerLake | Berlin, Germany; Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8990283002) |
+| 🌍 Vercel |  Majors Account Executive, Berlin | Hybrid - Berlin | Today | [Apply](https://job-boards.greenhouse.io/vercel/jobs/5848322004) |
+| 🌍 Culture Amp | Sales Development Representative, Allbound | Berlin | Today | [Apply](https://job-boards.greenhouse.io/cultureamp/jobs/8497853) |
 
 ---
 
-*Last updated: 2026-12-17 12:09 UTC • Total: 40591 jobs across 13543 companies*
+*Last updated: 2026-12-17 17:52 UTC • Total: 40839 jobs across 13580 companies*
