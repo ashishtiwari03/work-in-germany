@@ -1,12 +1,12 @@
 # 🇩🇪 Work in Germany — Automated Job Board
 
-![Jobs](https://img.shields.io/badge/jobs-40255-blue)
-![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1672-green)
-![English OK](https://img.shields.io/badge/english%20OK-755-orange)
-![Companies](https://img.shields.io/badge/companies-13385-purple)
+![Jobs](https://img.shields.io/badge/jobs-40085-blue)
+![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1664-green)
+![English OK](https://img.shields.io/badge/english%20OK-752-orange)
+![Companies](https://img.shields.io/badge/companies-13333-purple)
 ![Updated](https://img.shields.io/badge/updated-every%206%20hours-success)
 
-> **Fully automated** list of tech jobs in Germany, scraped from **13385 company career pages** and updated every 6 hours.
+> **Fully automated** list of tech jobs in Germany, scraped from **13333 company career pages** and updated every 6 hours.
 
 > 🔄 Unlike manual lists, this repo uses **100+ company APIs** (Greenhouse, Lever) and updates automatically via GitHub Actions.
 > Every listing is tagged with language requirements and visa sponsorship status.
@@ -17,17 +17,17 @@
 
 ## 📂 Browse Jobs by Category
 
-🛠️ [Software Tester](#-software-tester) (223)
+🛠️ [Software Tester](#-software-tester) (220)
 
-🎓 [Werkstudent & AI & ML](#-werkstudent--ai--ml) (361)
+🎓 [Werkstudent & AI & ML](#-werkstudent--ai--ml) (363)
 
-💻 [Software Engineering](#-software-engineering) (3878)
+💻 [Software Engineering](#-software-engineering) (3882)
 
-🤖 [Data Science & ML](#-data-science--ml) (1786)
+🤖 [Data Science & ML](#-data-science--ml) (1779)
 
-📊 [Data Engineering](#-data-engineering) (755)
+📊 [Data Engineering](#-data-engineering) (753)
 
-💼 [Other](#-other) (33252)
+💼 [Other](#-other) (33088)
 
 ---
 
@@ -59,7 +59,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 223 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 220 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -118,10 +118,13 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 361 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 363 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
+| Amprion GmbH | Werkstudent generative KI (m/w/d) | Dortmund, North Rhine-Westp... | Today | [Apply](https://www.linkedin.com/jobs/view/4502502696) |
+| Deutsche WertpapierService Bank AG | Doktorand/ Masterand / Werkstudent / Praktikant KI & Agentic AI (m/... | Munich, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4502913872) |
+| Deutsche WertpapierService Bank AG | Doktorand/ Masterand / Werkstudent / Praktikant KI & Agentic AI (m/... | Düsseldorf, North Rhine-Wes... | Today | [Apply](https://www.linkedin.com/jobs/view/4502921660) |
 | Philips | Werkstudent Produktionsmanagement und KI (all genders) | Hamburg, HH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=ad9a187271f98982) |
 | HOCHTIEF | Werkstudent (m/w/d) KI-Knowledge Management & Market Intelligence | Essen, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=ded1ac1e7604e6df) |
 | Mercedes-Benz Group | Werkstudent*in Zone Controller Embedded Testing AI | Sindelfingen, BW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=5528815faf1d8a1c) |
@@ -140,6 +143,7 @@
 | DEHN s.r.o | Werkstudent (m/w/d) KI & Digitalisierung im technischen Produktumfeld | Neumarkt in der Oberpfalz, ... | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503768091) |
 | DEHN SE | Werkstudent (m/w/d) KI & Digitalisierung im technischen Produktumfeld | Neumarkt in der Oberpfalz, ... | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4502028847) |
 | Deutsche Pfandbriefbank | Werkstudent (m/w/d) Data Engineering, Data Science & AI | Garching bei Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=b6fc7ac3d9257aea) |
+| HOCHTIEF | Werkstudent (m/w/d) KI-Knowledge Management & Market Intelligence | Essen, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=94618d8da1efc6ea) |
 | Siemens | Werkstudent (w/m/d) für KI-gestützte Bildverarbeitung in der Produk... | Cologne, NW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=807b3300b54204e7) |
 | Volkswagen | Werkstudentin / Werkstudent KI-basierte Bilderkennung Fahrzeugtests... | Wolfsburg, NI | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=c4c308e863ce3578) |
 | Elektro Kettel Nachf. Pratas & K... | Werkstudent (m/w/d) KI, Digitalisierung & Prozessautomatisierung | Viersen, NW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=9690db273fcefab4) |
@@ -168,16 +172,12 @@
 | BG prevent GmbH | Werkstudent:in (m/w/d) Digitalisierung, Daten & KI | Bonn, NW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=9581577f86f95905) |
 | Omterra | Werkstudent (w/m/d) AI Agent & Workflow Builder in Sustainability | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=4c739ef5d9af032e) |
 | abcfinance GmbH | Werkstudent Asset Management - IT & KI (m/w/d) | Cologne, NW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=f6d4bf67b6936678) |
-| FPT Robotik GmbH & Co. KG | WERKSTUDENT (m/w/d) KI & Softwareentwicklung | Amtzell, BW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=960012e031887791) |
-| fpt robotics | WERKSTUDENT (m/w/d) KI & Softwareentwicklung | Amtzell, Baden-Württemberg | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4500743251) |
-| Knorr-Bremse AG | Werkstudent AI Strategy Support & Communication Strategy in IT Tran... | Munich, Bavaria | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4402489936) |
-| Ramboll | Working Student (m/f/d): AI & Digital Workflow Transformation | Essen, North Rhine-Westphalia | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4502698774) |
 
 ## 💻 Software Engineering
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 3878 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 3882 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -190,6 +190,11 @@
 | Deutsche Bahn | Senior Software Developer:in Angular .NET mit Steuerungsverantwortung | Hamburg, Hamburg | Today | [Apply](https://www.linkedin.com/jobs/view/4502077240) |
 | Schwarz Digits | Software Engineer - Go / Data Platform - STACKIT (m/w/d) | Bad Friedrichshall, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=20d7560321c60f53) |
 | CHEFS CULINAR | Software Engineer - Angular/.net (m/w/d) | Weeze, North Rhine-Westphalia | Today | [Apply](https://www.linkedin.com/jobs/view/4502495482) |
+| Hostaway | Senior Backend Engineer, AI Platform - 100% Remote - Europe | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4462880908) |
+| Materna | (Senior) Web Fullstack Entwickler (m/w/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4503969398) |
+| Berenberg | (Senior) Fullstack Software Engineer* | Hamburg | Today | [Apply](https://www.linkedin.com/jobs/view/4502516379) |
+| LÉGÈRE HOTEL GROUP | Backend Developer Kotlin / PHP / Symfony (m/w/d) | Neu Ulm, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4503979583) |
+| osapiens | Senior Software Engineer - Backend (Java) (m/f/x) | Mannheim, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4469364961) |
 | Salesforce | Software Engineering PMTS | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=3e2ce48a1f988764) |
 | Salesforce | Software Engineering LMTS | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=ac1f83cb8affc855) |
 | CHEFS CULINAR | Software Engineer - Angular/.net (m/w/d) | Weeze, North Rhine-Westphalia | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4502302799) |
@@ -226,17 +231,12 @@
 | Txt Group | Senior Software Engineer C++ - Senior | BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=09ce0756404c9c47) |
 | Alpine Eagle | (Junior) Radar Software Engineer for Drone Systems (m/w/d) | Munich, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503714150) |
 | European Tech Recruit | Graduate Software Engineer | Munich, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503450742) |
-| Forschungszentrum Jülich | Software Developer / Scientist – Connecting Omics Data Infrastructu... | Jülich, North Rhine-Westphalia | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4501661256) |
-| Alpine Eagle GmbH | (Junior) Radar Software Engineer for Drone Systems (m/w/d) | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=fbb475e32a741a54) |
-| othermo | Full-Stack Developer (m/w/d) - Python / React / TypeScript | Alzenau in Unterfranken, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=bb0ae1a202b528df) |
-| Schwarz Digits | Senior Linux Systems Engineer - Immutable OS / Talos Linux (f/m/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=1e0ff4b42dd7d47a) |
-| Cognex Corporation | Senior Software Engineer | Jena, TH | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=333bec5bd12afed6) |
 
 ## 🤖 Data Science & ML
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 1786 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 1779 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -248,6 +248,12 @@
 | DLR - Deutsches Zentrum für Luft... | Wissenschaftliche/r Mitarbeiter/in - Computer Vision (w/m/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=b27ab331847d117f) |
 | German Aerospace Center (DLR) | Wissenschaftliche/r Mitarbeiter/in - Computer Vision (w/m/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4503976141) |
 | German Aerospace Center (DLR) | Research Assistant - Computer Vision (m/f/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4503971363) |
+| Vinted | Senior Data Scientist, Supply | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4503977563) |
+| SAP | Senior Data and Applied Scientist (f/m/d) | Munich, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4502503889) |
+| Eggersmann Gruppe GmbH & Co. KG | Data Scientist (m/w/d) – Anomalieerkennung für Recyclinganlagen | Aachen, North Rhine-Westphalia | Today | [Apply](https://www.linkedin.com/jobs/view/4502091548) |
+| WPP Media | Senior Data Scientist (Mensch) | Düsseldorf, North Rhine-Wes... | Today | [Apply](https://www.linkedin.com/jobs/view/4502511189) |
+| Wirtgen GmbH | Data Scientist / ML Engineer (m/w/d) – Flotten- & Maschinendaten | Windhagen, Rhineland-Palati... | Today | [Apply](https://www.linkedin.com/jobs/view/4502033962) |
+| GFZ Helmholtz Centre for Geoscie... | Research Scientist (f_m_x) for GRACE-FO Level-1 Software Development | Wessling, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4502089056) |
 | Grafana Labs | Staff Machine Learning Engineer - AI Models, Grafana AI/ML | German... | Home Office | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=08a9e77ebbd3fe68) |
 | Steuerboard | Founding AI Engineer (m/w/d) | Düsseldorf, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=7c341c05a997b2e8) |
 | Schwarz Corporate Solutions | (Junior) Machine Learning Engineer AI Forecasting (m/w/d) | Bad Friedrichshall, BW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=4e81ed298c834998) |
@@ -271,6 +277,7 @@
 | Holidu | Data Scientist – Mid-level/Senior | Munich, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503464375) |
 | Holidu | (Senior) Data Scientist - Rankings & Recommendations (all genders) | Munich, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503456581) |
 | Superhuman | Data Scientist | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4502005606) |
+| DHL Data & AI | Data Scientist AI (d/f/m) | Bonn, North Rhine-Westphalia | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503492836) |
 | 💡 CLARK | Data Scientist (m/f/d) - Fixed-term Cover (12 Months) | Berlin | 2 days ago | [Apply](https://clark.jobs.personio.de/job/2938318) |
 | CLARK Holding SE | Data Scientist (m/f/d) - Fixed-term Cover (12 Months) | Berlin, BE | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=3bd2e051b05b79d9) |
 | Sartorius | Data Scientist (x|f|m) | Göttingen, NI | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=ab602b95045dd166) |
@@ -283,19 +290,12 @@
 | Zeppelin Energy Solutions GmbH | Data & Analytics Engineer Energy Solutions (m/w/d) | Hamburg, HH | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=da499a585422d15b) |
 | DKV EURO SERVICE GmbH + Co. KG | Senior Data Analyst eCommerce (gn) full-time/part-time (hybrid) | Ratingen, NW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=5224dad6c12afbad) |
 | CHECK24 Vergleichsportal | Werkstudent (m/w/d) Business Intelligence – Home & Living E-Commerce | Berlin, BE | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=31e4455f9541ebde) |
-| Fraunhofer IIS | Research Associate (all genders) - Deep Learning for Dialogue Enhan... | Erlangen, BY | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=1b1702a996499f20) |
-| SAP | Data and Applied Scientist (f/m/d) for Applied Research | Potsdam, Brandenburg | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4501150856) |
-| Kerry | RDA Scientist - Computational Discovery & Machine Learning in the F... | Leipzig, Saxony | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4503232007) |
-| 🌍 Grafana Labs | Staff Machine Learning Engineer - AI Models, Grafana AI/ML | German... | Germany (Remote) | 2 days ago | [Apply](https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004) |
-| Sunday Natural | (Junior) Research Scientist - food supplements (all genders) | Berlin, BE | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=8bb3b93ff2899e08) |
-| Freshflow | Senior Data Scientist (m/f/d) | Berlin, BE | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=5000e3abeb32a622) |
-| Sartorius | Data Scientist (x|f|m) | Bielefeld, NW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=aa02af614f4413da) |
 
 ## 📊 Data Engineering
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 755 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 753 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -354,7 +354,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 33252 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 33088 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -397,18 +397,18 @@
 | Technische Universität Dresden | 2 Research Associates / PostDocs (m/f/x) | Dresden, SN | Today | [Apply](https://de.indeed.com/viewjob?jk=a48c6fc7134c3903) |
 | Universitätsklinikum Erlangen | PhD Position in AI-Driven Imaging Biomarkers & Clinical Translation... | Erlangen, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=d8039b87ca57b028) |
 | Bosch | PhD - Holistic Explainable AI for Multimodal Medical Diagnostic Sys... | Renningen, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=6c8b9f34069cd5ea) |
+| CompuGroup Medical SE & Co. KGaA | Senior Software Entwickler (w/m/d) C++/C# | Coblenz, Rhineland-Palatinate | Today | [Apply](https://www.linkedin.com/jobs/view/4502918441) |
+| Finanz Informatik | Software-Entwickler Backend (m/w/d) | Frankfurt, Hesse | Today | [Apply](https://www.linkedin.com/jobs/view/4503968941) |
+| PULS GmbH | Data & Knowledge Graph Engineer* | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=1910fcd3affe9e3d) |
+| Alltagsbegleitung Heil GmbH | Werkstudent – Büro & Verwaltung (m/w/d) | Düsseldorf, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=ed7d6953e26e5245) |
+| Stadtwerke Ratingen | Werkstudent (m/w/d) im Bereich Personal | Ratingen, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=07ef5270820ff113) |
+| Q Energy | Working Student - Cost Control & Data Analysis ( all genders) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=a2b09cffa9cd788d) |
+| PAYBACK | Werkstudent User Research & UX Design (m/w/d) | Munich, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4502507084) |
+| Technische Hochschule Ostwestfal... | Transfermitarbeiter:in (w/m/d) für Customer Relationship Management | Lemgo, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=aa8918fde2aa60ef) |
+| Bosch | PhD - Holistic Explainable AI for Multimodal Medical Diagnostic Sys... | Renningen, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4502924631) |
+| Bosch | PhD – Ganzheitliche erklärbare KI für multimodale medizinische Diag... | Renningen, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4502916884) |
 | Greenflash | Feature Engineer (x) | Essen, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=34e912f5d73deca6) |
-| HENSOLDT | System Engineer Tactical Data Link (w/m/d) | Taufkirchen, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=7ef9cbb0a5bdbc12) |
-| KLA | Customer Service Engineer (m/f/d) | Stuttgart, BW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=075054d7ba724e74) |
-| Certara | Senior Principal Scientist, ABS | Home Office | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=cde1ef9a9bd05f4a) |
-| 🏭 Trivago | Regional Media Buying Lead | Düsseldorf | 1 day ago | [Apply](https://careers.trivago.com/apply/8985240002.?gh_jid=8985240002) |
-| 🏭 Trivago | Product Manager - Monetization  | Düsseldorf | 1 day ago | [Apply](https://careers.trivago.com/apply/8968677002.?gh_jid=8968677002) |
-| 🏭 Trivago | International Media Buyer (EMEA) | Düsseldorf | 1 day ago | [Apply](https://careers.trivago.com/apply/8961765002.?gh_jid=8961765002) |
-| 🏭 Trivago | AI First Digital Marketing Manager (SEM & Branded SEM) | Düsseldorf | 1 day ago | [Apply](https://careers.trivago.com/apply/8968537002.?gh_jid=8968537002) |
-| 🚀 Celonis | Senior Value Engineer | Munich | 1 day ago | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8229713003?gh_jid=8229713003) |
-| 🏭 Trivago | Marketing Growth and Experimentation Lead | Düsseldorf | 1 day ago | [Apply](https://careers.trivago.com/apply/8870357002.?gh_jid=8870357002) |
-| 🌍 Grafana Labs | Regional Sales Director, Growth (Germany) | Germany (Remote) | 1 day ago | [Apply](https://job-boards.greenhouse.io/grafanalabs/jobs/6267105004) |
 
 ---
 
-*Last updated: 2026-12-18 11:33 UTC • Total: 40255 jobs across 13385 companies*
+*Last updated: 2026-12-18 11:56 UTC • Total: 40085 jobs across 13333 companies*
