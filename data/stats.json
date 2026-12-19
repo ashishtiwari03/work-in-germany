@@ -1,15 +1,15 @@
 {
-  "total_jobs": 39825,
+  "total_jobs": 39637,
   "visa_friendly": 1655,
-  "english_friendly": 746,
-  "companies_tracked": 13232,
+  "english_friendly": 742,
+  "companies_tracked": 13175,
   "categories": {
-    "Software Tester": 234,
-    "Other": 32752,
-    "Software Engineering": 3874,
-    "Data Science & ML": 1838,
-    "Data Engineering": 763,
-    "Werkstudent & AI & ML": 364
+    "Software Tester": 240,
+    "Other": 32571,
+    "Software Engineering": 3857,
+    "Data Science & ML": 1827,
+    "Data Engineering": 761,
+    "Werkstudent & AI & ML": 381
   },
-  "last_updated": "2026-12-19 11:25 UTC"
+  "last_updated": "2026-12-19 16:28 UTC"
 }
