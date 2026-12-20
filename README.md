@@ -1,12 +1,12 @@
 # 🇩🇪 Work in Germany — Automated Job Board
 
-![Jobs](https://img.shields.io/badge/jobs-39222-blue)
-![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1650-green)
-![English OK](https://img.shields.io/badge/english%20OK-732-orange)
-![Companies](https://img.shields.io/badge/companies-13099-purple)
+![Jobs](https://img.shields.io/badge/jobs-38886-blue)
+![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1639-green)
+![English OK](https://img.shields.io/badge/english%20OK-724-orange)
+![Companies](https://img.shields.io/badge/companies-13004-purple)
 ![Updated](https://img.shields.io/badge/updated-every%206%20hours-success)
 
-> **Fully automated** list of tech jobs in Germany, scraped from **13099 company career pages** and updated every 6 hours.
+> **Fully automated** list of tech jobs in Germany, scraped from **13004 company career pages** and updated every 6 hours.
 
 > 🔄 Unlike manual lists, this repo uses **100+ company APIs** (Greenhouse, Lever) and updates automatically via GitHub Actions.
 > Every listing is tagged with language requirements and visa sponsorship status.
@@ -21,13 +21,13 @@
 
 🎓 [Werkstudent & AI & ML](#-werkstudent--ai--ml) (379)
 
-💻 [Software Engineering](#-software-engineering) (3832)
+💻 [Software Engineering](#-software-engineering) (3806)
 
-🤖 [Data Science & ML](#-data-science--ml) (1824)
+🤖 [Data Science & ML](#-data-science--ml) (1819)
 
-📊 [Data Engineering](#-data-engineering) (753)
+📊 [Data Engineering](#-data-engineering) (751)
 
-💼 [Other](#-other) (32196)
+💼 [Other](#-other) (31893)
 
 ---
 
@@ -177,10 +177,11 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 3832 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 3806 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
+| TaskVerse | Frontend Developer | Germany | Today | [Apply](https://www.linkedin.com/jobs/view/4504509374) |
 | Social OfficeNet (SON) | C# .Net Developer (m/w/d) – Konstanz, Berlin oder remote | Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503305861) |
 | SEITENBAU GmbH | C# .Net Developer (m/w/d) - Konstanz, Berlin oder remote | Constance, Baden-Württemberg | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503317678) |
 | SCHUFA Holding AG | (Senior) Software Engineer Mobile App: React Native, AWS Serverless... | Wiesbaden, Hesse | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4502582377) |
@@ -230,13 +231,12 @@
 | Havas Media Germany | Junior Software Engineer (all gender) | Düsseldorf, North Rhine-Wes... | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4504118149) |
 | Havas Media Germany | Junior Software Engineer (all gender) | Düsseldorf, North Rhine-Wes... | 2 days ago | [Apply](https://www.linkedin.com/jobs/view/4502525749) |
 | MillionMolecules GmbH | Optical Systems Engineer – Fluorescence Detection Module (f/m/d) | Freiburg, BW | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=e0f8a9d9b2014948) |
-| Krones | Software Engineer (m/w/d)* - Develop, Customize and Automate with T... | Regensburg, BY | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=efc1ec6d5683aab5) |
 
 ## 🤖 Data Science & ML
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 1824 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 1819 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -295,7 +295,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 753 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 751 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -354,11 +354,15 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 32196 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 31893 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
 | Cegeka | Senior DevOps & Cloud Engineer* #11130 | Nuremberg, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4502594867) |
+| 💡 Solaris | Audit Office Lead (12 months contract) | Frankfurt; Berlin | Today | [Apply](https://job-boards.greenhouse.io/solarisbank/jobs/8887579002) |
+| W&P Engineers GmbH | Aktuelle Stellen bei W&P | Home Office | Today | [Apply](https://de.indeed.com/viewjob?jk=078a1bc456e41d6e) |
+| CAMTEK USA | Qualitätsingenieur / QA Engineer (m/w/d) | Rösrath, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=ac4416ac1f37d723) |
+| Garten und Landschaftsbau Nico K... | Bürohilfe / Büroassistenz (m/w/d) auf Minijob-Basis gesucht | Graben-Neudorf, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=1923486e628c2ed5) |
 | RobCo | Product Manager – Autonomous Robots (m/f/d) | Munich | 1 day ago | [Apply](https://www.glassdoor.de/job-listing/j?jl=1010358043254) |
 | Doctolib | Junior Technical Onboarding Engineer – AI Phone Assistant (x/f/m) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=a4c33491486711cb) |
 | SEITENBAU GmbH | Softwareingenieur (m/w/d) | Constance, Baden-Württemberg | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4503317704) |
@@ -403,12 +407,8 @@
 | Miqdadco GmbH | Mitarbeiter*in Messe | Cologne, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=7c820a270bccf742) |
 | "Haus Bergisch Land" Alloheim Se... | Pflegefachkraft (m/w/d) als Dauernachtwache, 4700€ inkl. Zulagen un... | Velbert, NW | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=4d6e4d7f6e9100a2) |
 | "Hildburghauser Straße" Alloheim... | Pflegefachkraft (m/w/d) als Dauernachtwache mit 3.000€ Willkommensp... | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=ff218873436ad3d2) |
-| LMU Klinikum München | DevOps Engineer – Softwareentwicklung und IT-Infrastruktur (m/w/d) | Munich, BY | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=a6d0885587b1877e) |
-| ESG Elektroniksystem- und Logist... | DevSecOps Engineer (w/m/d) | Koblenz, RP | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=db77e264be01cc65) |
-| ESG Elektroniksystem- und Logist... | Frontend Entwickler (m/w/d) - ReactJS / TypeScript | Koblenz, RP | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=742323a083ba6557) |
-| Knorr-Bremse | Working Student Transformation Management (m/f/d) | Munich, BY | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=acc9d131445dc2e2) |
-| a&p MVZ GmbH | Werkstudent:in (m/w/d) für die medizinische Dokumentation in der On... | Flensburg, SH | 2 days ago | [Apply](https://de.indeed.com/viewjob?jk=e40b7e2d3523facb) |
+| Flagris UG (haftungsbeschränkt) | Servicekraft (m/w/d) für Events & Messen – Teilzeit oder Studentenjob | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=5d0339d35dd273f5) |
 
 ---
 
-*Last updated: 2026-12-20 03:06 UTC • Total: 39222 jobs across 13099 companies*
+*Last updated: 2026-12-20 11:32 UTC • Total: 38886 jobs across 13004 companies*
