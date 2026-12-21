@@ -307,8 +307,6 @@ categories:
       - hardware engineer
       - electrical engineer
       - elektroingenieur
-      - mechanical engineer
-      - maschinenbauingenieur
       - firmware
       - pcb
       - asic
@@ -316,6 +314,77 @@ categories:
       - signal integrity
       - mechatroniker
       - automatisierungstechniker
+  Mechanical Engineering:
+    icon: "⚙️"
+    keywords:
+      - mechanical design engineer
+      - mechanical engineer
+      - mechanical systems
+      - mechanical technician
+      - mechanical maintenance
+      - mechanical development
+      - maschinenbauingenieur
+      - maschinenbau
+      - maschinenbautechniker
+      - konstruktionsingenieur
+      - berechnungsingenieur
+      - thermodynamics engineer
+      - thermal engineer
+      - structural mechanics
+  Chemical Engineering:
+    icon: "🧪"
+    keywords:
+      - chemical engineer
+      - chemical process engineer
+      - chemical plant engineer
+      - chemical process design
+      - chemical technician
+      - biochemical engineer
+      - polymer engineer
+      - chemieingenieur
+      - chemietechnik
+      - chemietechniker
+      - verfahrenstechnik
+      - verfahrensingenieur
+      - prozessingenieur chemie
+      - ingenieur chemie
+      - chemical production
+  Environmental Engineering:
+    icon: "🌱"
+    keywords:
+      - environmental engineer
+      - environmental consultant
+      - environmental specialist
+      - environmental technician
+      - environmental remediation
+      - wastewater engineer
+      - water treatment engineer
+      - waste management engineer
+      - air quality engineer
+      - umweltingenieur
+      - umwelttechnik
+      - umwelttechniker
+      - abwassertechnik
+      - wasserwirtschaft
+      - abfallwirtschaft
+  Renewable Energy & Sustainability:
+    icon: "♻️"
+    keywords:
+      - renewable energy
+      - renewables engineer
+      - solar engineer
+      - wind energy
+      - wind turbine
+      - windenergie
+      - photovoltaik
+      - erneuerbare energien
+      - sustainability
+      - nachhaltigkeit
+      - energy transition
+      - energiewende
+      - esg manager
+      - klimaschutz
+      - decarbonization
   Other:
     icon: "💼"
     keywords: []
@@ -993,10 +1062,26 @@ arbeitsagentur:
 
     # === ENGINEERING (non-software) ===
     - { was: "Elektroingenieur", wo: "", size: 100, days: 14 }
-    - { was: "Maschinenbauingenieur", wo: "", size: 100, days: 14 }
     - { was: "Mechatroniker", wo: "", size: 100, days: 14 }
     - { was: "Automatisierungstechniker", wo: "", size: 100, days: 14 }
-
+    
+    # === MECHANICAL ENGINEERING ===
+    - { was: "Maschinenbauingenieur", wo: "", size: 100, days: 14 }
+    - { was: "Mechanical Engineer", wo: "", size: 100, days: 14 }
+    
+    # === CHEMICAL ENGINEERING ===
+    - { was: "Chemieingenieur", wo: "", size: 100, days: 14 }
+    - { was: "Chemical Engineer", wo: "", size: 100, days: 14 }
+    - { was: "Verfahrenstechnik", wo: "", size: 100, days: 14 }
+   
+    # === ENVIRONMENTAL ENGINEERING ===
+    - { was: "Umweltingenieur", wo: "", size: 100, days: 14 }
+    - { was: "Environmental Engineer", wo: "", size: 100, days: 14 }
+    
+    # === RENEWABLE ENERGY & SUSTAINABILITY ===
+    - { was: "Erneuerbare Energien", wo: "", size: 100, days: 14 }
+    - { was: "Renewable Energy", wo: "", size: 100, days: 14 }
+    
     # === MINIJOB / STUDENT JOBS ===
     - { was: "Minijob IT", wo: "", size: 50, days: 14 }
     - { was: "Studentenjob", wo: "", size: 100, days: 14 }
@@ -1241,3 +1326,19 @@ jobspy:
     - { term: "wissenschaftlicher Mitarbeiter Informatik", location: "Germany", sites: [linkedin, indeed], results_wanted: 40 }
     - { term: "research engineer", location: "Germany", sites: [linkedin, indeed], results_wanted: 30 }
     - { term: "PhD computer science", location: "Germany", sites: [linkedin, indeed], results_wanted: 30 }
+
+    # === MECHANICAL ENGINEERING ===
+    - { term: "mechanical engineer", location: "Germany", sites: ["linkedin", "indeed", "glassdoor"], results_wanted: 80 }
+    - { term: "Maschinenbauingenieur", location: "Germany", sites: ["linkedin", "indeed", "glassdoor"], results_wanted: 80 }
+
+    # === CHEMICAL ENGINEERING ===
+    - { term: "chemical engineer", location: "Germany", sites: ["linkedin", "indeed", "glassdoor"], results_wanted: 80 }
+    - { term: "Chemieingenieur", location: "Germany", sites: ["linkedin", "indeed", "glassdoor"], results_wanted: 80 }
+
+    # === ENVIRONMENTAL ENGINEERING ===
+    - { term: "environmental engineer", location: "Germany", sites: ["linkedin", "indeed", "glassdoor"], results_wanted: 80 }
+    - { term: "Umweltingenieur", location: "Germany", sites: ["linkedin", "indeed", "glassdoor"], results_wanted: 80 }
+
+    # === RENEWABLE ENERGY & SUSTAINABILITY ===
+    - { term: "renewable energy", location: "Germany", sites: ["linkedin", "indeed", "glassdoor"], results_wanted: 80 }
+    - { term: "Erneuerbare Energien", location: "Germany", sites: ["linkedin", "indeed", "glassdoor"], results_wanted: 80 }
