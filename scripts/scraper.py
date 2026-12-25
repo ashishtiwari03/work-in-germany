@@ -738,7 +738,8 @@ def scrape_smartrecruiters(company: dict, config: dict) -> list[dict]:
 
             job_id = posting.get("id", "")
             title = posting.get("name", "")
-            apply_url = posting.get("ref", "") or f"https://jobs.smartrecruiters.com/{company_id}/{job_id}"
+            # "ref" points to the JSON API, not the public job listing.
+            apply_url = posting.get("postingUrl") or f"https://jobs.smartrecruiters.com/{company_id}/{job_id}"
             created = posting.get("releasedDate", "")
             posted = created.split("T")[0] if created and "T" in created else ""
 
