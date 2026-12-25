@@ -439,6 +439,10 @@ def generate_readme(jobs: list[dict], stats: dict, config: dict):
         "Werkstudent & Internship",
         "Trainee & Ausbildung",
         "Hardware Engineering",
+        "Mechanical Engineering",
+        "Chemical Engineering",
+        "Environmental Engineering",
+        "Renewable Energy & Sustainability",
         "Other",
     ]
 
@@ -1029,6 +1033,12 @@ def main():
     existing = load_existing()
     max_age = config.get("settings", {}).get("max_age_days", 60)
     merged = merge(existing, all_jobs, max_age)
+
+    for job in merged:
+            job["category"] = classify_category(
+                job.get("title", ""), config
+            )
+
 
     stats = compute_stats(merged)
     log.info(f"Final: {stats['total_jobs']} jobs | {stats['companies_tracked']} companies | {stats['visa_friendly']} visa-friendly | {stats['english_friendly']} english-ok")
