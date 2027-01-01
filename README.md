@@ -1,12 +1,12 @@
 # 🇩🇪 Work in Germany — Automated Job Board
 
-![Jobs](https://img.shields.io/badge/jobs-31520-blue)
-![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1543-green)
+![Jobs](https://img.shields.io/badge/jobs-31551-blue)
+![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1545-green)
 ![English OK](https://img.shields.io/badge/english%20OK-606-orange)
-![Companies](https://img.shields.io/badge/companies-10668-purple)
+![Companies](https://img.shields.io/badge/companies-10677-purple)
 ![Updated](https://img.shields.io/badge/updated-every%206%20hours-success)
 
-> **Fully automated** list of tech jobs in Germany, scraped from **10668 company career pages** and updated every 6 hours.
+> **Fully automated** list of tech jobs in Germany, scraped from **10677 company career pages** and updated every 6 hours.
 
 > 🔄 Unlike manual lists, this repo uses **100+ company APIs** (Greenhouse, Lever) and updates automatically via GitHub Actions.
 > Every listing is tagged with language requirements and visa sponsorship status.
@@ -17,17 +17,17 @@
 
 ## 📂 Browse Jobs by Category
 
-🛠️ [Software Tester](#-software-tester) (278)
+🛠️ [Software Tester](#-software-tester) (280)
 
 🎓 [Werkstudent & AI & ML](#-werkstudent--ai--ml) (458)
 
-💻 [Software Engineering](#-software-engineering) (3562)
+💻 [Software Engineering](#-software-engineering) (3566)
 
 🤖 [Data Science & ML](#-data-science--ml) (1714)
 
 📊 [Data Engineering](#-data-engineering) (753)
 
-💼 [Other](#-other) (24755)
+💼 [Other](#-other) (24780)
 
 ---
 
@@ -59,13 +59,15 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 278 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 280 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
 | FERCHAU | Softwaretester (m/w/d) | Oberkochen, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=20ceff0bea154236) |
 | FERCHAU | Softwaretester (m/w/d) | Kassel, Hesse | Today | [Apply](https://www.linkedin.com/jobs/view/4507859172) |
 | FERCHAU | Softwaretestingenieur (m/w/d) | Ulm, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4507843869) |
+| FERCHAU | Softwaretester (m/w/d) | Kassel, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=1c36f0b6124a7ef4) |
+| BWI GmbH | Senior Test Engineer Testautomatisierung (m/w/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4507914172) |
 | fleetster | Senior AI & Automation Engineer (m/f/x) | München | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=291a81c3827d04f5) |
 | RockstarDevelopers GmbH | Test Engineer – Testdesign, Testkoordination, Testautomatisierung (... | Germany | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4505728406) |
 | NXTGEN Athlete | KI-Entwickler & Automation Engineer (m/w/d) | Frankfurt, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=4c270bfb139a8d64) |
@@ -111,8 +113,6 @@
 | Instaffo | Senior QA Expert:in – Testautomatisierung & Qualitätssicherung | Berlin, Berlin | 2026-12-23 | [Apply](https://www.linkedin.com/jobs/view/4495259264) |
 | Schwarz Digits | Test Automation Engineer - STACKIT (m/f/d) | Dresden, Saxony | 2026-12-23 | [Apply](https://www.linkedin.com/jobs/view/4504625991) |
 | AGNTX | Test Automation Specialist | Kiel, Schleswig-Holstein | 2026-12-23 | [Apply](https://www.linkedin.com/jobs/view/4503843070) |
-| Schwarz Digits | Senior Test Automation Engineer - STACKIT (m/f/d) | Dresden, Saxony | 2026-12-23 | [Apply](https://www.linkedin.com/jobs/view/4504625990) |
-| wabcon | Test Automation Engineer – Python (m/w/d) Vorstellung auf CTO-Ebene | Dresden, SN | 2026-12-23 | [Apply](https://de.indeed.com/viewjob?jk=2a5860c72578e14c) |
 
 ## 🎓 Werkstudent & AI & ML
 
@@ -177,7 +177,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 3562 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 3566 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -189,6 +189,10 @@
 | 🌍 Wolt | Senior Software Engineer, Operations Foundations | Berlin | Today | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8281232) |
 | 🌍 Databricks | Sr. Forward Deployed Engineer - FDE (Fullstack) | Belgrade, Serbia; Munich, G... | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8782216002) |
 | finperks | Mid-Level Backend Engineer - Ruby (f/m/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4505798216) |
+| Ikevora | Senior Software Engineer, Data Platform | Munich, BY | Today | [Apply](https://de.indeed.com/viewjob?jk=2f7616d664efdab1) |
+| CLERA | Platform Engineer | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=814c5c0e2b217bef) |
+| Plyform Studio | Software Engineer | Cologne, North Rhine-Westph... | Today | [Apply](https://www.linkedin.com/jobs/view/4506782270) |
+| Almedia | Senior Backend Engineer | Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4431127040) |
 | 🌍 Wolt | Senior Software Engineer, Backend Frameworks | Berlin, Germany; London, Un... | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8511292) |
 | 🌍 Wolt | Senior Backend Engineer(Go), Storage Platform | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8037849) |
 | COMENA | Fullstack Engineer | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=3c66110f840d2713) |
@@ -227,10 +231,6 @@
 | Drevise | Full Stack Product Engineer (m/w/d) | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=000b720e6921a82e) |
 | Gelsenwasser AG | Data & Software Engineer*in Energie- und Gebäudedaten | Gelsenkirchen, NW | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=3fe2bf1cfc44dfa4) |
 | samedi GmbH | Senior Software Engineer (d/f/m) | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=3fd37c090ce74a30) |
-| BWI GmbH | Platform Engineer - Cloud (m/w/d) | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=ce4c9bc66c86b308) |
-| bonify | (Senior) Software Engineer — Frontend (Mobile) | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=dd3e8721582c2fd1) |
-| Ströer SE & Co. KGaA | Senior Software Engineer – Automation & Platforms (m/w/d) | Hamburg, HH | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=781d4e601aee743e) |
-| samedi GmbH | Senior Software Engineer (d/f/m) | Berlin, Berlin | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4505061958) |
 
 ## 🤖 Data Science & ML
 
@@ -354,7 +354,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 24755 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 24780 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -411,4 +411,4 @@
 
 ---
 
-*Last updated: 2027-01-01 14:21 UTC • Total: 31520 jobs across 10668 companies*
+*Last updated: 2027-01-01 23:08 UTC • Total: 31551 jobs across 10677 companies*
