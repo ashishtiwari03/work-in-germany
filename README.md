@@ -1,12 +1,12 @@
 # 🇩🇪 Work in Germany — Automated Job Board
 
-![Jobs](https://img.shields.io/badge/jobs-31926-blue)
-![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1557-green)
-![English OK](https://img.shields.io/badge/english%20OK-611-orange)
-![Companies](https://img.shields.io/badge/companies-10811-purple)
+![Jobs](https://img.shields.io/badge/jobs-31520-blue)
+![Visa Friendly](https://img.shields.io/badge/visa%20friendly-1543-green)
+![English OK](https://img.shields.io/badge/english%20OK-606-orange)
+![Companies](https://img.shields.io/badge/companies-10668-purple)
 ![Updated](https://img.shields.io/badge/updated-every%206%20hours-success)
 
-> **Fully automated** list of tech jobs in Germany, scraped from **10811 company career pages** and updated every 6 hours.
+> **Fully automated** list of tech jobs in Germany, scraped from **10668 company career pages** and updated every 6 hours.
 
 > 🔄 Unlike manual lists, this repo uses **100+ company APIs** (Greenhouse, Lever) and updates automatically via GitHub Actions.
 > Every listing is tagged with language requirements and visa sponsorship status.
@@ -17,17 +17,17 @@
 
 ## 📂 Browse Jobs by Category
 
-🛠️ [Software Tester](#-software-tester) (280)
+🛠️ [Software Tester](#-software-tester) (278)
 
-🎓 [Werkstudent & AI & ML](#-werkstudent--ai--ml) (464)
+🎓 [Werkstudent & AI & ML](#-werkstudent--ai--ml) (458)
 
-💻 [Software Engineering](#-software-engineering) (3573)
+💻 [Software Engineering](#-software-engineering) (3562)
 
-🤖 [Data Science & ML](#-data-science--ml) (1715)
+🤖 [Data Science & ML](#-data-science--ml) (1714)
 
-📊 [Data Engineering](#-data-engineering) (756)
+📊 [Data Engineering](#-data-engineering) (753)
 
-💼 [Other](#-other) (25138)
+💼 [Other](#-other) (24755)
 
 ---
 
@@ -59,7 +59,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 280 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 278 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -118,7 +118,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 464 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 458 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -177,7 +177,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 3573 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 3562 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -186,7 +186,9 @@
 | FERCHAU | Softwareentwickler C#/.NET (m/w/d) | Karlsruhe, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4507844813) |
 | FERCHAU | C# Softwareentwickler (m/w/d) | Bremen, HB | Today | [Apply](https://de.indeed.com/viewjob?jk=6444cd1027a7e943) |
 | FERCHAU | Senior Softwareentwickler (m/w/d) | Bremen, HB | Today | [Apply](https://de.indeed.com/viewjob?jk=4b3b455bb090c4ca) |
-| 🌍 Wolt | Senior Software Engineer, Operations Foundations | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8281232) |
+| 🌍 Wolt | Senior Software Engineer, Operations Foundations | Berlin | Today | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8281232) |
+| 🌍 Databricks | Sr. Forward Deployed Engineer - FDE (Fullstack) | Belgrade, Serbia; Munich, G... | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8782216002) |
+| finperks | Mid-Level Backend Engineer - Ruby (f/m/d) | Berlin, Berlin | Today | [Apply](https://www.linkedin.com/jobs/view/4505798216) |
 | 🌍 Wolt | Senior Software Engineer, Backend Frameworks | Berlin, Germany; London, Un... | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8511292) |
 | 🌍 Wolt | Senior Backend Engineer(Go), Storage Platform | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8037849) |
 | COMENA | Fullstack Engineer | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=3c66110f840d2713) |
@@ -194,7 +196,6 @@
 | Moody's Corporation | Software Engineer | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4484262824) |
 | Neuffer Fenster + Türen GmbH | Frontend Developer (m/w/d) | Stuttgart, Baden-Württemberg | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4505743138) |
 | C24 Bank GmbH | Software Engineer Backend (m/w/d) Zahlungsverkehr | Frankfurt, Hesse | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4506700900) |
-| 🌍 Databricks | Sr. Forward Deployed Engineer - FDE (Fullstack) | Belgrade, Serbia; Munich, G... | 1 day ago | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8782216002) |
 | PERSONAL CHECK | Frontend Developer / Softwareentwickler JavaScript (m/w/d) | Wiesbaden, Hesse | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4507597907) |
 | Thread & Logic | Junior Software Engineer | Munich, Bavaria | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4506748449) |
 | PERSONAL CHECK | Backend Developer / Softwareentwickler PHP (m/w/d) | Wiesbaden, Hesse | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4507808339) |
@@ -230,13 +231,12 @@
 | bonify | (Senior) Software Engineer — Frontend (Mobile) | Berlin, BE | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=dd3e8721582c2fd1) |
 | Ströer SE & Co. KGaA | Senior Software Engineer – Automation & Platforms (m/w/d) | Hamburg, HH | 3 days ago | [Apply](https://de.indeed.com/viewjob?jk=781d4e601aee743e) |
 | samedi GmbH | Senior Software Engineer (d/f/m) | Berlin, Berlin | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4505061958) |
-| Crane Payment Innovations | Software Engineer (m/w/d) | Buxtehude, Lower Saxony | 3 days ago | [Apply](https://www.linkedin.com/jobs/view/4506897281) |
 
 ## 🤖 Data Science & ML
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 1715 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 1714 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -244,6 +244,7 @@
 | Deutsche Kreditbank AG | Senior Data Scientist (m/w/d) | Berlin, BE | Today | [Apply](https://de.indeed.com/viewjob?jk=0e3fbf502b27fb0a) |
 | FERCHAU | AI Engineer (m/w/d) | Osnabrück, NI | Today | [Apply](https://de.indeed.com/viewjob?jk=f15bec17c7b271f4) |
 | FERCHAU | AI Engineer (m/w/d) | Osnabrück, Lower Saxony | Today | [Apply](https://www.linkedin.com/jobs/view/4507863000) |
+| Kiteback | Junior Data Scientist | Düsseldorf, North Rhine-Wes... | Today | [Apply](https://www.linkedin.com/jobs/view/4506767788) |
 | Deutsche Kreditbank AG | Data Analyst Privatkunden - Schwerpunkt Datenvisualisierung (m/w/d) | Berlin, BE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=abf4f56d7c1b970d) |
 | R+V Versicherung AG | Senior Professional Data Scientist (m/w/d) Data Engineering | Wiesbaden, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=bc9ee4674f66e40f) |
 | AVIV Group | Staff ML Engineer - Trust & Safety | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4484013259) |
@@ -289,13 +290,12 @@
 | Findr | Senior AI Engineer – Build & Deploy AI Systems in Production - €100... | Frankfurt, Hesse | 4 days ago | [Apply](https://www.linkedin.com/jobs/view/4506694351) |
 | Siemens Healthineers | Senior Data Analyst and Data Scientist (f/m/d) – Assurance | Erlangen, BY | 4 days ago | [Apply](https://de.indeed.com/viewjob?jk=5ec6b35105ef17d1) |
 | Siemens Healthineers | Senior Data Analyst and Data Scientist (f/m/d) – Assurance | Erlangen, Bavaria | 4 days ago | [Apply](https://www.linkedin.com/jobs/view/4505019605) |
-| Grainset Data | Data Scientist | Leipzig, Saxony | 4 days ago | [Apply](https://www.linkedin.com/jobs/view/4505804089) |
 
 ## 📊 Data Engineering
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 756 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 753 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -354,7 +354,7 @@
 
 [Back to top](#-work-in-germany--automated-job-board)
 
-> Showing 50 of 25138 jobs. See all in [`data/jobs.json`](data/jobs.json).
+> Showing 50 of 24755 jobs. See all in [`data/jobs.json`](data/jobs.json).
 
 | Company | Role | Location | Posted | Apply |
 |---------|------|----------|--------|-------|
@@ -375,40 +375,40 @@
 | Bundeswehr University Munich | Wissenschaftlicher Mitarbeiter (m/w/d) an der Fakultät für Informat... | Neubiberg, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4505776147) |
 | Bundeswehr University Munich | Wissenschaftlicher Mitarbeiter (m/w/d) an der Fakultät für Informat... | Neubiberg, Bavaria | Today | [Apply](https://www.linkedin.com/jobs/view/4505776174) |
 | Hochschule Mannheim | Wissenschaftliche*n Mitarbeiter*in (w/m/d) mit Daueraufgaben in der... | Mannheim, Baden-Württemberg | Today | [Apply](https://www.linkedin.com/jobs/view/4505769590) |
-| Dauch | IT Support Engineer (m/w/d) | Offenbach, HE | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=8bbbf180feef0ae3) |
-| WIBU-SYSTEMS | Lead Cloud Engineer - AWS / Kubernetes / Terraform (m/w/d) | Karlsruhe, Baden-Württemberg | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4505715198) |
-| LMU Klinikum München | Medizininformatiker / Medizinphysiker - Forschungsdateninfrastruktu... | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=be9baff7c592bb27) |
-| 🌍 Wolt | Inside Sales Manager | Berlin, Germany; Cologne, G... | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8506681) |
-| 🌍 Wolt | Grocery Associate (m/w/d) | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/6694009) |
-| 🌍 Wolt | Grocery Associate | Hanover | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/7192386) |
-| 🌍 Wolt | Grocery Associate | Munich | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/6822282) |
-| 🌍 Wolt | Retail Sales Manager | Stuttgart | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8434461) |
-| 🌍 Wolt | Marketing Manager, Merchant Funded Promotions | Berlin, Germany; Helsinki, ... | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8498758) |
-| 🌍 Wolt | CRM Content Assistant – Working Student | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8500719) |
-| 🌍 Wolt | Strategy & Operations Manager, EMEA Merchant | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8475921) |
-| 🌍 Wolt | Sales Manager, DashOS (m/w/d) | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8416870) |
-| 🌍 Wolt | Support Associate / Kundenservice (m/w/d) in Teilzeit (Englisch C1 ... | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/6694018) |
-| 🌍 Wolt | Support Associate / Kundenservice (m/w/d) in Vollzeit (Englisch C1 ... | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/6693683) |
-| 🌍 Wolt | Asset Protection and Safety Specialist | Berlin, Germany; Copenhagen... | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8472847) |
-| 🌍 Wolt | Enterprise Key Account Manager | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8473855) |
-| 🌍 Wolt | Grocery Associate | Hamburg | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/6693549) |
-| 🌍 Wolt | Senior Specialist, Market Planning | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8219943) |
-| 🌍 Wolt | Intern Merchant Account Management ENT | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8405424) |
-| 🌍 Wolt | Retention Marketing Lead (Maternity Cover) | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8456216) |
-| 🌍 Wolt | Retail Sales Manager | Bonn, Germany; Dortmund, Ge... | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8428798) |
-| 🌍 Wolt | Retail Sales Manager | Munich | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8412032) |
-| 🌍 Wolt | Senior Sales Manager, Regional Enterprise | Berlin, Germany; Cologne, G... | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8143154) |
-| 🌍 Wolt | Enterprise Sales Manager, Commerce Platform | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8443164) |
-| 🌍 Wolt | Account Management Executive | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8419468) |
-| 🌍 Wolt | EDI Program Manager (WM) (Fixed Term) | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8429465) |
-| 🌍 Wolt | Product Manager, Discovery - Germany | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8429233) |
-| 🌍 Wolt | B2B Demand Generation Specialist | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8177557) |
-| 🌍 Wolt | Junior Account Manager | Berlin | 1 day ago | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8484911) |
-| COMENA | Forward Deployed Engineer | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=f20b933c73698c3b) |
-| COMENA | Forward Deployed Engineering Lead | Munich, BY | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=fbc29cc68f69403e) |
-| Kaufland e-commerce Services Gmb... | PHP Engineer (all genders) | Germany | 1 day ago | [Apply](https://de.indeed.com/viewjob?jk=f13774e6a67a00e7) |
-| Kaufland e-commerce | PHP Engineer | Berlin, Berlin | 1 day ago | [Apply](https://www.linkedin.com/jobs/view/4506723284) |
+| 🌍 Databricks | Sr. Solutions Architect - Manufacturing and Energy  | Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8720999002) |
+| 🌍 Databricks | Solutions Architect | Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8608603002) |
+| 🌍 Databricks | Manager, Forward Deployed Engineering | Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8899736002) |
+| 🌍 Databricks | Staff Security Engineer, Incident Response | Belgium; Croatia; Finland; ... | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8612868002) |
+| 🌍 Databricks | Strategic Account Executive, Life Science | Remote - Denmark | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8626215002) |
+| 🌍 Databricks | Staff Forward Deployed Engineer | Berlin, Germany; Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8653264002) |
+| 🌍 Databricks | Strategic Core Account Executive - Retail | Baden-Württemberg | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8903091002) |
+| 🌍 Databricks | Lakebase Sales Specialist, Associate Director (Germany) | Hesse | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8569510002) |
+| 🌍 Databricks | Sr. Solutions Architect | Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8720995002) |
+| 🌍 Databricks | Lead Solutions Architect - Generative AI (EMEA Emerging DNB) | Remote - Germany | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002) |
+| 🌍 Databricks | Director, Lakebase Sales Specialists (Central region) | Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8567843002) |
+| 🌍 Databricks | Lead Solutions Architect | Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8768956002) |
+| 🌍 Databricks | Sr. Solutions Architect - Automotive | Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8721003002) |
+| 🌍 Databricks | Strategic Core Account Executive - Retail | North Rhine-Westphalia | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8928999002) |
+| 🌍 Databricks | Sr. Manager, Field Engineering - CustomerLake | Berlin, Germany; Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8990283002) |
+| 🌍 Databricks | Solutions Architect, CustomerLake | Berlin, Germany; Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8988327002) |
+| 🌍 Databricks | Delivery Solutions Architect | Berlin, Germany; Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8980913002) |
+| 🌍 Databricks | Solutions Architect | Remote - Denmark | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8937362002) |
+| 🌍 Databricks | Solutions Architect – Public Sector | Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8932117002) |
+| 🌍 Databricks | Deployment Strategist | Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8960976002) |
+| 🌍 Databricks |  AI Forward Deployed Engineer - Germany | Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8930374002) |
+| 🌍 Databricks | Manager, Delivery Solutions Architects | Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8963506002) |
+| 🌍 Databricks | Senior Manager, Capability Engineering & Customer Training, EMEA | Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8964095002) |
+| 🌍 Databricks | Solutions Architect - Digital Natives and Startups | Berlin, Germany; Munich | Today | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8917711002) |
+| 🌍 MongoDB | EAE AI Sales Specialist - DACH | Berlin; Frankfurt; Munich | Today | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8406025) |
+| 🌍 Reddit | Senior Marketing Science Partner - DACH | Berlin | Today | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8487237) |
+| ZEISS Group | Development Engineer for Machine Software with LabVIEW Expertise (m... | Oberkochen, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=6794ae8bb2eadb1d) |
+| SAIC | SYSTEM ADMINISTRATOR - Models and Simulation Virtualization | Kaiserslautern, RP | Today | [Apply](https://de.indeed.com/viewjob?jk=fba46b3aaa305947) |
+| The Ninth Seat | Junior Test Engineer | Hamburg, Hamburg | Today | [Apply](https://www.linkedin.com/jobs/view/4506774522) |
+| Deutsche Bahn | Praktikum Projektmanagement Office & Digitale Prozesse (w/m/d) | Frankfurt, HE | Today | [Apply](https://de.indeed.com/viewjob?jk=d1fe0129ea041cb6) |
+| EDG Entsorgung Dortmund GmbH | Werkstudent (w/m/d) für den Recyclinghof | Dortmund, NW | Today | [Apply](https://de.indeed.com/viewjob?jk=d76e3fecc022f006) |
+| Krongardt Micro Instrumente GmbH | Produktionsmitarbeiter (m/w/d) – Mikrochirurgische Instrumente | Geisingen, BW | Today | [Apply](https://de.indeed.com/viewjob?jk=f9836472e014bd21) |
+| UKE - Universitätsklinikum Hambu... | Medizinische:r Technolog:in für Radiologie (MTR / MTRA) (all gender... | Hamburg, HH | Today | [Apply](https://de.indeed.com/viewjob?jk=64d51e02aaeee29a) |
 
 ---
 
-*Last updated: 2027-01-01 04:54 UTC • Total: 31926 jobs across 10811 companies*
+*Last updated: 2027-01-01 14:21 UTC • Total: 31520 jobs across 10668 companies*
